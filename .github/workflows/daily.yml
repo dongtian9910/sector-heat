@@ -10,6 +10,11 @@ on:
         type: boolean
         required: false
         default: false
+      rebuild_only:
+        description: '仅用已有数据重建并部署看板（不采集、不发邮件）'
+        type: boolean
+        required: false
+        default: false
   push:
     paths:
       - '.trigger/**'
@@ -44,7 +49,7 @@ jobs:
 
       - name: 补录漏跑日 + 采集当日 + 构建看板
         id: pipeline
-        if: ${{ !inputs.mail_test }}
+        if: ${{ !inputs.mail_test && !inputs.rebuild_only }}
         shell: bash
         run: |
           set -o pipefail
@@ -60,12 +65,12 @@ jobs:
 
       - name: 重建看板（仅测试模式，用已有数据，不采集）
         id: rebuild
-        if: ${{ inputs.mail_test }}
+        if: ${{ inputs.mail_test || inputs.rebuild_only }}
         shell: bash
         run: python scripts/build_site.py
 
       - name: 提交数据与日志
-        if: ${{ !inputs.mail_test && steps.pipeline.outcome == 'success' }}
+        if: ${{ !inputs.mail_test && !inputs.rebuild_only && steps.pipeline.outcome == 'success' }}
         shell: bash
         run: |
           set -e
@@ -82,7 +87,7 @@ jobs:
 
       - name: 发送邮件简报
         id: mail
-        if: ${{ (inputs.mail_test && !cancelled()) || (!inputs.mail_test && steps.pipeline.outcome == 'success') }}
+        if: ${{ (inputs.mail_test && !cancelled()) || (!inputs.mail_test && !inputs.rebuild_only && steps.pipeline.outcome == 'success') }}
         continue-on-error: true
         env:
           MAIL_FORCE: ${{ inputs.mail_test }}

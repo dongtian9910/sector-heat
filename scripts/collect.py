@@ -863,8 +863,15 @@ def main():
     indices = []
     for code, name, path in INDEX_DEFS:
         try:
-            b = trade_bars(path, 3)["bars"]
-            b = [x for x in b if x["date"] <= today]
+            raw_bars = trade_bars(path, 8)["bars"]
+            # 去重（盘前/盘中同花顺偶尔返回重复或未完成的当日K线）并只保留 <= 目标交易日
+            uniq = {}
+            for x in raw_bars:
+                if x["date"] <= today and x["close"] > 0 and x["amount"] > 0:
+                    uniq[x["date"]] = x
+            b = [uniq[k] for k in sorted(uniq)]
+            if len(b) < 2:
+                raise RuntimeError(f"insufficient bars {len(b)}")
             last, prev = b[-1], b[-2]
             pct = (last["close"] / prev["close"] - 1) * 100 if prev["close"] else 0
             indices.append({"code": code, "name": name, "price": round(last["close"], 2),
