@@ -289,7 +289,8 @@ def main():
             print("[mail] no reports found")
             return 1
         target = reports[-1].stem
-    if stale_ok:
+    force_mail = (os.environ.get("MAIL_FORCE") or "").strip().lower() in ("1", "true", "yes", "on")
+    if stale_ok and not force_mail:
         today = os.environ.get("TODAY_OVERRIDE") or datetime.now().strftime("%Y-%m-%d")
         if target != today:
             print(f"[mail] 最新报告为 {target}，今天（{today}）休市或数据尚未更新，跳过发信以免重复推送。")

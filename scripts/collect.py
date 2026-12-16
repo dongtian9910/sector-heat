@@ -841,8 +841,9 @@ def md_brief(report):
 # ------------------------------------------------------------------ main
 def main():
     hm = NOW.strftime("%H:%M")
-    if NOW.weekday() < 5 and "09:00" <= hm < "09:35":
-        raise SystemExit("[collect] 集合竞价时段（09:00-09:35）同花顺盘面数据处于切换状态，已终止以避免写入脏数据；请在 09:35 后或收盘后运行。")
+    if NOW.weekday() < 5 and "09:00" <= hm < "15:05":
+        raise SystemExit("[collect] 盘中时段（09:00-15:05）同花顺返回的是当日实时行情，而日K线仍是上一交易日，"
+                         "写入会污染历史报告；已终止，请在收盘后（15:40 之后更稳）运行。")
     # 1) trade dates from 同花顺 index kline
     bars = trade_bars("sz_399001", 12)["bars"]
     if not bars:
@@ -879,6 +880,19 @@ def main():
     events = fetch_events()
     print(f"[collect] concepts {len(concepts_raw)}, industries {len(industries_raw)}, "
           f"limit_up {lu['total']}, prev_limit_up {prev_lu['total']}, news {len(news)}, events {len(events)}")
+    # 一致性校验：K线尚未更新到今日（target != 今天）时，实时资金流若与已存档报告明显不符，
+    # 说明当前是盘中或盘后K线滞后，实时数据已属于新交易日，终止以避免覆盖历史报告。
+    now_date = NOW.strftime("%Y-%m-%d")
+    if target != now_date:
+        existing = load_json(REPORTS / f"{target}.json", None)
+        if existing:
+            old_map = {x.get("name"): x.get("pct") for x in existing.get("hot_industry", [])}
+            diffs = [abs(r["pct"] - old_map[r["name"]]) for r in industries_raw
+                     if r.get("name") in old_map and old_map[r["name"]] is not None]
+            if diffs and max(diffs) > 0.05:
+                raise SystemExit(
+                    f"[collect] 实时资金流快照与 {target} 已存档报告不一致（最大涨跌幅偏差 {max(diffs):.2f}%），"
+                    "说明同花顺日K线尚未更新到最新交易日或当前仍为盘中数据，已终止且不覆盖历史报告，请稍后重试。")
     if len(concepts_raw) < 330 or len(industries_raw) < 85:
         raise SystemExit(f"[collect] 数据不完整（concepts={len(concepts_raw)}, industries={len(industries_raw)}），"
                          "已终止且不覆盖已有报告，请稍后重试。")

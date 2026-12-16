@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: '15 8 * * 1-5'   # 北京时间 16:15（UTC 08:15），周一至周五
   workflow_dispatch:
+    inputs:
+      mail_test:
+        description: '仅测试邮件发送（跳过采集，把最新日报立即发到邮箱）'
+        type: boolean
+        required: false
+        default: false
   push:
     paths:
       - '.trigger/**'
@@ -38,6 +44,7 @@ jobs:
 
       - name: 补录漏跑日 + 采集当日 + 构建看板
         id: pipeline
+        if: ${{ !inputs.mail_test }}
         shell: bash
         run: |
           set -o pipefail
@@ -52,7 +59,7 @@ jobs:
           ) 2>&1 | tee -a .status/pipeline.log
 
       - name: 提交数据与日志
-        if: ${{ steps.pipeline.outcome == 'success' }}
+        if: ${{ !inputs.mail_test && steps.pipeline.outcome == 'success' }}
         shell: bash
         run: |
           set -e
@@ -69,8 +76,10 @@ jobs:
 
       - name: 发送邮件简报
         id: mail
-        if: ${{ steps.pipeline.outcome == 'success' }}
+        if: ${{ (inputs.mail_test && !cancelled()) || (!inputs.mail_test && steps.pipeline.outcome == 'success') }}
         continue-on-error: true
+        env:
+          MAIL_FORCE: ${{ inputs.mail_test }}
         shell: bash
         run: |
           set -o pipefail
