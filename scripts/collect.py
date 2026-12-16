@@ -106,39 +106,106 @@ def parse_kv_table(tbody, min_cols):
 
 
 # --------------------------------------------------------------------------- fetchers
-def fetch_concept_flow():
-    out = []
-    for p in range(1, 11):
-        url = f"https://data.10jqka.com.cn/funds/gnzjl/page/{p}/"
-        h = http_get(url, ref="https://data.10jqka.com.cn/funds/gnzjl/")
+def _concept_rows_from_pages(page_url, max_pages=12):
+    rows_out = []
+    for p in range(1, max_pages + 1):
+        url = page_url.format(p=p)
+        try:
+            h = http_get(url, ref="https://data.10jqka.com.cn/funds/gnzjl/", tries=2)
+        except Exception as e:  # noqa
+            print(f"[concept] page {p} fetch error: {str(e)[:100]}")
+            break
         tb = re.search(r"<tbody>(.*?)</tbody>", h, re.S)
         if not tb:
+            title = re.search(r"<title>(.*?)</title>", h, re.S)
+            snippet = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))[:120]
+            print(f"[concept] page {p} no tbody: len={len(h)} title={(title.group(1).strip() if title else '')[:30]} "
+                  f"head={snippet}")
             break
         rows = parse_kv_table(tb.group(1), 11)
-        for tds, tr in rows:
-            cid_m = re.search(r"/code/(\d+)/", tr)
-            lc_m = re.search(r"stockpage\.10jqka\.com\.cn/(\d{6})", tr)
-            out.append({
-                "cid": cid_m.group(1) if lc_m and cid_m else (cid_m.group(1) if cid_m else ""),
-                "name": tds[1].strip(),
-                "index_value": num(tds[2]),
-                "pct": num(tds[3]),
-                "inflow": num(tds[4]),
-                "outflow": num(tds[5]),
-                "net_inflow": num(tds[6]),
-                "members": int(num(tds[7])),
-                "leader": tds[8].strip(),
-                "leader_pct": num(tds[9]),
-                "leader_price": num(tds[10]),
-                "leader_code": lc_m.group(1) if lc_m else "",
-            })
+        if not rows:
+            print(f"[concept] page {p} empty table")
+            break
+        rows_out.extend(rows)
         if len(rows) < 50:
             break
+    return rows_out
+
+
+def _concept_rows_from_gnpage():
+    """兜底：q.10jqka.com.cn/gn/ 页面内嵌 gnSection（含 涨跌幅/主力净流入），无 流入流出/成分数/领涨股。"""
+    try:
+        h = http_get("https://q.10jqka.com.cn/gn/", ref="https://q.10jqka.com.cn/", tries=3)
+        a = h.find("value='", h.find('id="gnSection"'))
+        if a < 0:
+            print("[concept] gnSection not found")
+            return []
+        a += len("value='")
+        b = h.find("'", a)
+        data = json.loads(h[a:b])
+        out = []
+        for key, v in data.items():
+            cid = str(v.get("cid") or key or "").split("_")[-1]
+            if not cid.isdigit():
+                cid = str(v.get("cid") or key or "")
+            out.append({
+                "cid": cid,
+                "name": (v.get("platename") or "").strip(),
+                "index_value": 0.0,
+                "pct": num(v.get("199112")),
+                "inflow": None,
+                "outflow": None,
+                "net_inflow": num(v.get("zjjlr")),
+                "members": 0,
+                "leader": "",
+                "leader_pct": 0.0,
+                "leader_price": 0.0,
+                "leader_code": "",
+            })
+        print(f"[concept] gnSection fallback rows {len(out)}")
+        return out
+    except Exception as e:  # noqa
+        print(f"[concept] gnSection fallback error: {str(e)[:120]}")
+        return []
+
+
+def fetch_concept_flow():
+    out = []
+    rows = _concept_rows_from_pages("https://data.10jqka.com.cn/funds/gnzjl/page/{p}/")
+    if len(rows) < 330:
+        print(f"[concept] default ordering gave {len(rows)} rows, try code-order pagination")
+        rows2 = _concept_rows_from_pages(
+            "https://data.10jqka.com.cn/funds/gnzjl/field/code/order/desc/page/{p}/")
+        if len(rows2) > len(rows):
+            rows = rows2
+    for tds, tr in rows:
+        cid_m = re.search(r"/code/(\d+)/", tr)
+        lc_m = re.search(r"stockpage\.10jqka\.com\.cn/(\d{6})", tr)
+        out.append({
+            "cid": cid_m.group(1) if lc_m and cid_m else (cid_m.group(1) if cid_m else ""),
+            "name": tds[1].strip(),
+            "index_value": num(tds[2]),
+            "pct": num(tds[3]),
+            "inflow": num(tds[4]),
+            "outflow": num(tds[5]),
+            "net_inflow": num(tds[6]),
+            "members": int(num(tds[7])),
+            "leader": tds[8].strip(),
+            "leader_pct": num(tds[9]),
+            "leader_price": num(tds[10]),
+            "leader_code": lc_m.group(1) if lc_m else "",
+        })
     seen = {}
     for r in out:
         if r["cid"] and r["cid"] not in seen:
             seen[r["cid"]] = r
-    return list(seen.values())
+    res = list(seen.values())
+    if len(res) < 330:
+        fb = _concept_rows_from_gnpage()
+        if len(fb) > len(res):
+            res = fb
+    print(f"[concept] final rows {len(res)}")
+    return res
 
 
 def fetch_industries(target_compact):
@@ -667,7 +734,7 @@ def summary_text(sector, kind):
 def score_concept(c):
     pct_s = clamp(c["pct"] / 3.5) * 26
     flow_s = clamp(c["net_inflow"] / 20.0) * 26
-    amt = c.get("inflow", 0) + c.get("outflow", 0)
+    amt = (c.get("inflow") or 0) + (c.get("outflow") or 0)
     amt_s = clamp(amt / 400.0) * 12
     mem = max(c.get("members", 0), 1)
     lu_ratio = len(c.get("limit_up_hits") or []) / mem
