@@ -58,6 +58,12 @@ jobs:
             run python scripts/build_site.py || { echo '[FAIL] build_site'; exit 1; }
           ) 2>&1 | tee -a .status/pipeline.log
 
+      - name: 重建看板（仅测试模式，用已有数据，不采集）
+        id: rebuild
+        if: ${{ inputs.mail_test }}
+        shell: bash
+        run: python scripts/build_site.py
+
       - name: 提交数据与日志
         if: ${{ !inputs.mail_test && steps.pipeline.outcome == 'success' }}
         shell: bash
@@ -80,6 +86,9 @@ jobs:
         continue-on-error: true
         env:
           MAIL_FORCE: ${{ inputs.mail_test }}
+          QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
+          QQ_SMTP_CODE: ${{ secrets.QQ_SMTP_CODE }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         shell: bash
         run: |
           set -o pipefail
@@ -91,20 +100,20 @@ jobs:
 
       - name: 配置 GitHub Pages
         id: pages
-        if: ${{ steps.pipeline.outcome == 'success' }}
+        if: ${{ steps.pipeline.outcome == 'success' || steps.rebuild.outcome == 'success' }}
         uses: actions/configure-pages@v5
         with:
           enablement: true
 
       - name: 上传看板
-        if: ${{ steps.pipeline.outcome == 'success' }}
+        if: ${{ steps.pipeline.outcome == 'success' || steps.rebuild.outcome == 'success' }}
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - name: 部署到 GitHub Pages
         id: deployment
-        if: ${{ steps.pipeline.outcome == 'success' }}
+        if: ${{ steps.pipeline.outcome == 'success' || steps.rebuild.outcome == 'success' }}
         uses: actions/deploy-pages@v4
 
       - name: 记录运行状态
