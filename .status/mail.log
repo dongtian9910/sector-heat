@@ -2,3 +2,5 @@
 [mail] 最新报告为 2026-12-15，今天（2026-12-16）休市或数据尚未更新，跳过发信以免重复推送。
 === send_email 2026-12-16 11:41:12 filled=[] ===
 [mail] 未配置 QQ_EMAIL / QQ_SMTP_CODE（或 MAIL_TO 无效），跳过发信。请在 GitHub 仓库 Settings → Secrets and variables → Actions 中添加后重跑。
+=== send_email 2026-12-16 11:42:16 filled=[] ===
+[mail] sent 【板块温度】12月15日复盘：半导体领衔，涨停 40 家情绪明显降温 -> 309667244@qq.com
