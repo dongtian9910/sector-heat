@@ -1,0 +1,8 @@
+--- pipeline.log ---
+=== python scripts/catchup.py (2026-12-16 11:27:23) ===
+[catchup] no missing trading days
+=== python scripts/collect.py (2026-12-16 11:27:33) ===
+[collect] trade date 2026-12-15 (收盘复盘), prev 2026-12-14
+[collect] concepts 0, industries 90, limit_up 40, prev_limit_up 50, news 300, events 10
+[collect] 数据不完整（concepts=0, industries=90），已终止且不覆盖已有报告，请稍后重试。
+[FAIL] collect
