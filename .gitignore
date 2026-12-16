@@ -1,0 +1,8 @@
+raw/
+tmp/
+site/
+assets/
+.workbuddy/
+__pycache__/
+*.pyc
+*.genie

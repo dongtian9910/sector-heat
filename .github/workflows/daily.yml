@@ -1,0 +1,129 @@
+name: 板块温度 每日复盘
+
+on:
+  schedule:
+    - cron: '15 8 * * 1-5'   # 北京时间 16:15（UTC 08:15），周一至周五
+  workflow_dispatch:
+  push:
+    paths:
+      - '.trigger/**'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sector-heat
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      TZ: Asia/Shanghai
+      SITE_URL: https://dongtian9910.github.io/sector-heat/
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 补录漏跑日 + 采集当日 + 构建看板
+        id: pipeline
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p .status
+          : > .status/pipeline.log
+          (
+            set -uo pipefail
+            run() { echo "=== $* ($(date '+%F %T')) ==="; "$@"; }
+            run python scripts/catchup.py || { echo '[FAIL] catchup'; exit 1; }
+            run python scripts/collect.py || { echo '[FAIL] collect'; exit 1; }
+            run python scripts/build_site.py || { echo '[FAIL] build_site'; exit 1; }
+          ) 2>&1 | tee -a .status/pipeline.log
+
+      - name: 提交数据与日志
+        if: ${{ steps.pipeline.outcome == 'success' }}
+        shell: bash
+        run: |
+          set -e
+          git config user.name "sector-heat-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data .status/pipeline.log
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "data: $(date +%F) 收盘复盘"
+            git pull --rebase --autostash origin main
+            git push
+          fi
+
+      - name: 发送邮件简报
+        id: mail
+        if: ${{ steps.pipeline.outcome == 'success' }}
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -o pipefail
+          filled="$(grep '^\[catchup\] filled:' .status/pipeline.log | tail -1 | sed 's/.*filled: *//' || true)"
+          {
+            echo "=== send_email $(date '+%F %T') filled=[$filled] ==="
+            python scripts/send_email.py --filled "$filled" --skip-if-stale
+          } 2>&1 | tee -a .status/mail.log
+
+      - name: 配置 GitHub Pages
+        id: pages
+        if: ${{ steps.pipeline.outcome == 'success' }}
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: 上传看板
+        if: ${{ steps.pipeline.outcome == 'success' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: 部署到 GitHub Pages
+        id: deployment
+        if: ${{ steps.pipeline.outcome == 'success' }}
+        uses: actions/deploy-pages@v4
+
+      - name: 记录运行状态
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p .status
+          filled="$(grep '^\[catchup\] filled:' .status/pipeline.log 2>/dev/null | tail -1 | sed 's/.*filled: *//' || true)"
+          cat > .status/last_run.json <<EOF
+          {"time":"$(date '+%F %T %Z')","status":"${{ job.status }}","event":"${{ github.event_name }}","run_id":"${{ github.run_id }}","filled":"$filled"}
+          EOF
+          python - <<'PY'
+          import pathlib
+          tail = []
+          for name in ("pipeline.log", "mail.log"):
+              p = pathlib.Path(".status") / name
+              if p.exists():
+                  tail.append(f"--- {name} ---")
+                  tail.extend(p.read_text(encoding="utf-8", errors="ignore").splitlines()[-60:])
+          pathlib.Path(".status/tail.log").write_text("\n".join(tail), encoding="utf-8")
+          PY
+          git config user.name "sector-heat-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A .status
+          if git diff --cached --quiet; then
+            echo "status unchanged"
+          else
+            git commit -m "status: ${{ job.status }} $(date '+%F %T')"
+            git pull --rebase --autostash origin main || true
+            git push || true
+          fi

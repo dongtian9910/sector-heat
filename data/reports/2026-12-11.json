@@ -1,0 +1,2094 @@
+{
+ "date": "2026-12-11",
+ "mode": "full",
+ "session": "盘后补录",
+ "caught_up": true,
+ "generated_at": "2026-12-16 10:18:22",
+ "source": "同花顺",
+ "indices": [
+  {
+   "code": "000001",
+   "name": "上证指数",
+   "price": 3629.1,
+   "pct": -0.65,
+   "amount": 8518.8
+  },
+  {
+   "code": "399001",
+   "name": "深证成指",
+   "price": 10684.36,
+   "pct": -1.03,
+   "amount": 8623.3
+  },
+  {
+   "code": "399006",
+   "name": "创业板指",
+   "price": 2316.96,
+   "pct": -0.96,
+   "amount": 3919.4
+  },
+  {
+   "code": "000688",
+   "name": "科创50",
+   "price": 1347.97,
+   "pct": -2.82,
+   "amount": 1348.8
+  }
+ ],
+ "market": {
+  "limit_up": 57,
+  "limit_up_prev": 59,
+  "open_num": 15,
+  "max_board": "9天5板",
+  "lianban": 20,
+  "limit_up_stocks": [
+   {
+    "code": "001221",
+    "name": "悍高集团",
+    "reason": "可转债上会+家居五金+存量翻新",
+    "days": "首板",
+    "pct": 10.0103,
+    "price": 42.86,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 8775885.0,
+    "first_time": "14:54",
+    "last_time": "14:54",
+    "is_again": 0
+   },
+   {
+    "code": "002045",
+    "name": "国光电器",
+    "reason": "股权激励+AI眼镜+声学模组",
+    "days": "4天2板",
+    "pct": 10.023,
+    "price": 9.55,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 40133875.0,
+    "first_time": "14:39",
+    "last_time": "14:41",
+    "is_again": 1
+   },
+   {
+    "code": "688798",
+    "name": "艾为电子",
+    "reason": "AI眼镜+端侧AI芯片+拟收购钰泰半导体",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 66.0,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 47764002.0,
+    "first_time": "14:31",
+    "last_time": "14:39",
+    "is_again": 1
+   },
+   {
+    "code": "002099",
+    "name": "海翔药业",
+    "reason": "创新药+回购+特色原料药",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 6.6,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 38151960.0,
+    "first_time": "14:32",
+    "last_time": "14:32",
+    "is_again": 0
+   },
+   {
+    "code": "002599",
+    "name": "盛通股份",
+    "reason": "AI教育+机器人+DeepSeek概念",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 5.72,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 26201718.0,
+    "first_time": "14:30",
+    "last_time": "14:30",
+    "is_again": 0
+   },
+   {
+    "code": "000525",
+    "name": "红太阳",
+    "reason": "合成生物+农药+吡啶碱",
+    "days": "9天5板",
+    "pct": 10.0179,
+    "price": 6.15,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 52249490.0,
+    "first_time": "09:47",
+    "last_time": "14:28",
+    "is_again": 1
+   },
+   {
+    "code": "600706",
+    "name": "曲江文旅",
+    "reason": "景区运营+非遗文旅+西安国资",
+    "days": "首板",
+    "pct": 10.0437,
+    "price": 7.56,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 22008415.0,
+    "first_time": "14:25",
+    "last_time": "14:25",
+    "is_again": 0
+   },
+   {
+    "code": "603696",
+    "name": "安记食品",
+    "reason": "大消费+复合调味品+沙县小吃",
+    "days": "首板",
+    "pct": 10.0253,
+    "price": 13.06,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 27764254.0,
+    "first_time": "14:06",
+    "last_time": "14:07",
+    "is_again": 1
+   },
+   {
+    "code": "603991",
+    "name": "领先股份",
+    "reason": "半导体引线框架+限售解禁",
+    "days": "首板",
+    "pct": 9.9982,
+    "price": 125.09,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 128870845.0,
+    "first_time": "13:55",
+    "last_time": "13:55",
+    "is_again": 0
+   },
+   {
+    "code": "002623",
+    "name": "亚玛顿",
+    "reason": "控制权变更+骑形网络+光伏玻璃",
+    "days": "首板",
+    "pct": 10.0054,
+    "price": 20.34,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 37655442.0,
+    "first_time": "09:53",
+    "last_time": "13:49",
+    "is_again": 1
+   },
+   {
+    "code": "605258",
+    "name": "协和电子",
+    "reason": "PCB+控制权拟变更+汽车电子",
+    "days": "首板",
+    "pct": 10.0028,
+    "price": 39.37,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 74767567.0,
+    "first_time": "13:48",
+    "last_time": "13:48",
+    "is_again": 0
+   },
+   {
+    "code": "601086",
+    "name": "国芳集团",
+    "reason": "零售+三季报增长+甘肃",
+    "days": "首板",
+    "pct": 9.9806,
+    "price": 11.35,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 94563660.0,
+    "first_time": "10:36",
+    "last_time": "13:44",
+    "is_again": 1
+   },
+   {
+    "code": "600467",
+    "name": "好当家",
+    "reason": "海参全产业链+养殖业+预制菜",
+    "days": "4天3板",
+    "pct": 10.0865,
+    "price": 3.82,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 51263720.0,
+    "first_time": "13:44",
+    "last_time": "13:44",
+    "is_again": 0
+   },
+   {
+    "code": "000978",
+    "name": "桂林旅游",
+    "reason": "旅游酒店+康养冬游+闲置资产处置",
+    "days": "2天2板",
+    "pct": 10.0147,
+    "price": 7.47,
+    "open_num": 5,
+    "limit_type": "换手板",
+    "order_amount": 20532266.0,
+    "first_time": "09:30",
+    "last_time": "13:41",
+    "is_again": 1
+   },
+   {
+    "code": "603755",
+    "name": "日辰股份",
+    "reason": "大消费+复合调味品+烘焙食品",
+    "days": "首板",
+    "pct": 9.9913,
+    "price": 25.32,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 37721736.0,
+    "first_time": "13:38",
+    "last_time": "13:38",
+    "is_again": 0
+   },
+   {
+    "code": "603166",
+    "name": "福达股份",
+    "reason": "精密减速器+人形机器人+曲轴",
+    "days": "2天2板",
+    "pct": 9.9753,
+    "price": 13.34,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 40839876.0,
+    "first_time": "13:35",
+    "last_time": "13:35",
+    "is_again": 0
+   },
+   {
+    "code": "603091",
+    "name": "众鑫股份",
+    "reason": "大消费+纸浆模塑+印尼扩产",
+    "days": "首板",
+    "pct": 9.9899,
+    "price": 43.71,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 31373464.0,
+    "first_time": "13:25",
+    "last_time": "13:25",
+    "is_again": 0
+   },
+   {
+    "code": "000521",
+    "name": "长虹美菱",
+    "reason": "量子科技+增持+洗衣机新品",
+    "days": "6天5板",
+    "pct": 10.0629,
+    "price": 7.0,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 115535665.0,
+    "first_time": "13:20",
+    "last_time": "13:20",
+    "is_again": 0
+   },
+   {
+    "code": "603191",
+    "name": "望变电气",
+    "reason": "数据中心变压器+重卡超充+取向硅钢",
+    "days": "2天2板",
+    "pct": 10.0179,
+    "price": 12.3,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 49720265.0,
+    "first_time": "13:15",
+    "last_time": "13:15",
+    "is_again": 0
+   },
+   {
+    "code": "300766",
+    "name": "每日互动",
+    "reason": "DeepSeek拟IPO+数据要素+定增落地",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 24.24,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 87868352.0,
+    "first_time": "13:14",
+    "last_time": "13:14",
+    "is_again": 0
+   },
+   {
+    "code": "600658",
+    "name": "电子城",
+    "reason": "量子科技+空间数智化+北京国资",
+    "days": "2天2板",
+    "pct": 9.8901,
+    "price": 4.0,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 27132880.0,
+    "first_time": "13:12",
+    "last_time": "13:12",
+    "is_again": 0
+   },
+   {
+    "code": "605378",
+    "name": "野马电池",
+    "reason": "锌锰电池+海外基地+锂锰扣式电池",
+    "days": "首板",
+    "pct": 10.0065,
+    "price": 17.04,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 43857262.0,
+    "first_time": "11:18",
+    "last_time": "11:18",
+    "is_again": 0
+   },
+   {
+    "code": "603112",
+    "name": "华翔股份",
+    "reason": "液冷+机器人零部件+压缩机零部件",
+    "days": "5天3板",
+    "pct": 9.995,
+    "price": 21.79,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 90937318.0,
+    "first_time": "11:14",
+    "last_time": "11:14",
+    "is_again": 0
+   },
+   {
+    "code": "000409",
+    "name": "云鼎科技",
+    "reason": "DeepSeek概念+华为昇腾+智能矿山",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 10.12,
+    "open_num": 4,
+    "limit_type": "换手板",
+    "order_amount": 30299128.0,
+    "first_time": "09:40",
+    "last_time": "11:07",
+    "is_again": 1
+   },
+   {
+    "code": "002191",
+    "name": "劲嘉股份",
+    "reason": "新型烟草+司法拍卖落地+烟标",
+    "days": "首板",
+    "pct": 10.0649,
+    "price": 3.39,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 28244802.0,
+    "first_time": "10:57",
+    "last_time": "10:57",
+    "is_again": 0
+   },
+   {
+    "code": "301287",
+    "name": "康力源",
+    "reason": "冰雪运动+健身器材+DeepSeek概念",
+    "days": "首板",
+    "pct": 20.0054,
+    "price": 44.15,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 15814530.0,
+    "first_time": "10:16",
+    "last_time": "10:41",
+    "is_again": 1
+   },
+   {
+    "code": "600712",
+    "name": "南宁百货",
+    "reason": "百货零售+平陆运河+中华老字号",
+    "days": "4天3板",
+    "pct": 10.1075,
+    "price": 5.12,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 68962816.0,
+    "first_time": "10:36",
+    "last_time": "10:36",
+    "is_again": 0
+   },
+   {
+    "code": "603103",
+    "name": "横店影视",
+    "reason": "AI短剧+贺岁档+影视院线",
+    "days": "首板",
+    "pct": 10.0237,
+    "price": 18.55,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 51042180.0,
+    "first_time": "10:30",
+    "last_time": "10:30",
+    "is_again": 0
+   },
+   {
+    "code": "001230",
+    "name": "劲旅环境",
+    "reason": "环卫装备中标+无人环卫+DeepSeek概念",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 14.74,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 17490484.0,
+    "first_time": "10:25",
+    "last_time": "10:25",
+    "is_again": 0
+   },
+   {
+    "code": "002432",
+    "name": "九安医疗",
+    "reason": "DeepSeek拟IPO+大模型投资+AI医疗",
+    "days": "首板",
+    "pct": 9.998,
+    "price": 55.01,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 347002090.0,
+    "first_time": "09:30",
+    "last_time": "10:22",
+    "is_again": 1
+   },
+   {
+    "code": "001219",
+    "name": "青岛食品",
+    "reason": "青啤入主+休闲食品+青岛国资",
+    "days": "首板",
+    "pct": 10.0322,
+    "price": 17.11,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 104369494.0,
+    "first_time": "10:21",
+    "last_time": "10:21",
+    "is_again": 0
+   },
+   {
+    "code": "001338",
+    "name": "永顺泰",
+    "reason": "啤酒麦芽+特种麦芽",
+    "days": "首板",
+    "pct": 10.0363,
+    "price": 9.1,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 47351850.0,
+    "first_time": "09:45",
+    "last_time": "10:12",
+    "is_again": 1
+   },
+   {
+    "code": "300313",
+    "name": "天山生物",
+    "reason": "乳业+肉牛育种+活畜销售",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 11.4,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 51934980.0,
+    "first_time": "10:08",
+    "last_time": "10:08",
+    "is_again": 0
+   },
+   {
+    "code": "605011",
+    "name": "杭州热电",
+    "reason": "热电联产+集中供热+国企改革",
+    "days": "首板",
+    "pct": 9.9931,
+    "price": 15.96,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 48858364.0,
+    "first_time": "09:44",
+    "last_time": "10:03",
+    "is_again": 1
+   },
+   {
+    "code": "600396",
+    "name": "华电辽能",
+    "reason": "电力+央企",
+    "days": "首板",
+    "pct": 10.0358,
+    "price": 9.21,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 99836400.0,
+    "first_time": "09:56",
+    "last_time": "09:56",
+    "is_again": 0
+   },
+   {
+    "code": "002017",
+    "name": "东信和平",
+    "reason": "后量子密码+数字身份安全+央企",
+    "days": "3天3板",
+    "pct": 10.0,
+    "price": 17.38,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 158370330.0,
+    "first_time": "09:40",
+    "last_time": "09:55",
+    "is_again": 1
+   },
+   {
+    "code": "600797",
+    "name": "浙大网新",
+    "reason": "DeepSeek拟IPO+智算云服务+华为昇腾",
+    "days": "2天2板",
+    "pct": 10.0135,
+    "price": 8.13,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 146201030.0,
+    "first_time": "09:49",
+    "last_time": "09:49",
+    "is_again": 0
+   },
+   {
+    "code": "600126",
+    "name": "杭钢股份",
+    "reason": "DeepSeek拟IPO+杭钢云算力+浙江国资",
+    "days": "首板",
+    "pct": 10.0372,
+    "price": 5.92,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 105943521.0,
+    "first_time": "09:48",
+    "last_time": "09:48",
+    "is_again": 0
+   },
+   {
+    "code": "000812",
+    "name": "陕西金叶",
+    "reason": "烟草配套+高等教育+信托概念",
+    "days": "2天2板",
+    "pct": 10.0,
+    "price": 4.07,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 84580786.0,
+    "first_time": "09:47",
+    "last_time": "09:47",
+    "is_again": 0
+   },
+   {
+    "code": "002696",
+    "name": "百洋股份",
+    "reason": "鱼粉涨价+水产加工+政府补助",
+    "days": "4天3板",
+    "pct": 10.0567,
+    "price": 7.77,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 91618634.0,
+    "first_time": "09:45",
+    "last_time": "09:45",
+    "is_again": 0
+   },
+   {
+    "code": "000818",
+    "name": "航锦科技",
+    "reason": "DeepSeek概念+算力服务+超擎数智",
+    "days": "首板",
+    "pct": 10.0213,
+    "price": 10.32,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 88161840.0,
+    "first_time": "09:35",
+    "last_time": "09:42",
+    "is_again": 1
+   },
+   {
+    "code": "603370",
+    "name": "华新精科",
+    "reason": "董事长提议回购+人形机器人+关节电机铁芯",
+    "days": "3天3板",
+    "pct": 10.0073,
+    "price": 30.23,
+    "open_num": 2,
+    "limit_type": "T字板",
+    "order_amount": 60849695.0,
+    "first_time": "09:30",
+    "last_time": "09:41",
+    "is_again": 1
+   },
+   {
+    "code": "000759",
+    "name": "中百集团",
+    "reason": "零售+大消费+国企改革",
+    "days": "首板",
+    "pct": 9.9624,
+    "price": 5.85,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 77048987.0,
+    "first_time": "09:40",
+    "last_time": "09:40",
+    "is_again": 0
+   },
+   {
+    "code": "600127",
+    "name": "金健米业",
+    "reason": "乳业+湖南国资+粮油",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 9.57,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 251368490.0,
+    "first_time": "09:39",
+    "last_time": "09:39",
+    "is_again": 0
+   },
+   {
+    "code": "000530",
+    "name": "冰山冷热",
+    "reason": "冰雪工程+数据中心液冷+船舶制冷",
+    "days": "2天2板",
+    "pct": 9.9829,
+    "price": 12.89,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 210553960.0,
+    "first_time": "09:37",
+    "last_time": "09:37",
+    "is_again": 0
+   },
+   {
+    "code": "605179",
+    "name": "一鸣食品",
+    "reason": "大消费+乳业+再融资扩产",
+    "days": "4天3板",
+    "pct": 10.0232,
+    "price": 23.71,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 57874687.0,
+    "first_time": "09:31",
+    "last_time": "09:36",
+    "is_again": 1
+   },
+   {
+    "code": "600682",
+    "name": "南京新百",
+    "reason": "百货零售+健康养老+资产出售",
+    "days": "首板",
+    "pct": 10.0629,
+    "price": 5.25,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 34253100.0,
+    "first_time": "09:35",
+    "last_time": "09:35",
+    "is_again": 0
+   },
+   {
+    "code": "600356",
+    "name": "恒丰纸业",
+    "reason": "新型烟草用纸+HNB国标+卷烟纸出口",
+    "days": "首板",
+    "pct": 9.991,
+    "price": 12.22,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 44196734.0,
+    "first_time": "09:32",
+    "last_time": "09:34",
+    "is_again": 1
+   },
+   {
+    "code": "600719",
+    "name": "大连热电",
+    "reason": "热电联产+大连国资",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 6.16,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 50714664.0,
+    "first_time": "09:33",
+    "last_time": "09:33",
+    "is_again": 0
+   },
+   {
+    "code": "600149",
+    "name": "廊坊发展",
+    "reason": "供热+国企+京津冀",
+    "days": "首板",
+    "pct": 9.949,
+    "price": 4.31,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 26900434.0,
+    "first_time": "09:33",
+    "last_time": "09:33",
+    "is_again": 0
+   },
+   {
+    "code": "003039",
+    "name": "顺控发展",
+    "reason": "水务+固废处理+佛山国资",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 11.99,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 48602664.0,
+    "first_time": "09:32",
+    "last_time": "09:32",
+    "is_again": 0
+   },
+   {
+    "code": "600571",
+    "name": "信雅达",
+    "reason": "后量子密码+AI金融+DeepSeek概念",
+    "days": "首板",
+    "pct": 10.0461,
+    "price": 11.94,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 66123720.0,
+    "first_time": "09:31",
+    "last_time": "09:32",
+    "is_again": 1
+   },
+   {
+    "code": "002162",
+    "name": "悦心健康",
+    "reason": "康养机器人+养老服务+长护险",
+    "days": "首板",
+    "pct": 10.1156,
+    "price": 3.81,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 45490143.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "000030",
+    "name": "富奥股份",
+    "reason": "控股股东变更+电控减振器+机器人",
+    "days": "2天2板",
+    "pct": 9.973,
+    "price": 4.08,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 300536790.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "003032",
+    "name": "传智教育",
+    "reason": "AI具身智能+AI职业培训+人形机器人",
+    "days": "首板",
+    "pct": 10.0114,
+    "price": 9.67,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 101961447.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "000888",
+    "name": "峨眉山A",
+    "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+    "days": "3天3板",
+    "pct": 9.9924,
+    "price": 14.42,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 226126750.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "000721",
+    "name": "西安饮食",
+    "reason": "餐饮+资产出售+中华老字号+国企改革",
+    "days": "8天6板",
+    "pct": 9.988,
+    "price": 9.14,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 371787780.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   }
+  ],
+  "concept_up": 169,
+  "concept_total": 363,
+  "industry_up": 49,
+  "industry_total": 82
+ },
+ "hot_industry": [
+  {
+   "code": "881173",
+   "name": "小家电",
+   "pct": 4.0,
+   "amount": 112.56,
+   "score": 67.5,
+   "type": "行业",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": 26,
+   "leader": "",
+   "leader_pct": null,
+   "limit_up_hits": [],
+   "news_hits": [
+    {
+     "title": "小家电板块午后持续走高",
+     "url": "https://news.10jqka.com.cn/20261211/c682787869.shtml",
+     "time": "12-11 14:08",
+     "ctime": 1796969308,
+     "digest": "小家电板块午后持续走高，北鼎股份、欧圣电气涨超10%，德尔玛、石头科技、德豪润达、科沃斯、九阳股份跟涨。",
+     "weight": 3,
+     "match": [
+      "小家电"
+     ]
+    },
+    {
+     "title": "A股收评：创业板指午后震荡回升收跌0.96%，小家电、教育、旅游及酒店板块涨幅居前",
+     "url": "https://news.10jqka.com.cn/20261211/c682789210.shtml",
+     "time": "12-11 15:00",
+     "ctime": 1796972455,
+     "digest": "A股收盘，三大指数集体下跌，上证指数跌0.65%，深证成指跌1.03%，创业板指跌0.96%，北证50跌1.58%，科创50指数跌2.82%。全市场成交额17247亿元，较上日放量461亿元，全市场超2900只个股上涨。板块题材上，小家电、教育、旅游及酒店、乳业、造纸板块涨幅居前；贵金属、光刻机、半导体、电子化学品、先",
+     "weight": 2,
+     "match": [
+      "小家电"
+     ]
+    },
+    {
+     "title": "创业板指午后持续拉升翻红",
+     "url": "https://news.10jqka.com.cn/20261211/c682788608.shtml",
+     "time": "12-11 14:39",
+     "ctime": 1796971182,
+     "digest": "创业板指午后持续拉升翻红，CPO板块拉升，小家电、零售、旅游及酒店板块涨幅居前。",
+     "weight": 1,
+     "match": [
+      "小家电"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "小家电"
+   ],
+   "top_stocks": [],
+   "intro": "",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.00%，成交额 112.56 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《小家电板块午后持续走高》：小家电板块午后持续走高，北鼎股份、欧圣电气涨超10%，德尔玛、石头科技、德豪润达、科沃斯、九阳股份跟涨。…"
+    },
+    {
+     "type": "解读",
+     "text": "消息驱动型：小家电板块午后持续走高，属于事件催化下的板块进攻，持续性看后续催化能否接力。"
+    }
+   ],
+   "summary": "小家电涨 4.00%，成交额 112.56 亿元。消息面：小家电板块午后持续走高。",
+   "rank": 1,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881178",
+   "name": "教育",
+   "pct": 3.69,
+   "amount": 18.9,
+   "score": 56.6,
+   "type": "行业",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": 15,
+   "leader": "",
+   "leader_pct": null,
+   "limit_up_hits": [
+    {
+     "code": "003032",
+     "name": "传智教育",
+     "reason": "AI具身智能+AI职业培训+人形机器人",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "教育板块短线拉升 传智教育涨停",
+     "url": "https://news.10jqka.com.cn/20261211/c682775905.shtml",
+     "time": "12-11 09:31",
+     "ctime": 1796952704,
+     "digest": "教育板块短线拉升，传智教育涨停，全通教育、行动教育、昂立教育、中公教育跟涨。",
+     "weight": 3,
+     "match": [
+      "教育"
+     ]
+    },
+    {
+     "title": "A股收评：创业板指午后震荡回升收跌0.96%，小家电、教育、旅游及酒店板块涨幅居前",
+     "url": "https://news.10jqka.com.cn/20261211/c682789210.shtml",
+     "time": "12-11 15:00",
+     "ctime": 1796972455,
+     "digest": "A股收盘，三大指数集体下跌，上证指数跌0.65%，深证成指跌1.03%，创业板指跌0.96%，北证50跌1.58%，科创50指数跌2.82%。全市场成交额17247亿元，较上日放量461亿元，全市场超2900只个股上涨。板块题材上，小家电、教育、旅游及酒店、乳业、造纸板块涨幅居前；贵金属、光刻机、半导体、电子化学品、先",
+     "weight": 2,
+     "match": [
+      "教育"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "教育"
+   ],
+   "top_stocks": [],
+   "intro": "",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +3.69%，成交额 18.90 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 1 只涨停股给出直接催化 — 传智教育（首板）：AI具身智能+AI职业培训+人形机器人。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《教育板块短线拉升 传智教育涨停》：教育板块短线拉升，传智教育涨停，全通教育、行动教育、昂立教育、中公教育跟涨。…"
+    },
+    {
+     "type": "解读",
+     "text": "消息驱动型：教育板块短线拉升 传智教育涨停，板块内另有 1 只涨停跟随，属于事件催化下的板块进攻，持续性看后续催化能否接力。"
+    }
+   ],
+   "summary": "教育涨 3.69%，成交额 18.90 亿元。涨停催化：传智教育（AI具身智能+AI职业培训+人形机器人） 消息面：教育板块短线拉升 传智教育涨停。",
+   "rank": 2,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881174",
+   "name": "厨卫电器",
+   "pct": 3.44,
+   "amount": 15.5,
+   "score": 52.6,
+   "type": "行业",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": 9,
+   "leader": "",
+   "leader_pct": null,
+   "limit_up_hits": [],
+   "news_hits": [
+    {
+     "title": "A股午评：创业板指低开震荡半日跌2.14%，贵金属板块及算力硬件股重挫",
+     "url": "https://news.10jqka.com.cn/20261211/c682782358.shtml",
+     "time": "12-11 11:30",
+     "ctime": 1796959854,
+     "digest": "A股三大指数早盘集体下跌，截至午盘，上证指数跌1.02%，深证成指跌1.91%，创业板指跌2.14%，北证50跌2.76%，科创50指数跌3.63%。全市场成交额9824亿元，较上日缩量1164亿元，全市场超3800只个股下跌。板块题材上，乳业、教育、旅游及酒店、厨卫电器、粮食概念板块涨幅居前；贵金属、光刻机、半导体、",
+     "weight": 1,
+     "match": [
+      "厨卫电器"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "keywords": [
+    "厨卫电器"
+   ],
+   "top_stocks": [],
+   "intro": "",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +3.44%，成交额 15.50 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《A股午评：创业板指低开震荡半日跌2.14%，贵金属板块及算力硬件股重挫》。"
+    },
+    {
+     "type": "解读",
+     "text": "资金/权重驱动型：当日无直接涨停股或强快讯催化，板块主要靠大市值权重与龙头带动，短线爆发力弱于涨停驱动型，跟踪资金能否连续流入。"
+    }
+   ],
+   "summary": "厨卫电器涨 3.44%，成交额 15.50 亿元。无直接涨停/快讯催化，属资金与权重带动的联动上涨。",
+   "rank": 3,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881160",
+   "name": "旅游及酒店",
+   "pct": 2.76,
+   "amount": 107.07,
+   "score": 48.5,
+   "type": "行业",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": 35,
+   "leader": "",
+   "leader_pct": null,
+   "limit_up_hits": [
+    {
+     "code": "600706",
+     "name": "曲江文旅",
+     "reason": "景区运营+非遗文旅+西安国资",
+     "days": "首板",
+     "pct": 10.04,
+     "is_leader": false
+    },
+    {
+     "code": "000978",
+     "name": "桂林旅游",
+     "reason": "旅游酒店+康养冬游+闲置资产处置",
+     "days": "2天2板",
+     "pct": 10.01,
+     "is_leader": false
+    },
+    {
+     "code": "000888",
+     "name": "峨眉山A",
+     "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false
+    },
+    {
+     "code": "000721",
+     "name": "西安饮食",
+     "reason": "餐饮+资产出售+中华老字号+国企改革",
+     "days": "8天6板",
+     "pct": 9.99,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "旅游及酒店板块高开，西安饮食、峨眉山A涨停",
+     "url": "https://news.10jqka.com.cn/20261211/c682775794.shtml",
+     "time": "12-11 09:28",
+     "ctime": 1796952534,
+     "digest": "旅游及酒店板块高开，西安饮食涨停，峨眉山A3连板，西藏旅游、桂林旅游、云南旅游跟涨。",
+     "weight": 3,
+     "match": [
+      "旅游及酒店"
+     ]
+    },
+    {
+     "title": "A股收评：创业板指午后震荡回升收跌0.96%，小家电、教育、旅游及酒店板块涨幅居前",
+     "url": "https://news.10jqka.com.cn/20261211/c682789210.shtml",
+     "time": "12-11 15:00",
+     "ctime": 1796972455,
+     "digest": "A股收盘，三大指数集体下跌，上证指数跌0.65%，深证成指跌1.03%，创业板指跌0.96%，北证50跌1.58%，科创50指数跌2.82%。全市场成交额17247亿元，较上日放量461亿元，全市场超2900只个股上涨。板块题材上，小家电、教育、旅游及酒店、乳业、造纸板块涨幅居前；贵金属、光刻机、半导体、电子化学品、先",
+     "weight": 2,
+     "match": [
+      "旅游及酒店"
+     ]
+    },
+    {
+     "title": "创业板指午后持续拉升翻红",
+     "url": "https://news.10jqka.com.cn/20261211/c682788608.shtml",
+     "time": "12-11 14:39",
+     "ctime": 1796971182,
+     "digest": "创业板指午后持续拉升翻红，CPO板块拉升，小家电、零售、旅游及酒店板块涨幅居前。",
+     "weight": 1,
+     "match": [
+      "旅游及酒店"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "旅游及酒店"
+   ],
+   "top_stocks": [],
+   "intro": "",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.76%，成交额 107.07 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 4 只涨停股给出直接催化 — 曲江文旅（首板）：景区运营+非遗文旅+西安国资；桂林旅游（2天2板）：旅游酒店+康养冬游+闲置资产处置；峨眉山A（3天3板）：综艺+冰雪旅游+乐山机场通航+文旅产业；西安饮食（8天6板）：餐饮+资产出售+中华老字号+国企改革。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《旅游及酒店板块高开，西安饮食、峨眉山A涨停》：旅游及酒店板块高开，西安饮食涨停，峨眉山A3连板，西藏旅游、桂林旅游、云南旅游跟涨。…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：旅游及酒店板块高开，西安饮食、峨眉山A涨停，叠加板块内 4 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "旅游及酒店涨 2.76%，成交额 107.07 亿元。涨停催化：曲江文旅（景区运营+非遗文旅+西安国资）、桂林旅游（旅游酒店+康养冬游+闲置资产处置）、峨眉山A（综艺+冰雪旅游+乐山机场通航+文旅产业） 消息面：旅游及酒店板块高开，西安饮食、峨眉山A涨停。",
+   "rank": 4,
+   "prev_rank": 4,
+   "rank_change": 0,
+   "status": "延续"
+  },
+  {
+   "code": "881145",
+   "name": "电力",
+   "pct": 1.58,
+   "amount": 357.41,
+   "score": 47.5,
+   "type": "行业",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": 99,
+   "leader": "",
+   "leader_pct": null,
+   "limit_up_hits": [
+    {
+     "code": "600719",
+     "name": "大连热电",
+     "reason": "热电联产+大连国资",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    },
+    {
+     "code": "600149",
+     "name": "廊坊发展",
+     "reason": "供热+国企+京津冀",
+     "days": "首板",
+     "pct": 9.95,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "美国德州电网运营商推迟18个AI项目，引发对数据中心建设的担忧",
+     "url": "https://news.10jqka.com.cn/20261211/c682779041.shtml",
+     "time": "12-11 10:22",
+     "ctime": 1796955733,
+     "digest": "当地时间12月10日，据报道，在得克萨斯州州长格雷格·阿博特（Greg Abbott）下令对总值数十亿美元的项目进行审计后，该州推迟了18个与人工智能（AI）相关的开发项目。得克萨斯州电力可靠性委员会（ERCOT）做出的这一决定涉及约11吉瓦（GW）的预计电力需求。报道称，这些项目的延期，加剧了市场对于AI基础设施建设",
+     "weight": 3,
+     "match": [
+      "电网"
+     ]
+    },
+    {
+     "title": "电力板块异动走高",
+     "url": "https://news.10jqka.com.cn/20261211/c682776594.shtml",
+     "time": "12-11 09:36",
+     "ctime": 1796952966,
+     "digest": "电力板块异动走高，立新能源、大连热电、廊坊发展涨停，杭州热电、新中港、西昌电力跟涨。",
+     "weight": 2,
+     "match": [
+      "电力"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "电力",
+    "电价",
+    "电网"
+   ],
+   "top_stocks": [],
+   "intro": "",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +1.58%，成交额 357.41 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 2 只涨停股给出直接催化 — 大连热电（首板）：热电联产+大连国资；廊坊发展（首板）：供热+国企+京津冀。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《美国德州电网运营商推迟18个AI项目，引发对数据中心建设的担忧》：当地时间12月10日，据报道，在得克萨斯州州长格雷格·阿博特（Greg Abbott）下令对总值数十亿美元的项目进行审计后，该州推迟了18个…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：美国德州电网运营商推迟18个AI项目，引发对数据中心建设的担忧，叠加板块内 2 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "电力涨 1.58%，成交额 357.41 亿元。涨停催化：大连热电（热电联产+大连国资）、廊坊发展（供热+国企+京津冀） 消息面：美国德州电网运营商推迟18个AI项目，引发对数据中心建设的担忧。",
+   "rank": 5,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881158",
+   "name": "零售",
+   "pct": 2.13,
+   "amount": 190.61,
+   "score": 44.7,
+   "type": "行业",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": 71,
+   "leader": "",
+   "leader_pct": null,
+   "limit_up_hits": [
+    {
+     "code": "600712",
+     "name": "南宁百货",
+     "reason": "百货零售+平陆运河+中华老字号",
+     "days": "4天3板",
+     "pct": 10.11,
+     "is_leader": false
+    },
+    {
+     "code": "601086",
+     "name": "国芳集团",
+     "reason": "零售+三季报增长+甘肃",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false
+    },
+    {
+     "code": "000759",
+     "name": "中百集团",
+     "reason": "零售+大消费+国企改革",
+     "days": "首板",
+     "pct": 9.96,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "零售"
+   ],
+   "top_stocks": [],
+   "intro": "",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.13%，成交额 190.61 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 3 只涨停股给出直接催化 — 南宁百货（4天3板）：百货零售+平陆运河+中华老字号；国芳集团（首板）：零售+三季报增长+甘肃；中百集团（首板）：零售+大消费+国企改革。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：南宁百货（4天3板）带动题材扩散，催化为“百货零售+平陆运河+中华老字号”；板块内共 3 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "零售涨 2.13%，成交额 190.61 亿元。涨停催化：南宁百货（百货零售+平陆运河+中华老字号）、国芳集团（零售+三季报增长+甘肃）、中百集团（零售+大消费+国企改革）。",
+   "rank": 6,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  }
+ ],
+ "hot_concept": [
+  {
+   "code": "885951",
+   "name": "预制菜",
+   "pct": 2.01,
+   "amount": 291.74,
+   "score": 69.0,
+   "type": "概念",
+   "cid": "308814",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "预制菜是运用现代标准化流水作业，对菜品原料进行前期准备工作，简化制作步骤，经过卫生、科学包装，再通过加热或蒸炒等方式，就能直接食用的便捷菜品。有机构预测，2021年我国预制菜市场规模达3459亿元，未来6-7年或超万亿规模，被称作“下一个万亿餐饮市场”。",
+   "limit_up_hits": [
+    {
+     "code": "600467",
+     "name": "好当家",
+     "reason": "海参全产业链+养殖业+预制菜",
+     "days": "4天3板",
+     "pct": 10.09,
+     "is_leader": false
+    },
+    {
+     "code": "002696",
+     "name": "百洋股份",
+     "reason": "鱼粉涨价+水产加工+政府补助",
+     "days": "4天3板",
+     "pct": 10.06,
+     "is_leader": false
+    },
+    {
+     "code": "600127",
+     "name": "金健米业",
+     "reason": "乳业+湖南国资+粮油",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    },
+    {
+     "code": "603755",
+     "name": "日辰股份",
+     "reason": "大消费+复合调味品+烘焙食品",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false
+    },
+    {
+     "code": "000721",
+     "name": "西安饮食",
+     "reason": "餐饮+资产出售+中华老字号+国企改革",
+     "days": "8天6板",
+     "pct": 9.99,
+     "is_leader": false
+    },
+    {
+     "code": "000759",
+     "name": "中百集团",
+     "reason": "零售+大消费+国企改革",
+     "days": "首板",
+     "pct": 9.96,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "预制菜"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.01%，成交额 291.74 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 6 只涨停股给出直接催化 — 好当家（4天3板）：海参全产业链+养殖业+预制菜；百洋股份（4天3板）：鱼粉涨价+水产加工+政府补助；金健米业（首板）：乳业+湖南国资+粮油；日辰股份（首板）：大消费+复合调味品+烘焙食品。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：好当家（4天3板）带动题材扩散，催化为“海参全产业链+养殖业+预制菜”；板块内共 6 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "预制菜涨 2.01%，成交额 291.74 亿元。涨停催化：好当家（海参全产业链+养殖业+预制菜）、百洋股份（鱼粉涨价+水产加工+政府补助）、金健米业（乳业+湖南国资+粮油）。",
+   "rank": 1,
+   "prev_rank": 3,
+   "rank_change": 2,
+   "status": "延续"
+  },
+  {
+   "code": "886095",
+   "name": "IP经济(谷子经济)",
+   "pct": 1.52,
+   "amount": 506.39,
+   "score": 62.8,
+   "type": "概念",
+   "cid": "309174",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "“谷子经济”是一种以年轻人为主的消费经济形式，主要涉及二次元文化产品。所谓“谷子”，音译自“Goods”，指二次元周边，常见的比如：“吧唧”指的是badge徽章，透卡是印着动漫人物的透明卡片，镭射票就是PVC材料印刷的长条小卡片，除此之外还有流沙麻将、钥匙扣、立牌等。 (同花顺联合德邦商社团队共创IP经济(谷子经济)概念指数，指数代码886095)",
+   "limit_up_hits": [
+    {
+     "code": "002191",
+     "name": "劲嘉股份",
+     "reason": "新型烟草+司法拍卖落地+烟标",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false
+    },
+    {
+     "code": "600682",
+     "name": "南京新百",
+     "reason": "百货零售+健康养老+资产出售",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false
+    },
+    {
+     "code": "600706",
+     "name": "曲江文旅",
+     "reason": "景区运营+非遗文旅+西安国资",
+     "days": "首板",
+     "pct": 10.04,
+     "is_leader": false
+    },
+    {
+     "code": "603103",
+     "name": "横店影视",
+     "reason": "AI短剧+贺岁档+影视院线",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "000888",
+     "name": "峨眉山A",
+     "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false
+    },
+    {
+     "code": "601086",
+     "name": "国芳集团",
+     "reason": "零售+三季报增长+甘肃",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "IP经济(谷子经济)",
+    "IP经济",
+    "谷子经济"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +1.52%，成交额 506.39 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 6 只涨停股给出直接催化 — 劲嘉股份（首板）：新型烟草+司法拍卖落地+烟标；南京新百（首板）：百货零售+健康养老+资产出售；曲江文旅（首板）：景区运营+非遗文旅+西安国资；横店影视（首板）：AI短剧+贺岁档+影视院线。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：劲嘉股份（首板）带动题材扩散，催化为“新型烟草+司法拍卖落地+烟标”；板块内共 6 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "IP经济(谷子经济)涨 1.52%，成交额 506.39 亿元。涨停催化：劲嘉股份（新型烟草+司法拍卖落地+烟标）、南京新百（百货零售+健康养老+资产出售）、曲江文旅（景区运营+非遗文旅+西安国资）。",
+   "rank": 2,
+   "prev_rank": 4,
+   "rank_change": 2,
+   "status": "延续"
+  },
+  {
+   "code": "885876",
+   "name": "网红经济",
+   "pct": 1.65,
+   "amount": 283.32,
+   "score": 62.5,
+   "type": "概念",
+   "cid": "308630",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "网红经济是以年轻貌美的时尚达人为形象代表，以红人的品味和眼光为主导，进行选款和视觉推广，在社交媒体上聚集人气，依托庞大的粉丝群体进行定向营销，从而将粉丝转化为购买力的一个过程。",
+   "limit_up_hits": [
+    {
+     "code": "001219",
+     "name": "青岛食品",
+     "reason": "青啤入主+休闲食品+青岛国资",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "网红经济"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +1.65%，成交额 283.32 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 1 只涨停股给出直接催化 — 青岛食品（首板）：青啤入主+休闲食品+青岛国资。"
+    },
+    {
+     "type": "解读",
+     "text": "局部涨停带动型：仅 青岛食品（首板，青啤入主+休闲食品+青岛国资）涨停，扩散力度有限；同时无强快讯催化，更偏向资金推动的权重/龙头行情。"
+    }
+   ],
+   "summary": "网红经济涨 1.65%，成交额 283.32 亿元。涨停催化：青岛食品（青啤入主+休闲食品+青岛国资）。",
+   "rank": 3,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885924",
+   "name": "共同富裕示范区",
+   "pct": 1.31,
+   "amount": 485.84,
+   "score": 59.7,
+   "type": "概念",
+   "cid": "308732",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "《中共中央国务院关于支持浙江高质量发展建设共同富裕示范区的意见》10日发布。《意见》明确，到2025年，浙江省推动高质量发展建设共同富裕示范区取得明显实质性进展。到2035年，浙江省高质量发展取得更大成就，基本实现共同富裕。",
+   "limit_up_hits": [
+    {
+     "code": "300766",
+     "name": "每日互动",
+     "reason": "DeepSeek拟IPO+数据要素+定增落地",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false
+    },
+    {
+     "code": "603103",
+     "name": "横店影视",
+     "reason": "AI短剧+贺岁档+影视院线",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "605179",
+     "name": "一鸣食品",
+     "reason": "大消费+乳业+再融资扩产",
+     "days": "4天3板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "605378",
+     "name": "野马电池",
+     "reason": "锌锰电池+海外基地+锂锰扣式电池",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "DeepSeek拟IPO+智算云服务+华为昇腾",
+     "days": "2天2板",
+     "pct": 10.01,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "共同富裕示范区"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +1.31%，成交额 485.84 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 6 只涨停股给出直接催化 — 每日互动（首板）：DeepSeek拟IPO+数据要素+定增落地；信雅达（首板）：后量子密码+AI金融+DeepSeek概念；横店影视（首板）：AI短剧+贺岁档+影视院线；一鸣食品（4天3板）：大消费+乳业+再融资扩产。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：每日互动（首板）带动题材扩散，催化为“DeepSeek拟IPO+数据要素+定增落地”；板块内共 6 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "共同富裕示范区涨 1.31%，成交额 485.84 亿元。涨停催化：每日互动（DeepSeek拟IPO+数据要素+定增落地）、信雅达（后量子密码+AI金融+DeepSeek概念）、横店影视（AI短剧+贺岁档+影视院线）。",
+   "rank": 4,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885540",
+   "name": "三胎概念",
+   "pct": 1.29,
+   "amount": 464.76,
+   "score": 59.4,
+   "type": "概念",
+   "cid": "300891",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "中共中央政治局2021年5月31日召开会议，会议指出，进一步优化生育政策，实施一对夫妻可以生育三个子女政策及配套支持措施，有利于改善我国人口结构、落实积极应对人口老龄化国家战略、保持我国人力资源禀赋优势。",
+   "limit_up_hits": [
+    {
+     "code": "002162",
+     "name": "悦心健康",
+     "reason": "康养机器人+养老服务+长护险",
+     "days": "首板",
+     "pct": 10.12,
+     "is_leader": false
+    },
+    {
+     "code": "001219",
+     "name": "青岛食品",
+     "reason": "青啤入主+休闲食品+青岛国资",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false
+    },
+    {
+     "code": "605179",
+     "name": "一鸣食品",
+     "reason": "大消费+乳业+再融资扩产",
+     "days": "4天3板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "002599",
+     "name": "盛通股份",
+     "reason": "AI教育+机器人+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "三胎概念",
+    "三胎"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +1.29%，成交额 464.76 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 4 只涨停股给出直接催化 — 悦心健康（首板）：康养机器人+养老服务+长护险；青岛食品（首板）：青啤入主+休闲食品+青岛国资；一鸣食品（4天3板）：大消费+乳业+再融资扩产；盛通股份（首板）：AI教育+机器人+DeepSeek概念。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：悦心健康（首板）带动题材扩散，催化为“康养机器人+养老服务+长护险”；板块内共 4 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "三胎概念涨 1.29%，成交额 464.76 亿元。涨停催化：悦心健康（康养机器人+养老服务+长护险）、青岛食品（青啤入主+休闲食品+青岛国资）、一鸣食品（大消费+乳业+再融资扩产）。",
+   "rank": 5,
+   "prev_rank": 5,
+   "rank_change": 0,
+   "status": "延续"
+  },
+  {
+   "code": "885462",
+   "name": "乳业",
+   "pct": 2.72,
+   "amount": 122.83,
+   "score": 57.2,
+   "type": "概念",
+   "cid": "300983",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "乳业是一个涵盖奶牛养殖、乳制品加工、销售等多个环节的综合性行业。?乳业在全球范围内都具有重要的经济地位，不仅为消费者提供日常所需的乳制品，还对农业和食品加工产业有着深远的影响。",
+   "limit_up_hits": [
+    {
+     "code": "300313",
+     "name": "天山生物",
+     "reason": "乳业+肉牛育种+活畜销售",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "001219",
+     "name": "青岛食品",
+     "reason": "青啤入主+休闲食品+青岛国资",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false
+    },
+    {
+     "code": "605179",
+     "name": "一鸣食品",
+     "reason": "大消费+乳业+再融资扩产",
+     "days": "4天3板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "600127",
+     "name": "金健米业",
+     "reason": "乳业+湖南国资+粮油",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "贝莱德（BlackRock）对蒙牛乳业的多头持仓比例降至5.7%",
+     "url": "https://news.10jqka.com.cn/20261211/c682801954.shtml",
+     "time": "12-11 17:10",
+     "ctime": 1796980221,
+     "digest": "据香港交易所披露，贝莱德（BlackRock）对中国蒙牛乳业有限公司的多头持仓比例于2026年12月8日从6.15%降至5.7%。",
+     "weight": 3,
+     "match": [
+      "乳业"
+     ]
+    },
+    {
+     "title": "乳业板块直线拉升，一鸣食品涨停",
+     "url": "https://news.10jqka.com.cn/20261211/c682775925.shtml",
+     "time": "12-11 09:32",
+     "ctime": 1796952734,
+     "digest": "乳业板块直线拉升，一鸣食品涨停，妙可蓝多、立高食品、金健米业、品渥食品、青岛食品跟涨。",
+     "weight": 3,
+     "match": [
+      "乳业"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "乳业"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.72%，成交额 122.83 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 4 只涨停股给出直接催化 — 天山生物（首板）：乳业+肉牛育种+活畜销售；青岛食品（首板）：青啤入主+休闲食品+青岛国资；一鸣食品（4天3板）：大消费+乳业+再融资扩产；金健米业（首板）：乳业+湖南国资+粮油。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《贝莱德（BlackRock）对蒙牛乳业的多头持仓比例降至5.7%》：据香港交易所披露，贝莱德（BlackRock）对中国蒙牛乳业有限公司的多头持仓比例于2026年12月8日从6.15%降至5.7%。…；《乳业板块直线拉升，一鸣食品涨停》：乳业板块直线拉升，一鸣食品涨停，妙可蓝多、立高食品、金健米业、品渥食品、青岛食品跟涨。…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：贝莱德（BlackRock）对蒙牛乳业的多头持仓比例降至5.7%，叠加板块内 4 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "乳业涨 2.72%，成交额 122.83 亿元。涨停催化：天山生物（乳业+肉牛育种+活畜销售）、青岛食品（青啤入主+休闲食品+青岛国资）、一鸣食品（大消费+乳业+再融资扩产） 消息面：贝莱德（BlackRock）对蒙牛乳业的多头持仓比例降至5.7%。",
+   "rank": 6,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  }
+ ],
+ "rotation": {
+  "has_prev": true,
+  "prev_date": "2026-12-10",
+  "prev_mode": "market",
+  "new": [
+   {
+    "name": "小家电",
+    "type": "行业",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 4.0
+   },
+   {
+    "name": "教育",
+    "type": "行业",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 3.69
+   },
+   {
+    "name": "厨卫电器",
+    "type": "行业",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 3.44
+   },
+   {
+    "name": "电力",
+    "type": "行业",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 1.58
+   },
+   {
+    "name": "零售",
+    "type": "行业",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.13
+   },
+   {
+    "name": "网红经济",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 1.65
+   },
+   {
+    "name": "共同富裕示范区",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 1.31
+   },
+   {
+    "name": "乳业",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.72
+   }
+  ],
+  "continued": [
+   {
+    "name": "旅游及酒店",
+    "type": "行业",
+    "rank": 4,
+    "prev_rank": 4,
+    "pct": 2.76
+   },
+   {
+    "name": "预制菜",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": 3,
+    "pct": 2.01
+   },
+   {
+    "name": "IP经济(谷子经济)",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": 4,
+    "pct": 1.52
+   },
+   {
+    "name": "三胎概念",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": 5,
+    "pct": 1.29
+   }
+  ],
+  "dropped": [
+   {
+    "name": "白酒",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "饮料制造",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "半导体",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "食品加工制造",
+    "type": "行业",
+    "prev_rank": 5
+   },
+   {
+    "name": "软件开发",
+    "type": "行业",
+    "prev_rank": 6
+   },
+   {
+    "name": "白酒概念",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "旅游概念",
+    "type": "概念",
+    "prev_rank": 2
+   },
+   {
+    "name": "NFT概念",
+    "type": "概念",
+    "prev_rank": 6
+   }
+  ],
+  "new_industry": [
+   {
+    "name": "小家电",
+    "type": "行业",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 4.0
+   },
+   {
+    "name": "教育",
+    "type": "行业",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 3.69
+   },
+   {
+    "name": "厨卫电器",
+    "type": "行业",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 3.44
+   },
+   {
+    "name": "电力",
+    "type": "行业",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 1.58
+   },
+   {
+    "name": "零售",
+    "type": "行业",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.13
+   }
+  ],
+  "new_concept": [
+   {
+    "name": "网红经济",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 1.65
+   },
+   {
+    "name": "共同富裕示范区",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 1.31
+   },
+   {
+    "name": "乳业",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.72
+   }
+  ],
+  "dropped_industry": [
+   {
+    "name": "白酒",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "饮料制造",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "半导体",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "食品加工制造",
+    "type": "行业",
+    "prev_rank": 5
+   },
+   {
+    "name": "软件开发",
+    "type": "行业",
+    "prev_rank": 6
+   }
+  ],
+  "dropped_concept": [
+   {
+    "name": "白酒概念",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "旅游概念",
+    "type": "概念",
+    "prev_rank": 2
+   },
+   {
+    "name": "NFT概念",
+    "type": "概念",
+    "prev_rank": 6
+   }
+  ]
+ },
+ "note": "盘后补录：该交易日 16:00 任务未执行，事后补抓同花顺数据重建。板块涨跌幅与成交额来自同花顺板块/概念指数日K线，涨停池（含涨停原因、连板高度、炸板数）按历史日期回溯，7×24 快讯按时间回放；当日主力资金流（流入/流出/净流入）与概念事件未保留、无法回溯，故本日不含资金流指标，涨停归因与轮动结论仅供参考；个股概念归属取当前 F10 快照，历史口径略有偏差。",
+ "brief": {
+  "headline": "盘后补录：小家电领涨，涨停 57 家",
+  "highlights": [
+   "行业主线：小家电（+4.00%，成交 113 亿）、教育（+3.69%，成交 19 亿）、厨卫电器（+3.44%，成交 16 亿） 领涨；涨停 57 家（较前日 -2 家），最高板 9天5板。",
+   "概念热度：预制菜（+2.01%）、IP经济(谷子经济)（+1.52%）、网红经济（+1.65%）、共同富裕示范区（+1.31%） 居前。",
+   "指数：上证指数 -0.65%，深证成指 -1.03%，创业板指 -0.96%，科创50 -2.82%。",
+   "本日为盘后补录：板块涨幅与成交额为板块指数日K线口径，涨停与快讯为历史回溯，不含当日主力资金流。"
+  ]
+ }
+}

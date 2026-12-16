@@ -1,0 +1,98 @@
+[
+ {
+  "date": "2026-12-15",
+  "mode": "full",
+  "label": "收盘复盘",
+  "top_industry": "半导体",
+  "top_concept": "第三代半导体",
+  "limit_up": 40
+ },
+ {
+  "date": "2026-12-14",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "电网设备",
+  "top_concept": "抽水蓄能",
+  "limit_up": 50
+ },
+ {
+  "date": "2026-12-11",
+  "mode": "full",
+  "label": "盘后补录",
+  "top_industry": "小家电",
+  "top_concept": "预制菜",
+  "limit_up": 57
+ },
+ {
+  "date": "2026-12-10",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "白酒",
+  "top_concept": "白酒概念",
+  "limit_up": 59
+ },
+ {
+  "date": "2026-12-09",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "计算机设备",
+  "top_concept": "量子科技",
+  "limit_up": 53
+ },
+ {
+  "date": "2026-12-08",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "半导体",
+  "top_concept": "航空发动机",
+  "limit_up": 108
+ },
+ {
+  "date": "2026-12-07",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "白酒",
+  "top_concept": "白酒概念",
+  "limit_up": 51
+ },
+ {
+  "date": "2026-12-04",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "白酒",
+  "top_concept": "",
+  "limit_up": 37
+ },
+ {
+  "date": "2026-12-03",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "软件开发",
+  "top_concept": "量子科技",
+  "limit_up": 87
+ },
+ {
+  "date": "2026-12-02",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "IT服务",
+  "top_concept": "华为昇腾",
+  "limit_up": 83
+ },
+ {
+  "date": "2026-12-01",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "小金属",
+  "top_concept": "稀土永磁",
+  "limit_up": 64
+ },
+ {
+  "date": "2026-11-30",
+  "mode": "market",
+  "label": "行情回测",
+  "top_industry": "半导体",
+  "top_concept": "国家大基金持股",
+  "limit_up": 221
+ }
+]
