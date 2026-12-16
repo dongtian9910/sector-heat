@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-16",
+  "mode": "full",
+  "label": "收盘复盘",
+  "top_industry": "通信设备",
+  "top_concept": "人形机器人",
+  "limit_up": 32
+ },
+ {
   "date": "2026-12-15",
   "mode": "full",
   "label": "收盘复盘",
