@@ -1,12 +1,12 @@
-=== python scripts/catchup.py (2026-12-16 17:09:57) ===
+=== python scripts/catchup.py (2026-12-17 17:02:48) ===
 [catchup] no missing trading days
-=== python scripts/collect.py (2026-12-16 17:10:00) ===
-[collect] trade date 2026-12-16 (收盘复盘), prev 2026-12-15
-[concept] final rows 387
-[collect] concepts 387, industries 90, limit_up 32, prev_limit_up 40, news 300, events 10
-[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-16.json
-  hot_industry: 1.通信设备 +1.09% 64.5 (涨停1) | 2.半导体 +0.44% 59.8 (涨停1) | 3.自动化设备 +1.44% 56.1 (涨停2) | 4.消费电子 +1.13% 49.5 (涨停1) | 5.元件 +1.23% 48.2 (涨停0) | 6.软件开发 +0.32% 34.6 (涨停2) | 7.能源金属 +1.61% 29.5 (涨停1) | 8.电池 +0.46% 29.2 (涨停0)
-  hot_concept : 1.人形机器人 +0.89% 60.6 (涨停8,新闻3) | 2.共封装光学(CPO) +1.31% 60.4 (涨停2,新闻3) | 3.智能音箱 +1.49% 59.9 (涨停2,新闻0) | 4.英伟达概念 +0.82% 58.6 (涨停1,新闻3) | 5.消费电子概念 +0.60% 55.7 (涨停5,新闻2) | 6.智能穿戴 +0.60% 53.3 (涨停1,新闻1) | 7.同花顺新质50 +0.83% 53.0 (涨停1,新闻0) | 8.机器人概念 +0.13% 52.9 (涨停14,新闻3) | 9.2026三季报预增 +0.72% 52.5 (涨停1,新闻0) | 10.富士康概念 +1.03% 52.4 (涨停2,新闻0)
-  brief: 2026-12-16 通信设备领衔，涨停 32 家情绪小幅降温
-=== python scripts/build_site.py (2026-12-16 17:11:32) ===
-[build] site/index.html 595 KB | reports 3 | history 10 | dates 13
+=== python scripts/collect.py (2026-12-17 17:02:51) ===
+[collect] trade date 2026-12-17 (收盘复盘), prev 2026-12-16
+[concept] final rows 386
+[collect] concepts 386, industries 90, limit_up 47, prev_limit_up 32, news 300, events 10
+[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-17.json
+  hot_industry: 1.通信设备 +1.76% 73.3 (涨停5) | 2.消费电子 +2.46% 63.2 (涨停3) | 3.元件 +1.02% 48.3 (涨停0) | 4.汽车零部件 +0.81% 46.1 (涨停5) | 5.半导体 +0.48% 44.5 (涨停1) | 6.通用设备 +0.98% 35.8 (涨停1) | 7.IT服务 +0.18% 35.6 (涨停3) | 8.软件开发 +1.56% 32.4 (涨停1)
+  hot_concept : 1.数字货币 +1.96% 72.4 (涨停3,新闻2) | 2.量子科技 +2.14% 69.2 (涨停3,新闻2) | 3.网络安全 +1.81% 54.8 (涨停9,新闻2) | 4.智能音箱 +2.31% 52.7 (涨停2,新闻0) | 5.苹果概念 +1.30% 50.9 (涨停1,新闻0) | 6.移动支付 +2.12% 48.0 (涨停4,新闻1) | 7.数字水印 +2.31% 46.8 (涨停2,新闻0) | 8.云办公 +1.75% 46.5 (涨停3,新闻0) | 9.5G +1.15% 46.0 (涨停11,新闻0) | 10.光纤概念 +1.10% 45.0 (涨停4,新闻0)
+  brief: 2026-12-17 通信设备领衔，涨停 47 家情绪明显回暖
+=== python scripts/build_site.py (2026-12-17 17:04:18) ===
+[build] site/index.html 648 KB | reports 4 | history 10 | dates 14
