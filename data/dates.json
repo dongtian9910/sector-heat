@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-18",
+  "mode": "full",
+  "label": "收盘复盘",
+  "top_industry": "电力",
+  "top_concept": "海南自贸区",
+  "limit_up": 50
+ },
+ {
   "date": "2026-12-17",
   "mode": "full",
   "label": "收盘复盘",

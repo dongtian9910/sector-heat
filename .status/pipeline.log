@@ -1,12 +1,12 @@
-=== python scripts/catchup.py (2026-12-17 17:02:48) ===
+=== python scripts/catchup.py (2026-12-18 17:01:47) ===
 [catchup] no missing trading days
-=== python scripts/collect.py (2026-12-17 17:02:51) ===
-[collect] trade date 2026-12-17 (收盘复盘), prev 2026-12-16
-[concept] final rows 386
-[collect] concepts 386, industries 90, limit_up 47, prev_limit_up 32, news 300, events 10
-[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-17.json
-  hot_industry: 1.通信设备 +1.76% 73.3 (涨停5) | 2.消费电子 +2.46% 63.2 (涨停3) | 3.元件 +1.02% 48.3 (涨停0) | 4.汽车零部件 +0.81% 46.1 (涨停5) | 5.半导体 +0.48% 44.5 (涨停1) | 6.通用设备 +0.98% 35.8 (涨停1) | 7.IT服务 +0.18% 35.6 (涨停3) | 8.软件开发 +1.56% 32.4 (涨停1)
-  hot_concept : 1.数字货币 +1.96% 72.4 (涨停3,新闻2) | 2.量子科技 +2.14% 69.2 (涨停3,新闻2) | 3.网络安全 +1.81% 54.8 (涨停9,新闻2) | 4.智能音箱 +2.31% 52.7 (涨停2,新闻0) | 5.苹果概念 +1.30% 50.9 (涨停1,新闻0) | 6.移动支付 +2.12% 48.0 (涨停4,新闻1) | 7.数字水印 +2.31% 46.8 (涨停2,新闻0) | 8.云办公 +1.75% 46.5 (涨停3,新闻0) | 9.5G +1.15% 46.0 (涨停11,新闻0) | 10.光纤概念 +1.10% 45.0 (涨停4,新闻0)
-  brief: 2026-12-17 通信设备领衔，涨停 47 家情绪明显回暖
-=== python scripts/build_site.py (2026-12-17 17:04:18) ===
-[build] site/index.html 648 KB | reports 4 | history 10 | dates 14
+=== python scripts/collect.py (2026-12-18 17:01:50) ===
+[collect] trade date 2026-12-18 (收盘复盘), prev 2026-12-17
+[concept] final rows 387
+[collect] concepts 387, industries 90, limit_up 50, prev_limit_up 47, news 300, events 10
+[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-18.json
+  hot_industry: 1.电力 +1.02% 46.8 (涨停4) | 2.旅游及酒店 +1.81% 38.8 (涨停3) | 3.银行 +0.18% 29.2 (涨停0) | 4.物流 +0.33% 21.2 (涨停2) | 5.港口航运 +1.12% 18.9 (涨停1) | 6.化学制药 +0.16% 18.4 (涨停2) | 7.燃气 +1.09% 17.3 (涨停0) | 8.公路铁路运输 +1.17% 15.2 (涨停1)
+  hot_concept : 1.海南自贸区 +4.77% 64.2 (涨停9,新闻3) | 2.自由贸易港 +2.51% 46.7 (涨停6,新闻0) | 3.免税店 +1.74% 38.1 (涨停2,新闻1) | 4.网约车 +1.17% 31.3 (涨停3,新闻0) | 5.草甘膦 +0.61% 29.0 (涨停1,新闻1) | 6.消毒剂 +0.44% 26.2 (涨停3,新闻0) | 7.PVDF概念 +0.40% 25.7 (涨停1,新闻0) | 8.旅游概念 +0.04% 25.7 (涨停4,新闻2) | 9.横琴新区 +0.24% 25.4 (涨停2,新闻0) | 10.航运概念 +0.78% 24.0 (涨停3,新闻0)
+  brief: 2026-12-18 电力领衔，涨停 50 家情绪小幅回暖
+=== python scripts/build_site.py (2026-12-18 17:03:34) ===
+[build] site/index.html 702 KB | reports 5 | history 10 | dates 15
