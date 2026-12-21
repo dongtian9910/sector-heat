@@ -1,16 +1,17 @@
 --- pipeline.log ---
-=== python scripts/catchup.py (2026-12-18 17:01:47) ===
+=== python scripts/catchup.py (2026-12-21 17:17:27) ===
 [catchup] no missing trading days
-=== python scripts/collect.py (2026-12-18 17:01:50) ===
-[collect] trade date 2026-12-18 (收盘复盘), prev 2026-12-17
+=== python scripts/collect.py (2026-12-21 17:17:36) ===
+[collect] trade date 2026-12-21 (收盘复盘), prev 2026-12-18
+index fail 深证成指 HTTP Error 502: Bad Gateway
 [concept] final rows 387
-[collect] concepts 387, industries 90, limit_up 50, prev_limit_up 47, news 300, events 10
-[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-18.json
-  hot_industry: 1.电力 +1.02% 46.8 (涨停4) | 2.旅游及酒店 +1.81% 38.8 (涨停3) | 3.银行 +0.18% 29.2 (涨停0) | 4.物流 +0.33% 21.2 (涨停2) | 5.港口航运 +1.12% 18.9 (涨停1) | 6.化学制药 +0.16% 18.4 (涨停2) | 7.燃气 +1.09% 17.3 (涨停0) | 8.公路铁路运输 +1.17% 15.2 (涨停1)
-  hot_concept : 1.海南自贸区 +4.77% 64.2 (涨停9,新闻3) | 2.自由贸易港 +2.51% 46.7 (涨停6,新闻0) | 3.免税店 +1.74% 38.1 (涨停2,新闻1) | 4.网约车 +1.17% 31.3 (涨停3,新闻0) | 5.草甘膦 +0.61% 29.0 (涨停1,新闻1) | 6.消毒剂 +0.44% 26.2 (涨停3,新闻0) | 7.PVDF概念 +0.40% 25.7 (涨停1,新闻0) | 8.旅游概念 +0.04% 25.7 (涨停4,新闻2) | 9.横琴新区 +0.24% 25.4 (涨停2,新闻0) | 10.航运概念 +0.78% 24.0 (涨停3,新闻0)
-  brief: 2026-12-18 电力领衔，涨停 50 家情绪小幅回暖
-=== python scripts/build_site.py (2026-12-18 17:03:34) ===
-[build] site/index.html 702 KB | reports 5 | history 10 | dates 15
+[collect] concepts 387, industries 90, limit_up 86, prev_limit_up 50, news 300, events 10
+[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-21.json
+  hot_industry: 1.软件开发 +6.93% 92.5 (涨停12) | 2.汽车零部件 +2.85% 84.5 (涨停5) | 3.IT服务 +4.66% 81.0 (涨停8) | 4.文化传媒 +4.24% 75.1 (涨停4) | 5.计算机设备 +4.13% 64.0 (涨停5) | 6.通信设备 +2.70% 62.0 (涨停3) | 7.通用设备 +2.67% 59.5 (涨停3) | 8.消费电子 +2.50% 58.7 (涨停2)
+  hot_concept : 1.DeepSeek概念 +3.72% 97.4 (涨停34,新闻2) | 2.AI应用 +4.31% 97.0 (涨停24,新闻3) | 3.数据安全 +6.56% 95.0 (涨停23,新闻2) | 4.网络安全 +5.86% 95.0 (涨停21,新闻2) | 5.ChatGPT概念 +5.37% 95.0 (涨停13,新闻2) | 6.量子科技 +5.33% 95.0 (涨停15,新闻2) | 7.AI智能体 +4.56% 95.0 (涨停28,新闻2) | 8.人工智能 +3.50% 88.8 (涨停39,新闻3) | 9.云计算 +4.99% 88.0 (涨停15,新闻1) | 10.区块链 +4.59% 88.0 (涨停21,新闻1)
+  brief: 2026-12-21 软件开发领衔，涨停 86 家情绪明显回暖
+=== python scripts/build_site.py (2026-12-21 17:19:21) ===
+[build] site/index.html 796 KB | reports 6 | history 10 | dates 16
 --- mail.log ---
 === send_email 2026-12-16 11:38:47 filled=[] ===
 [mail] 最新报告为 2026-12-15，今天（2026-12-16）休市或数据尚未更新，跳过发信以免重复推送。
@@ -24,3 +25,5 @@
 [mail] sent 【板块温度】12月17日复盘：通信设备领衔，涨停 47 家情绪明显回暖 -> 309667244@qq.com
 === send_email 2026-12-18 17:03:35 filled=[] ===
 [mail] sent 【板块温度】12月18日复盘：电力领衔，涨停 50 家情绪小幅回暖 -> 309667244@qq.com
+=== send_email 2026-12-21 17:19:22 filled=[] ===
+[mail] sent 【板块温度】12月21日复盘：软件开发领衔，涨停 86 家情绪明显回暖 -> 309667244@qq.com
