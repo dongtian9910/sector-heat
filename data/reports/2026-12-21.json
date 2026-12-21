@@ -1,0 +1,6305 @@
+{
+ "date": "2026-12-21",
+ "mode": "full",
+ "session": "收盘复盘",
+ "generated_at": "2026-12-21 17:17:36",
+ "source": "同花顺",
+ "indices": [
+  {
+   "code": "000001",
+   "name": "上证指数",
+   "price": 3624.26,
+   "pct": 0.12,
+   "amount": 6164.2
+  },
+  {
+   "code": "399006",
+   "name": "创业板指",
+   "price": 2365.32,
+   "pct": 1.15,
+   "amount": 3465.6
+  },
+  {
+   "code": "000688",
+   "name": "科创50",
+   "price": 1329.98,
+   "pct": -1.04,
+   "amount": 794.4
+  }
+ ],
+ "market": {
+  "limit_up": 86,
+  "limit_up_prev": 50,
+  "open_num": 30,
+  "max_board": "10天6板",
+  "concept_up": 383,
+  "concept_total": 387,
+  "industry_up": 86,
+  "industry_total": 90,
+  "limit_up_stocks": [
+   {
+    "code": "002045",
+    "name": "国光电器",
+    "reason": "AI智能硬件+端侧AI+股权激励",
+    "days": "10天6板",
+    "pct": 10.0297,
+    "price": 14.81,
+    "open_num": 26,
+    "limit_type": "换手板",
+    "order_amount": 40553971.0,
+    "first_time": "09:30",
+    "last_time": "14:53",
+    "is_again": 1
+   },
+   {
+    "code": "603135",
+    "name": "中重科技",
+    "reason": "人形机器人+冶金装备+海外拓展",
+    "days": "首板",
+    "pct": 9.9548,
+    "price": 9.72,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 11549304.0,
+    "first_time": "14:48",
+    "last_time": "14:48",
+    "is_again": 0
+   },
+   {
+    "code": "300921",
+    "name": "南凌科技",
+    "reason": "网络安全+AI安全+算力设备供应",
+    "days": "首板",
+    "pct": 20.0299,
+    "price": 16.06,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 39879598.0,
+    "first_time": "14:46",
+    "last_time": "14:46",
+    "is_again": 0
+   },
+   {
+    "code": "300465",
+    "name": "高伟达",
+    "reason": "金融科技+AI应用+软件开发+数据安全",
+    "days": "首板",
+    "pct": 20.0407,
+    "price": 11.8,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 74362656.0,
+    "first_time": "14:44",
+    "last_time": "14:44",
+    "is_again": 0
+   },
+   {
+    "code": "600446",
+    "name": "金证股份",
+    "reason": "金融科技+AI智能体+数据安全",
+    "days": "首板",
+    "pct": 9.9678,
+    "price": 10.26,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 38082842.0,
+    "first_time": "14:37",
+    "last_time": "14:37",
+    "is_again": 0
+   },
+   {
+    "code": "000058",
+    "name": "深赛格",
+    "reason": "检验检测+商业航天+深圳国资",
+    "days": "首板",
+    "pct": 9.9467,
+    "price": 6.19,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 24816007.0,
+    "first_time": "14:25",
+    "last_time": "14:25",
+    "is_again": 0
+   },
+   {
+    "code": "002104",
+    "name": "恒宝股份",
+    "reason": "量子科技+数字货币+数据安全+量子SIM",
+    "days": "首板",
+    "pct": 10.0301,
+    "price": 10.97,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 78274438.0,
+    "first_time": "14:17",
+    "last_time": "14:17",
+    "is_again": 0
+   },
+   {
+    "code": "000066",
+    "name": "中国长城",
+    "reason": "国产CPU+太空算力+自主智算+服务器电源",
+    "days": "首板",
+    "pct": 9.984,
+    "price": 13.77,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 164681650.0,
+    "first_time": "13:03",
+    "last_time": "14:16",
+    "is_again": 1
+   },
+   {
+    "code": "002432",
+    "name": "九安医疗",
+    "reason": "大模型投资+DeepSeek拟IPO+AI医疗",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 69.85,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 101071763.0,
+    "first_time": "11:18",
+    "last_time": "14:15",
+    "is_again": 1
+   },
+   {
+    "code": "605488",
+    "name": "福莱新材",
+    "reason": "人形机器人+柔性传感+数据采集手套+电子级功能材料",
+    "days": "首板",
+    "pct": 10.008,
+    "price": 54.96,
+    "open_num": 4,
+    "limit_type": "换手板",
+    "order_amount": 26791241.0,
+    "first_time": "10:36",
+    "last_time": "14:12",
+    "is_again": 1
+   },
+   {
+    "code": "603039",
+    "name": "泛微网络",
+    "reason": "AI应用+协同办公+减持未实施",
+    "days": "首板",
+    "pct": 10.0095,
+    "price": 34.62,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 19532015.0,
+    "first_time": "10:55",
+    "last_time": "14:10",
+    "is_again": 1
+   },
+   {
+    "code": "000525",
+    "name": "红太阳",
+    "reason": "吡啶碱+百草枯+合成生物+“羊”字辈",
+    "days": "首板",
+    "pct": 9.98,
+    "price": 5.51,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 17057307.0,
+    "first_time": "13:05",
+    "last_time": "14:09",
+    "is_again": 1
+   },
+   {
+    "code": "001311",
+    "name": "多利科技",
+    "reason": "机器人零部件+谐波减速器+汽车冲压",
+    "days": "首板",
+    "pct": 10.0132,
+    "price": 16.7,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 16040801.0,
+    "first_time": "13:55",
+    "last_time": "13:55",
+    "is_again": 0
+   },
+   {
+    "code": "002530",
+    "name": "金财互联",
+    "reason": "人形机器人+热处理+机器人轴承",
+    "days": "首板",
+    "pct": 9.9693,
+    "price": 7.17,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 15210969.0,
+    "first_time": "13:02",
+    "last_time": "13:51",
+    "is_again": 1
+   },
+   {
+    "code": "605289",
+    "name": "罗曼股份",
+    "reason": "AI算力+算力服务+液冷",
+    "days": "首板",
+    "pct": 10.0049,
+    "price": 67.84,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 28017920.0,
+    "first_time": "10:04",
+    "last_time": "13:48",
+    "is_again": 1
+   },
+   {
+    "code": "603080",
+    "name": "新疆火炬",
+    "reason": "人形机器人+滚珠丝杠+燃气主业聚焦",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 33.11,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 25244885.0,
+    "first_time": "09:40",
+    "last_time": "13:38",
+    "is_again": 1
+   },
+   {
+    "code": "605186",
+    "name": "健麾信息",
+    "reason": "AI应用+智慧药房+机器人概念",
+    "days": "首板",
+    "pct": 10.0204,
+    "price": 21.52,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 6976784.0,
+    "first_time": "10:05",
+    "last_time": "13:36",
+    "is_again": 1
+   },
+   {
+    "code": "600391",
+    "name": "航发科技",
+    "reason": "军工+航空发动机+外贸转包",
+    "days": "首板",
+    "pct": 9.997,
+    "price": 36.75,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 36544200.0,
+    "first_time": "11:19",
+    "last_time": "13:22",
+    "is_again": 1
+   },
+   {
+    "code": "001220",
+    "name": "世盟股份",
+    "reason": "募投项目+供应链物流+北京奔驰+次新股",
+    "days": "首板",
+    "pct": 9.9963,
+    "price": 30.04,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 15688270.0,
+    "first_time": "13:08",
+    "last_time": "13:08",
+    "is_again": 0
+   },
+   {
+    "code": "002139",
+    "name": "拓邦股份",
+    "reason": "人形机器人+空心杯电机+回购",
+    "days": "首板",
+    "pct": 9.9723,
+    "price": 11.91,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 16316807.0,
+    "first_time": "11:18",
+    "last_time": "13:05",
+    "is_again": 1
+   },
+   {
+    "code": "603578",
+    "name": "三星新材",
+    "reason": "光伏玻璃关停+低温储藏玻璃门体",
+    "days": "3天3板",
+    "pct": 10.0559,
+    "price": 9.85,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 10868627.9,
+    "first_time": "13:00",
+    "last_time": "13:04",
+    "is_again": 1
+   },
+   {
+    "code": "000736",
+    "name": "中交发展",
+    "reason": "轻资产运营+物业服务+数据中心+中交集团协同",
+    "days": "首板",
+    "pct": 9.9448,
+    "price": 3.98,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 22245016.0,
+    "first_time": "13:00",
+    "last_time": "13:00",
+    "is_again": 1
+   },
+   {
+    "code": "688131",
+    "name": "皓元医药",
+    "reason": "Anthropic使用试剂+AI制药+ADC CDMO",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 108.6,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 67813532.0,
+    "first_time": "10:36",
+    "last_time": "11:24",
+    "is_again": 1
+   },
+   {
+    "code": "600996",
+    "name": "贵广网络",
+    "reason": "算力+广电5G+有线网络+贵州国资",
+    "days": "首板",
+    "pct": 9.9609,
+    "price": 5.63,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 32127032.0,
+    "first_time": "11:21",
+    "last_time": "11:21",
+    "is_again": 0
+   },
+   {
+    "code": "301080",
+    "name": "百普赛斯",
+    "reason": "AI制药+重组蛋白+创新药",
+    "days": "首板",
+    "pct": 19.9946,
+    "price": 88.34,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 55291918.0,
+    "first_time": "11:20",
+    "last_time": "11:20",
+    "is_again": 0
+   },
+   {
+    "code": "603956",
+    "name": "威派格",
+    "reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
+    "days": "首板",
+    "pct": 10.0575,
+    "price": 7.66,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 18055378.0,
+    "first_time": "11:19",
+    "last_time": "11:19",
+    "is_again": 0
+   },
+   {
+    "code": "002131",
+    "name": "利欧股份",
+    "reason": "AI营销+液冷泵+回购注销",
+    "days": "首板",
+    "pct": 10.1266,
+    "price": 4.35,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 121254945.0,
+    "first_time": "11:16",
+    "last_time": "11:16",
+    "is_again": 0
+   },
+   {
+    "code": "002021",
+    "name": "中捷资源",
+    "reason": "机器人+工业缝纫机+海外市场",
+    "days": "首板",
+    "pct": 10.1942,
+    "price": 2.27,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 27099825.0,
+    "first_time": "10:55",
+    "last_time": "11:11",
+    "is_again": 1
+   },
+   {
+    "code": "002317",
+    "name": "众生药业",
+    "reason": "创新药+昂拉地韦+RAY1225",
+    "days": "首板",
+    "pct": 9.9802,
+    "price": 22.26,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 116170176.0,
+    "first_time": "10:56",
+    "last_time": "11:08",
+    "is_again": 1
+   },
+   {
+    "code": "603895",
+    "name": "天永智能",
+    "reason": "人形机器人+机器人系统集成+协议转让",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 27.06,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 12041700.0,
+    "first_time": "10:09",
+    "last_time": "11:04",
+    "is_again": 1
+   },
+   {
+    "code": "603926",
+    "name": "铁流股份",
+    "reason": "机器人零部件+电机轴+三季报净利增长",
+    "days": "5天3板",
+    "pct": 9.9879,
+    "price": 27.2,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 13510512.0,
+    "first_time": "11:03",
+    "last_time": "11:04",
+    "is_again": 1
+   },
+   {
+    "code": "002987",
+    "name": "京北方",
+    "reason": "AI应用+金融科技+数字人民币",
+    "days": "首板",
+    "pct": 10.0184,
+    "price": 11.97,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 99480671.0,
+    "first_time": "10:57",
+    "last_time": "10:57",
+    "is_again": 0
+   },
+   {
+    "code": "300229",
+    "name": "拓尔思",
+    "reason": "数据安全+AI应用+网络安全",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 14.64,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 106416037.0,
+    "first_time": "10:52",
+    "last_time": "10:52",
+    "is_again": 0
+   },
+   {
+    "code": "605577",
+    "name": "龙版传媒",
+    "reason": "AI漫剧+出版发行+黑龙江国资",
+    "days": "首板",
+    "pct": 9.9937,
+    "price": 17.39,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 43181109.0,
+    "first_time": "10:31",
+    "last_time": "10:51",
+    "is_again": 1
+   },
+   {
+    "code": "688137",
+    "name": "近岸蛋白",
+    "reason": "mRNA原料酶+细胞免疫治疗+重组蛋白",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 126.24,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 98110698.0,
+    "first_time": "10:51",
+    "last_time": "10:51",
+    "is_again": 0
+   },
+   {
+    "code": "002724",
+    "name": "海洋王",
+    "reason": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
+    "days": "3天3板",
+    "pct": 10.0086,
+    "price": 12.75,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 62659875.0,
+    "first_time": "09:58",
+    "last_time": "10:50",
+    "is_again": 1
+   },
+   {
+    "code": "003004",
+    "name": "声迅股份",
+    "reason": "量子科技+光器件模块+实控人变更",
+    "days": "首板",
+    "pct": 10.0025,
+    "price": 44.32,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 40433136.0,
+    "first_time": "10:08",
+    "last_time": "10:46",
+    "is_again": 1
+   },
+   {
+    "code": "603777",
+    "name": "来伊份",
+    "reason": "新鲜生活店+休闲食品+IP运营",
+    "days": "首板",
+    "pct": 10.0083,
+    "price": 13.19,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 12842140.1,
+    "first_time": "10:43",
+    "last_time": "10:43",
+    "is_again": 0
+   },
+   {
+    "code": "002506",
+    "name": "协鑫集成",
+    "reason": "BC电池+GPC电池+回购注销+立案调查回应",
+    "days": "首板",
+    "pct": 10.2041,
+    "price": 1.62,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 40993975.0,
+    "first_time": "10:29",
+    "last_time": "10:30",
+    "is_again": 1
+   },
+   {
+    "code": "600650",
+    "name": "锦江在线",
+    "reason": "无人驾驶+Robotaxi+上海国资",
+    "days": "首板",
+    "pct": 9.9891,
+    "price": 10.13,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 11684256.0,
+    "first_time": "09:32",
+    "last_time": "10:27",
+    "is_again": 1
+   },
+   {
+    "code": "002903",
+    "name": "宇环数控",
+    "reason": "机器人加工+碳化硅磨抛+数控磨床",
+    "days": "首板",
+    "pct": 9.9845,
+    "price": 21.26,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 80026892.0,
+    "first_time": "10:11",
+    "last_time": "10:27",
+    "is_again": 1
+   },
+   {
+    "code": "600797",
+    "name": "浙大网新",
+    "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+    "days": "首板",
+    "pct": 10.0116,
+    "price": 9.45,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 94841863.0,
+    "first_time": "09:44",
+    "last_time": "10:25",
+    "is_again": 1
+   },
+   {
+    "code": "002491",
+    "name": "通鼎互联",
+    "reason": "光纤光缆+数据安全+网络安全",
+    "days": "首板",
+    "pct": 10.0235,
+    "price": 14.05,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 150166540.0,
+    "first_time": "09:59",
+    "last_time": "10:25",
+    "is_again": 1
+   },
+   {
+    "code": "603712",
+    "name": "七一二",
+    "reason": "军工通信+卫星互联网+商业航天",
+    "days": "首板",
+    "pct": 9.9825,
+    "price": 12.56,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 51948160.0,
+    "first_time": "10:18",
+    "last_time": "10:19",
+    "is_again": 1
+   },
+   {
+    "code": "603221",
+    "name": "爱丽家居",
+    "reason": "存储测试+拟收欧康诺+PVC地板",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 15.51,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 29217738.0,
+    "first_time": "10:18",
+    "last_time": "10:18",
+    "is_again": 0
+   },
+   {
+    "code": "002076",
+    "name": "星光股份",
+    "reason": "量子科技+数据安全+股权激励",
+    "days": "首板",
+    "pct": 9.8039,
+    "price": 2.24,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 39393312.0,
+    "first_time": "09:53",
+    "last_time": "10:16",
+    "is_again": 1
+   },
+   {
+    "code": "002212",
+    "name": "天融信",
+    "reason": "AI安全+智算云+千万级中标+华为昇腾",
+    "days": "4天2板",
+    "pct": 10.0583,
+    "price": 7.55,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 108831936.0,
+    "first_time": "10:16",
+    "last_time": "10:16",
+    "is_again": 0
+   },
+   {
+    "code": "603360",
+    "name": "百傲化学",
+    "reason": "光刻机+半导体设备+混合键合+工业杀菌剂",
+    "days": "2天2板",
+    "pct": 9.9665,
+    "price": 13.13,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 48872644.0,
+    "first_time": "10:16",
+    "last_time": "10:16",
+    "is_again": 0
+   },
+   {
+    "code": "000555",
+    "name": "神州信息",
+    "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+    "days": "首板",
+    "pct": 9.9849,
+    "price": 14.54,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 64114028.0,
+    "first_time": "10:13",
+    "last_time": "10:13",
+    "is_again": 0
+   },
+   {
+    "code": "603293",
+    "name": "埃泰克",
+    "reason": "汽车电子+车身域控制器+智能驾驶",
+    "days": "首板",
+    "pct": 10.0143,
+    "price": 30.87,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 46641545.0,
+    "first_time": "10:11",
+    "last_time": "10:11",
+    "is_again": 0
+   },
+   {
+    "code": "001325",
+    "name": "元创股份",
+    "reason": "橡胶履带+农业机械+工程机械",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 35.86,
+    "open_num": 15,
+    "limit_type": "换手板",
+    "order_amount": 18198950.0,
+    "first_time": "09:52",
+    "last_time": "10:07",
+    "is_again": 1
+   },
+   {
+    "code": "300473",
+    "name": "德尔股份",
+    "reason": "机器人零部件+具身智能+固态电池",
+    "days": "首板",
+    "pct": 19.996,
+    "price": 59.89,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 54222609.0,
+    "first_time": "10:00",
+    "last_time": "10:03",
+    "is_again": 1
+   },
+   {
+    "code": "600165",
+    "name": "宁科生物",
+    "reason": "长链二元酸+合成生物+限售股解禁",
+    "days": "首板",
+    "pct": 10.1695,
+    "price": 2.6,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 25665463.0,
+    "first_time": "10:03",
+    "last_time": "10:03",
+    "is_again": 0
+   },
+   {
+    "code": "601595",
+    "name": "上海电影",
+    "reason": "AI影视+IP运营+院线",
+    "days": "首板",
+    "pct": 9.9964,
+    "price": 30.26,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 67428358.0,
+    "first_time": "10:03",
+    "last_time": "10:03",
+    "is_again": 0
+   },
+   {
+    "code": "603119",
+    "name": "浙江荣泰",
+    "reason": "人形机器人+精密结构件+股份转让",
+    "days": "首板",
+    "pct": 10.0015,
+    "price": 71.82,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 93071035.0,
+    "first_time": "09:59",
+    "last_time": "10:02",
+    "is_again": 1
+   },
+   {
+    "code": "688225",
+    "name": "亚信集团",
+    "reason": "AI安全+Token运营+回购注销",
+    "days": "首板",
+    "pct": 20.0269,
+    "price": 17.86,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 26232982.0,
+    "first_time": "09:45",
+    "last_time": "10:00",
+    "is_again": 1
+   },
+   {
+    "code": "603108",
+    "name": "润达医疗",
+    "reason": "AI医疗+体外诊断+华为昇腾+国企改革",
+    "days": "首板",
+    "pct": 9.9727,
+    "price": 8.05,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 60720941.0,
+    "first_time": "09:47",
+    "last_time": "09:58",
+    "is_again": 1
+   },
+   {
+    "code": "301047",
+    "name": "义翘神州",
+    "reason": "AI靶点蛋白+CRO+生物试剂",
+    "days": "首板",
+    "pct": 19.9977,
+    "price": 103.57,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 114370383.0,
+    "first_time": "09:56",
+    "last_time": "09:56",
+    "is_again": 0
+   },
+   {
+    "code": "605398",
+    "name": "新炬网络",
+    "reason": "数据中心运维+短剧营销+AI应用",
+    "days": "首板",
+    "pct": 9.9809,
+    "price": 23.03,
+    "open_num": 5,
+    "limit_type": "换手板",
+    "order_amount": 31111227.0,
+    "first_time": "09:45",
+    "last_time": "09:51",
+    "is_again": 1
+   },
+   {
+    "code": "002439",
+    "name": "启明星辰",
+    "reason": "AI安全+数据安全+前三季度扭亏",
+    "days": "首板",
+    "pct": 10.0067,
+    "price": 16.49,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 173799340.0,
+    "first_time": "09:51",
+    "last_time": "09:51",
+    "is_again": 0
+   },
+   {
+    "code": "002099",
+    "name": "海翔药业",
+    "reason": "创新药+特色原料药+回购",
+    "days": "首板",
+    "pct": 10.0855,
+    "price": 6.44,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 66825819.0,
+    "first_time": "09:37",
+    "last_time": "09:46",
+    "is_again": 1
+   },
+   {
+    "code": "600536",
+    "name": "中国软件",
+    "reason": "国产操作系统+麒麟软件+数据安全+央企",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 31.57,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 130261387.0,
+    "first_time": "09:44",
+    "last_time": "09:45",
+    "is_again": 1
+   },
+   {
+    "code": "000888",
+    "name": "峨眉山A",
+    "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+    "days": "2天2板",
+    "pct": 10.0267,
+    "price": 16.46,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 163303680.0,
+    "first_time": "09:31",
+    "last_time": "09:41",
+    "is_again": 1
+   },
+   {
+    "code": "002238",
+    "name": "天威视讯",
+    "reason": "网络安全+数据中心+短剧+深圳国资",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 6.05,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 19603815.0,
+    "first_time": "09:40",
+    "last_time": "09:40",
+    "is_again": 0
+   },
+   {
+    "code": "002878",
+    "name": "元隆雅图",
+    "reason": "IP文创+体育IP+共同投资",
+    "days": "首板",
+    "pct": 10.0448,
+    "price": 12.27,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 28778058.0,
+    "first_time": "09:34",
+    "last_time": "09:40",
+    "is_again": 1
+   },
+   {
+    "code": "603171",
+    "name": "税友股份",
+    "reason": "AI智能体+财税数字化+阿里云",
+    "days": "首板",
+    "pct": 9.9974,
+    "price": 41.59,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 90953171.0,
+    "first_time": "09:39",
+    "last_time": "09:39",
+    "is_again": 1
+   },
+   {
+    "code": "300307",
+    "name": "慈星股份",
+    "reason": "机器人+电子皮肤+电脑横机+回购完成",
+    "days": "首板",
+    "pct": 19.9516,
+    "price": 9.92,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 70986697.0,
+    "first_time": "09:34",
+    "last_time": "09:39",
+    "is_again": 1
+   },
+   {
+    "code": "603955",
+    "name": "灵动股份",
+    "reason": "羽毛球机器人+宠物经济+文旅+证券简称变更",
+    "days": "首板",
+    "pct": 10.0135,
+    "price": 32.52,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 112889928.0,
+    "first_time": "09:39",
+    "last_time": "09:39",
+    "is_again": 0
+   },
+   {
+    "code": "002912",
+    "name": "中新赛克",
+    "reason": "AI安全+数据安全+网络安全+深圳国资",
+    "days": "首板",
+    "pct": 10.023,
+    "price": 23.93,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 94102332.0,
+    "first_time": "09:39",
+    "last_time": "09:39",
+    "is_again": 0
+   },
+   {
+    "code": "300674",
+    "name": "宇信科技",
+    "reason": "后量子密码+银行IT+量子科技",
+    "days": "首板",
+    "pct": 19.9754,
+    "price": 19.52,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 174781490.0,
+    "first_time": "09:37",
+    "last_time": "09:37",
+    "is_again": 1
+   },
+   {
+    "code": "600571",
+    "name": "信雅达",
+    "reason": "后量子密码+AI金融+智能体",
+    "days": "首板",
+    "pct": 9.9704,
+    "price": 11.14,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 87515951.0,
+    "first_time": "09:36",
+    "last_time": "09:36",
+    "is_again": 0
+   },
+   {
+    "code": "001326",
+    "name": "联域股份",
+    "reason": "薄膜铌酸锂+硅光+机器人零部件+植物照明",
+    "days": "首板",
+    "pct": 10.0018,
+    "price": 62.8,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 29578800.0,
+    "first_time": "09:36",
+    "last_time": "09:36",
+    "is_again": 0
+   },
+   {
+    "code": "603232",
+    "name": "格尔软件",
+    "reason": "抗量子密码+AI安全+量子科技",
+    "days": "首板",
+    "pct": 9.9904,
+    "price": 23.01,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 117052261.0,
+    "first_time": "09:34",
+    "last_time": "09:34",
+    "is_again": 0
+   },
+   {
+    "code": "688489",
+    "name": "三未信安",
+    "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 55.8,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 86496975.0,
+    "first_time": "09:31",
+    "last_time": "09:33",
+    "is_again": 1
+   },
+   {
+    "code": "688023",
+    "name": "安恒信息",
+    "reason": "AI安全+数据安全+托管安全服务",
+    "days": "首板",
+    "pct": 20.0086,
+    "price": 55.66,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 73114642.0,
+    "first_time": "09:32",
+    "last_time": "09:32",
+    "is_again": 0
+   },
+   {
+    "code": "603051",
+    "name": "鹿山新材",
+    "reason": "人形机器人+电子皮肤+回购",
+    "days": "3天2板",
+    "pct": 10.0093,
+    "price": 35.39,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 69609688.0,
+    "first_time": "09:32",
+    "last_time": "09:32",
+    "is_again": 0
+   },
+   {
+    "code": "601360",
+    "name": "三六零",
+    "reason": "AI安全+网络安全+纳米AI",
+    "days": "首板",
+    "pct": 10.0503,
+    "price": 8.76,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 367017710.0,
+    "first_time": "09:31",
+    "last_time": "09:31",
+    "is_again": 0
+   },
+   {
+    "code": "600234",
+    "name": "科新发展",
+    "reason": "算力租赁+服务器租赁+建筑工程",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 16.17,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 21785194.0,
+    "first_time": "09:30",
+    "last_time": "09:31",
+    "is_again": 1
+   },
+   {
+    "code": "003029",
+    "name": "吉大正元",
+    "reason": "抗量子密码+商用密码+数据安全",
+    "days": "首板",
+    "pct": 9.9907,
+    "price": 23.67,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 180661580.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "605118",
+    "name": "力鼎光电",
+    "reason": "机器人视觉+无人机光学+股份回购",
+    "days": "首板",
+    "pct": 9.9959,
+    "price": 26.63,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 60663140.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "002368",
+    "name": "太极股份",
+    "reason": "算力网+数据安全+国资云+数据要素",
+    "days": "3天3板",
+    "pct": 9.986,
+    "price": 15.75,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 186949700.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "600611",
+    "name": "大众交通",
+    "reason": "上海出租车新政+网约车+数智交通",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 4.18,
+    "open_num": 0,
+    "limit_type": "T字板",
+    "order_amount": 105035914.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "002482",
+    "name": "广田集团",
+    "reason": "控股股东增持+回购+建筑装饰+深圳国资",
+    "days": "首板",
+    "pct": 10.2273,
+    "price": 0.97,
+    "open_num": 0,
+    "limit_type": "T字板",
+    "order_amount": 45632478.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "002583",
+    "name": "海能达",
+    "reason": "量子科技+应急通信+AI专网+机器人",
+    "days": "3天3板",
+    "pct": 10.0488,
+    "price": 11.28,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 594997210.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "000796",
+    "name": "凯撒旅业",
+    "reason": "海南自贸港+海洋文旅+青岛国资+控股股东增持",
+    "days": "2天2板",
+    "pct": 10.0592,
+    "price": 3.72,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 108273360.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "000573",
+    "name": "粤宏远A",
+    "reason": "人形机器人+精密传动+股权收购完成",
+    "days": "3天3板",
+    "pct": 10.0592,
+    "price": 5.58,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 128401235.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   }
+  ],
+  "lianban": 12
+ },
+ "hot_industry": [
+  {
+   "code": "881272",
+   "name": "软件开发",
+   "pct": 6.93,
+   "net_inflow": 65.93,
+   "members": 139,
+   "leader": "高伟达",
+   "leader_pct": 20.04,
+   "leader_price": 11.8,
+   "leader_code": "300465",
+   "inflow": 216.62,
+   "outflow": 150.69,
+   "amount": 584.35,
+   "volume": 0.0,
+   "up": 139,
+   "down": 0,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "软件开发"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": true,
+     "first_time": "14:44"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "603039",
+     "name": "泛微网络",
+     "reason": "AI应用+协同办公+减持未实施",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:55"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "软件开发板块掀涨停潮",
+     "url": "https://news.10jqka.com.cn/20261221/c683081399.shtml",
+     "time": "12-21 11:02",
+     "ctime": 1797822141,
+     "digest": "软件开发板块掀涨停潮，天融信、启明星辰、信雅达、格尔软件、三六零、安恒信息等十余股封涨停板。相关ETF方面，软件ETF嘉实（159852）涨5.98%，成交额5.28亿元，软件ETF易方达（562930）涨6.19%，成交额5698.74万元。",
+     "weight": 3,
+     "match": [
+      "软件开发"
+     ]
+    },
+    {
+     "title": "志晟信息等成立云擎信息科技公司 含多项AI业务",
+     "url": "https://news.10jqka.com.cn/20261221/c683102387.shtml",
+     "time": "12-21 17:07",
+     "ctime": 1797844041,
+     "digest": "企查查APP显示，近日，上海志晟云擎信息科技有限公司成立，经营范围包含人工智能应用软件开发；人工智能基础资源与技术平台；人工智能理论与算法软件开发；人工智能通用应用系统等。企查查股权穿透显示，该公司由志晟信息等共同持股。",
+     "weight": 1,
+     "match": [
+      "软件开发"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "score": 92.5,
+   "top_stocks": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "price": 17.86,
+     "pct": 20.03,
+     "amount": "3.77亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "price": 14.64,
+     "pct": 20.0,
+     "amount": "11.91亿"
+    },
+    {
+     "code": "688435",
+     "name": "英方软件",
+     "price": 31.17,
+     "pct": 16.31,
+     "amount": "2.99亿"
+    },
+    {
+     "code": "688030",
+     "name": "山石网科",
+     "price": 23.08,
+     "pct": 15.98,
+     "amount": "5.28亿"
+    },
+    {
+     "code": "688651",
+     "name": "盛邦安全",
+     "price": 34.03,
+     "pct": 14.31,
+     "amount": "7.00亿"
+    },
+    {
+     "code": "300579",
+     "name": "数字认证",
+     "price": 29.56,
+     "pct": 13.61,
+     "amount": "8.25亿"
+    }
+   ],
+   "intro": "",
+   "rank": 1,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +6.93%，成交额 584.35 亿元，主力净流入 +65.93 亿元；上涨 139 家 / 下跌 0 家（上涨占比 100%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 12 只涨停股给出直接催化 — 高伟达（首板，领涨股）：金融科技+AI应用+软件开发+数据安全；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务；拓尔思（首板）：数据安全+AI应用+网络安全。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《软件开发板块掀涨停潮》：软件开发板块掀涨停潮，天融信、启明星辰、信雅达、格尔软件、三六零、安恒信息等十余股封涨停板。相关ETF方面，软件ETF嘉实（159852）涨…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：软件开发板块掀涨停潮，叠加板块内 12 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "软件开发涨 6.93%，成交额 584.35 亿元，主力净流入 65.93 亿元，领涨股高伟达（+20.04%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、亚信集团（AI安全+Token运营+回购注销）、安恒信息（AI安全+数据安全+托管安全服务） 消息面：软件开发板块掀涨停潮。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881126",
+   "name": "汽车零部件",
+   "pct": 2.85,
+   "net_inflow": 30.41,
+   "members": 278,
+   "leader": "德尔股份",
+   "leader_pct": 20.0,
+   "leader_price": 59.89,
+   "leader_code": "300473",
+   "inflow": 168.41,
+   "outflow": 138.0,
+   "amount": 539.57,
+   "volume": 0.0,
+   "up": 265,
+   "down": 12,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "汽车零部件",
+    "汽配",
+    "零部件"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300473",
+     "name": "德尔股份",
+     "reason": "机器人零部件+具身智能+固态电池",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": true,
+     "first_time": "10:00"
+    },
+    {
+     "code": "001311",
+     "name": "多利科技",
+     "reason": "机器人零部件+谐波减速器+汽车冲压",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "13:55"
+    },
+    {
+     "code": "603293",
+     "name": "埃泰克",
+     "reason": "汽车电子+车身域控制器+智能驾驶",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:11"
+    },
+    {
+     "code": "603119",
+     "name": "浙江荣泰",
+     "reason": "人形机器人+精密结构件+股份转让",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:59"
+    },
+    {
+     "code": "603926",
+     "name": "铁流股份",
+     "reason": "机器人零部件+电机轴+三季报净利增长",
+     "days": "5天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "11:03"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "被动元件需求火热 日本电子零部件厂商出货额连续14个月增长",
+     "url": "https://news.10jqka.com.cn/20261221/c683089398.shtml",
+     "time": "12-21 14:22",
+     "ctime": 1797834161,
+     "digest": "日本电子信息技术产业协会（JEITA）最新数据显示，受被动元件旺盛需求带动，2026年10月日本电子零部件企业全球出货额同比增长19.5%，达到4123亿日元，连续14个月保持正增长；月度出货额连续74个月高于3000亿日元，并且连续第二个月突破4000亿日元。分产品看，10月日本厂商被动元件出货额2620亿日元，同比",
+     "weight": 3,
+     "match": [
+      "零部件"
+     ]
+    },
+    {
+     "title": "东吴证券：MATCH法案列入快速审议清单，看好国产半导体设备零部件、材料战略地位提升",
+     "url": "https://news.10jqka.com.cn/20261221/c683088107.shtml",
+     "time": "12-21 13:26",
+     "ctime": 1797830774,
+     "digest": "东吴证券研报指出，2026年12月18日美国众议院将MATCH法案修订版（H.R.8170）列入12月21日当周快速审议清单，有望脱离FY27 NDAA独立推进；此前12月16日NDAA在众议院以205票赞成、216票反对未获通过。修订版基本延续此前NDAA协商文本核心管制框架，通过150天盟友管制对齐机制及域外管辖推",
+     "weight": 3,
+     "match": [
+      "零部件"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "score": 84.5,
+   "top_stocks": [
+    {
+     "code": "300473",
+     "name": "德尔股份",
+     "price": 59.89,
+     "pct": 20.0,
+     "amount": "12.31亿"
+    },
+    {
+     "code": "301229",
+     "name": "纽泰格",
+     "price": 11.32,
+     "pct": 15.75,
+     "amount": "1.84亿"
+    },
+    {
+     "code": "300100",
+     "name": "双林股份",
+     "price": 26.28,
+     "pct": 14.26,
+     "amount": "16.04亿"
+    },
+    {
+     "code": "300928",
+     "name": "华安鑫创",
+     "price": 24.29,
+     "pct": 11.99,
+     "amount": "1.19亿"
+    },
+    {
+     "code": "603293",
+     "name": "埃泰克",
+     "price": 30.87,
+     "pct": 10.01,
+     "amount": "1.06亿"
+    },
+    {
+     "code": "001311",
+     "name": "多利科技",
+     "price": 16.7,
+     "pct": 10.01,
+     "amount": "1.79亿"
+    },
+    {
+     "code": "603119",
+     "name": "浙江荣泰",
+     "price": 71.82,
+     "pct": 10.0,
+     "amount": "15.46亿"
+    },
+    {
+     "code": "603926",
+     "name": "铁流股份",
+     "price": 27.2,
+     "pct": 9.99,
+     "amount": "4.37亿"
+    }
+   ],
+   "intro": "",
+   "rank": 2,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.85%，成交额 539.57 亿元，主力净流入 +30.41 亿元；上涨 265 家 / 下跌 12 家（上涨占比 96%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 5 只涨停股给出直接催化 — 德尔股份（首板，领涨股）：机器人零部件+具身智能+固态电池；多利科技（首板）：机器人零部件+谐波减速器+汽车冲压；埃泰克（首板）：汽车电子+车身域控制器+智能驾驶；浙江荣泰（首板）：人形机器人+精密结构件+股份转让。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《被动元件需求火热 日本电子零部件厂商出货额连续14个月增长》：日本电子信息技术产业协会（JEITA）最新数据显示，受被动元件旺盛需求带动，2026年10月日本电子零部件企业全球出货额同比增长19.5%，…；《东吴证券：MATCH法案列入快速审议清单，看好国产半导体设备零部件、材料战略地位提升》：东吴证券研报指出，2026年12月18日美国众议院将MATCH法案修订版（H.R.8170）列入12月21日当周快速审议清单，有望脱离FY2…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：被动元件需求火热 日本电子零部件厂商出货额连续14个月增长，叠加板块内 5 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "汽车零部件涨 2.85%，成交额 539.57 亿元，主力净流入 30.41 亿元，领涨股德尔股份（+20.00%）。涨停催化：德尔股份（机器人零部件+具身智能+固态电池）、多利科技（机器人零部件+谐波减速器+汽车冲压）、埃泰克（汽车电子+车身域控制器+智能驾驶） 消息面：被动元件需求火热 日本电子零部件厂商出货额连续14个月增长。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881271",
+   "name": "IT服务",
+   "pct": 4.66,
+   "net_inflow": 34.39,
+   "members": 129,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "inflow": 193.02,
+   "outflow": 158.63,
+   "amount": 574.2,
+   "volume": 0.0,
+   "up": 123,
+   "down": 6,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "IT服务"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "reason": "国产操作系统+麒麟软件+数据安全+央企",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "605398",
+     "name": "新炬网络",
+     "reason": "数据中心运维+短剧营销+AI应用",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "score": 81.0,
+   "top_stocks": [
+    {
+     "code": "920953",
+     "name": "国子软件",
+     "price": 26.18,
+     "pct": 22.91,
+     "amount": "2.69亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    },
+    {
+     "code": "301218",
+     "name": "华是科技",
+     "price": 66.55,
+     "pct": 16.45,
+     "amount": "11.27亿"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "price": 9.45,
+     "pct": 10.01,
+     "amount": "18.59亿"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "price": 31.57,
+     "pct": 10.0,
+     "amount": "7.13亿"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "price": 41.59,
+     "pct": 10.0,
+     "amount": "2.21亿"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "price": 15.75,
+     "pct": 9.99,
+     "amount": "3.51亿"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "price": 14.54,
+     "pct": 9.98,
+     "amount": "19.42亿"
+    }
+   ],
+   "intro": "",
+   "rank": 3,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.66%，成交额 574.20 亿元，主力净流入 +34.39 亿元；上涨 123 家 / 下跌 6 家（上涨占比 95%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 8 只涨停股给出直接催化 — 宇信科技（首板）：后量子密码+银行IT+量子科技；浙大网新（首板）：智算云服务+华为昇腾+网络安全+DeepSeek概念；中国软件（首板）：国产操作系统+麒麟软件+数据安全+央企；税友股份（首板）：AI智能体+财税数字化+阿里云。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：宇信科技（首板）带动题材扩散，催化为“后量子密码+银行IT+量子科技”；板块内共 8 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "IT服务涨 4.66%，成交额 574.20 亿元，主力净流入 34.39 亿元，领涨股国子软件（+22.91%）。涨停催化：宇信科技（后量子密码+银行IT+量子科技）、浙大网新（智算云服务+华为昇腾+网络安全+DeepSeek概念）、中国软件（国产操作系统+麒麟软件+数据安全+央企）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881164",
+   "name": "文化传媒",
+   "pct": 4.24,
+   "net_inflow": 52.33,
+   "members": 85,
+   "leader": "元隆雅图",
+   "leader_pct": 10.04,
+   "leader_price": 12.27,
+   "leader_code": "002878",
+   "inflow": 124.23,
+   "outflow": 71.89,
+   "amount": 318.25,
+   "volume": 0.0,
+   "up": 79,
+   "down": 6,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "文化传媒"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "002878",
+     "name": "元隆雅图",
+     "reason": "IP文创+体育IP+共同投资",
+     "days": "首板",
+     "pct": 10.04,
+     "is_leader": true,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002238",
+     "name": "天威视讯",
+     "reason": "网络安全+数据中心+短剧+深圳国资",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:40"
+    },
+    {
+     "code": "605577",
+     "name": "龙版传媒",
+     "reason": "AI漫剧+出版发行+黑龙江国资",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "10:31"
+    },
+    {
+     "code": "600996",
+     "name": "贵广网络",
+     "reason": "算力+广电5G+有线网络+贵州国资",
+     "days": "首板",
+     "pct": 9.96,
+     "is_leader": false,
+     "first_time": "11:21"
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "score": 75.1,
+   "top_stocks": [
+    {
+     "code": "002878",
+     "name": "元隆雅图",
+     "price": 12.27,
+     "pct": 10.04,
+     "amount": "1.36亿"
+    },
+    {
+     "code": "002238",
+     "name": "天威视讯",
+     "price": 6.05,
+     "pct": 10.0,
+     "amount": "0.64亿"
+    },
+    {
+     "code": "605577",
+     "name": "龙版传媒",
+     "price": 17.39,
+     "pct": 9.99,
+     "amount": "5.09亿"
+    },
+    {
+     "code": "600996",
+     "name": "贵广网络",
+     "price": 5.63,
+     "pct": 9.96,
+     "amount": "1.49亿"
+    },
+    {
+     "code": "301171",
+     "name": "易点天下",
+     "price": 28.81,
+     "pct": 9.84,
+     "amount": "20.88亿"
+    },
+    {
+     "code": "300418",
+     "name": "昆仑万维",
+     "price": 35.84,
+     "pct": 9.04,
+     "amount": "29.69亿"
+    },
+    {
+     "code": "600986",
+     "name": "浙文互联",
+     "price": 6.51,
+     "pct": 8.32,
+     "amount": "8.41亿"
+    },
+    {
+     "code": "300785",
+     "name": "值得买",
+     "price": 31.01,
+     "pct": 8.28,
+     "amount": "4.36亿"
+    }
+   ],
+   "intro": "",
+   "rank": 4,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.24%，成交额 318.25 亿元，主力净流入 +52.33 亿元；上涨 79 家 / 下跌 6 家（上涨占比 93%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 4 只涨停股给出直接催化 — 元隆雅图（首板，领涨股）：IP文创+体育IP+共同投资；天威视讯（首板）：网络安全+数据中心+短剧+深圳国资；龙版传媒（首板）：AI漫剧+出版发行+黑龙江国资；贵广网络（首板）：算力+广电5G+有线网络+贵州国资。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：元隆雅图（首板）带动题材扩散，催化为“IP文创+体育IP+共同投资”；板块内共 4 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "文化传媒涨 4.24%，成交额 318.25 亿元，主力净流入 52.33 亿元，领涨股元隆雅图（+10.04%）。涨停催化：元隆雅图（IP文创+体育IP+共同投资）、天威视讯（网络安全+数据中心+短剧+深圳国资）、龙版传媒（AI漫剧+出版发行+黑龙江国资）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881130",
+   "name": "计算机设备",
+   "pct": 4.13,
+   "net_inflow": 19.8,
+   "members": 83,
+   "leader": "三未信安",
+   "leader_pct": 20.0,
+   "leader_price": 55.8,
+   "leader_code": "688489",
+   "inflow": 106.98,
+   "outflow": 87.17,
+   "amount": 317.09,
+   "volume": 0.0,
+   "up": 81,
+   "down": 2,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "计算机设备"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": true,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "003004",
+     "name": "声迅股份",
+     "reason": "量子科技+光器件模块+实控人变更",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "10:08"
+    },
+    {
+     "code": "605118",
+     "name": "力鼎光电",
+     "reason": "机器人视觉+无人机光学+股份回购",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "score": 64.0,
+   "top_stocks": [
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "price": 55.8,
+     "pct": 20.0,
+     "amount": "4.70亿"
+    },
+    {
+     "code": "920976",
+     "name": "视声智能",
+     "price": 21.7,
+     "pct": 10.71,
+     "amount": "1.02亿"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "price": 23.93,
+     "pct": 10.02,
+     "amount": "1.43亿"
+    },
+    {
+     "code": "003004",
+     "name": "声迅股份",
+     "price": 44.32,
+     "pct": 10.0,
+     "amount": "1.89亿"
+    },
+    {
+     "code": "605118",
+     "name": "力鼎光电",
+     "price": 26.63,
+     "pct": 10.0,
+     "amount": "1.18亿"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "price": 13.77,
+     "pct": 9.98,
+     "amount": "44.97亿"
+    },
+    {
+     "code": "300386",
+     "name": "飞天诚信",
+     "price": 14.24,
+     "pct": 9.88,
+     "amount": "7.89亿"
+    },
+    {
+     "code": "002152",
+     "name": "广电运通",
+     "price": 9.28,
+     "pct": 8.03,
+     "amount": "7.10亿"
+    }
+   ],
+   "intro": "",
+   "rank": 5,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.13%，成交额 317.09 亿元，主力净流入 +19.80 亿元；上涨 81 家 / 下跌 2 家（上涨占比 98%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 5 只涨停股给出直接催化 — 三未信安（首板，领涨股）：抗量子密码+网络安全+人形机器人+股权激励；中新赛克（首板）：AI安全+数据安全+网络安全+深圳国资；声迅股份（首板）：量子科技+光器件模块+实控人变更；力鼎光电（首板）：机器人视觉+无人机光学+股份回购。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：三未信安（首板）带动题材扩散，催化为“抗量子密码+网络安全+人形机器人+股权激励”；板块内共 5 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "计算机设备涨 4.13%，成交额 317.09 亿元，主力净流入 19.80 亿元，领涨股三未信安（+20.00%）。涨停催化：三未信安（抗量子密码+网络安全+人形机器人+股权激励）、中新赛克（AI安全+数据安全+网络安全+深圳国资）、声迅股份（量子科技+光器件模块+实控人变更）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881129",
+   "name": "通信设备",
+   "pct": 2.7,
+   "net_inflow": 3.23,
+   "members": 93,
+   "leader": "国盾量子",
+   "leader_pct": 11.05,
+   "leader_price": 384.23,
+   "leader_code": "688027",
+   "inflow": 240.59,
+   "outflow": 237.35,
+   "amount": 727.66,
+   "volume": 0.0,
+   "up": 80,
+   "down": 13,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "通信设备"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "002583",
+     "name": "海能达",
+     "reason": "量子科技+应急通信+AI专网+机器人",
+     "days": "3天3板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:25"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "reason": "量子科技+数字货币+数据安全+量子SIM",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "14:17"
+    },
+    {
+     "code": "002491",
+     "name": "通鼎互联",
+     "reason": "光纤光缆+数据安全+网络安全",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:59"
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "score": 62.0,
+   "top_stocks": [
+    {
+     "code": "688027",
+     "name": "国盾量子",
+     "price": 384.23,
+     "pct": 11.05,
+     "amount": "19.12亿"
+    },
+    {
+     "code": "300689",
+     "name": "澄天伟业",
+     "price": 38.54,
+     "pct": 10.84,
+     "amount": "1.57亿"
+    },
+    {
+     "code": "002583",
+     "name": "海能达",
+     "price": 11.28,
+     "pct": 10.05,
+     "amount": "1.85亿"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "price": 10.97,
+     "pct": 10.03,
+     "amount": "10.30亿"
+    },
+    {
+     "code": "002491",
+     "name": "通鼎互联",
+     "price": 14.05,
+     "pct": 10.02,
+     "amount": "10.05亿"
+    },
+    {
+     "code": "002547",
+     "name": "*ST春兴",
+     "price": 1.25,
+     "pct": 9.65,
+     "amount": "0.03亿"
+    },
+    {
+     "code": "688418",
+     "name": "震有科技",
+     "price": 21.97,
+     "pct": 8.6,
+     "amount": "1.17亿"
+    },
+    {
+     "code": "688292",
+     "name": "浩瀚深度",
+     "price": 18.48,
+     "pct": 8.2,
+     "amount": "0.98亿"
+    }
+   ],
+   "intro": "",
+   "rank": 6,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.70%，成交额 727.66 亿元，主力净流入 +3.23 亿元；上涨 80 家 / 下跌 13 家（上涨占比 86%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 3 只涨停股给出直接催化 — 海能达（3天3板）：量子科技+应急通信+AI专网+机器人；恒宝股份（首板）：量子科技+数字货币+数据安全+量子SIM；通鼎互联（首板）：光纤光缆+数据安全+网络安全。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：海能达（3天3板）带动题材扩散，催化为“量子科技+应急通信+AI专网+机器人”；板块内共 3 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "通信设备涨 2.70%，成交额 727.66 亿元，主力净流入 3.23 亿元，领涨股国盾量子（+11.05%）。涨停催化：海能达（量子科技+应急通信+AI专网+机器人）、恒宝股份（量子科技+数字货币+数据安全+量子SIM）、通鼎互联（光纤光缆+数据安全+网络安全）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881117",
+   "name": "通用设备",
+   "pct": 2.67,
+   "net_inflow": 26.13,
+   "members": 255,
+   "leader": "浙海德曼",
+   "leader_pct": 16.89,
+   "leader_price": 51.43,
+   "leader_code": "688577",
+   "inflow": 163.45,
+   "outflow": 137.33,
+   "amount": 300.78,
+   "volume": 0.0,
+   "up": 234,
+   "down": 20,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "通用设备",
+    "机械设备",
+    "机床"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "002903",
+     "name": "宇环数控",
+     "reason": "机器人加工+碳化硅磨抛+数控磨床",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:11"
+    },
+    {
+     "code": "002530",
+     "name": "金财互联",
+     "reason": "人形机器人+热处理+机器人轴承",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "13:02"
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "score": 59.5,
+   "top_stocks": [
+    {
+     "code": "688577",
+     "name": "浙海德曼",
+     "price": 51.43,
+     "pct": 16.89,
+     "amount": "3.56亿"
+    },
+    {
+     "code": "300946",
+     "name": "恒而达",
+     "price": 44.0,
+     "pct": 12.22,
+     "amount": "3.82亿"
+    },
+    {
+     "code": "300488",
+     "name": "恒锋工具",
+     "price": 38.42,
+     "pct": 10.47,
+     "amount": "4.98亿"
+    },
+    {
+     "code": "301413",
+     "name": "安培龙",
+     "price": 101.4,
+     "pct": 10.46,
+     "amount": "12.73亿"
+    },
+    {
+     "code": "688251",
+     "name": "井松智能",
+     "price": 15.9,
+     "pct": 10.42,
+     "amount": "0.75亿"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "price": 4.35,
+     "pct": 10.13,
+     "amount": "21.17亿"
+    },
+    {
+     "code": "002903",
+     "name": "宇环数控",
+     "price": 21.26,
+     "pct": 9.98,
+     "amount": "2.47亿"
+    },
+    {
+     "code": "002530",
+     "name": "金财互联",
+     "price": 7.17,
+     "pct": 9.97,
+     "amount": "4.75亿"
+    }
+   ],
+   "intro": "",
+   "rank": 7,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.67%，成交额 300.78 亿元，主力净流入 +26.13 亿元；上涨 234 家 / 下跌 20 家（上涨占比 92%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 3 只涨停股给出直接催化 — 利欧股份（首板）：AI营销+液冷泵+回购注销；宇环数控（首板）：机器人加工+碳化硅磨抛+数控磨床；金财互联（首板）：人形机器人+热处理+机器人轴承。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：利欧股份（首板）带动题材扩散，催化为“AI营销+液冷泵+回购注销”；板块内共 3 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "通用设备涨 2.67%，成交额 300.78 亿元，主力净流入 26.13 亿元，领涨股浙海德曼（+16.89%）。涨停催化：利欧股份（AI营销+液冷泵+回购注销）、宇环数控（机器人加工+碳化硅磨抛+数控磨床）、金财互联（人形机器人+热处理+机器人轴承）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "881124",
+   "name": "消费电子",
+   "pct": 2.5,
+   "net_inflow": 26.22,
+   "members": 96,
+   "leader": "蓝思科技",
+   "leader_pct": 11.37,
+   "leader_price": 25.96,
+   "leader_code": "300433",
+   "inflow": 142.56,
+   "outflow": 116.34,
+   "amount": 412.03,
+   "volume": 0.0,
+   "up": 86,
+   "down": 10,
+   "avg_price": 0.0,
+   "type": "行业",
+   "keywords": [
+    "消费电子",
+    "果链",
+    "手机"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "002045",
+     "name": "国光电器",
+     "reason": "AI智能硬件+端侧AI+股权激励",
+     "days": "10天6板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002139",
+     "name": "拓邦股份",
+     "reason": "人形机器人+空心杯电机+回购",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "11:18"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "维信诺执行副总裁徐凤英：ViP技术有望通过差异化拓展高附加值产品",
+     "url": "https://news.10jqka.com.cn/20261221/c683090536.shtml",
+     "time": "12-21 15:19",
+     "ctime": 1797837580,
+     "digest": "维信诺搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮，公司执行副总裁徐凤英在接受记者采访时表示，当前，消费电子行业承受的压力一方面来自内存等产业变化对终端需求的影响，另一方面是过去显示技术差异化不够明显，导致产品同质化。她认为，ViP作为一项性能更好的OLED显示技术，可以通过创新方案推出更多高附加值产品，",
+     "weight": 1,
+     "match": [
+      "消费电子"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "score": 58.7,
+   "top_stocks": [
+    {
+     "code": "300433",
+     "name": "蓝思科技",
+     "price": 25.96,
+     "pct": 11.37,
+     "amount": "36.15亿"
+    },
+    {
+     "code": "002045",
+     "name": "国光电器",
+     "price": 14.81,
+     "pct": 10.03,
+     "amount": "31.09亿"
+    },
+    {
+     "code": "002139",
+     "name": "拓邦股份",
+     "price": 11.91,
+     "pct": 9.97,
+     "amount": "13.58亿"
+    },
+    {
+     "code": "301491",
+     "name": "汉桑科技",
+     "price": 39.15,
+     "pct": 8.33,
+     "amount": "2.23亿"
+    },
+    {
+     "code": "688678",
+     "name": "福立旺",
+     "price": 20.85,
+     "pct": 6.32,
+     "amount": "6.30亿"
+    },
+    {
+     "code": "300115",
+     "name": "长盈精密",
+     "price": 27.75,
+     "pct": 5.79,
+     "amount": "17.72亿"
+    },
+    {
+     "code": "603890",
+     "name": "春秋电子",
+     "price": 13.03,
+     "pct": 5.42,
+     "amount": "7.41亿"
+    },
+    {
+     "code": "001314",
+     "name": "亿道信息",
+     "price": 40.65,
+     "pct": 5.42,
+     "amount": "2.58亿"
+    }
+   ],
+   "intro": "",
+   "rank": 8,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.50%，成交额 412.03 亿元，主力净流入 +26.22 亿元；上涨 86 家 / 下跌 10 家（上涨占比 90%）。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 2 只涨停股给出直接催化 — 国光电器（10天6板）：AI智能硬件+端侧AI+股权激励；拓邦股份（首板）：人形机器人+空心杯电机+回购。"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《维信诺执行副总裁徐凤英：ViP技术有望通过差异化拓展高附加值产品》。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：国光电器（10天6板）带动题材扩散，催化为“AI智能硬件+端侧AI+股权激励”；板块内共 2 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "消费电子涨 2.50%，成交额 412.03 亿元，主力净流入 26.22 亿元，领涨股蓝思科技（+11.37%）。涨停催化：国光电器（AI智能硬件+端侧AI+股权激励）、拓邦股份（人形机器人+空心杯电机+回购）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  }
+ ],
+ "hot_concept": [
+  {
+   "cid": "309184",
+   "name": "DeepSeek概念",
+   "index_value": 1471.76,
+   "pct": 3.72,
+   "inflow": 998.5,
+   "outflow": 756.2,
+   "net_inflow": 242.31,
+   "members": 771,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "type": "概念",
+   "keywords": [
+    "DeepSeek概念",
+    "DeepSeek",
+    "深度求索"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": false,
+     "first_time": "14:44"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002482",
+     "name": "广田集团",
+     "reason": "控股股东增持+回购+建筑装饰+深圳国资",
+     "days": "首板",
+     "pct": 10.23,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "603956",
+     "name": "威派格",
+     "reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "11:19"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002583",
+     "name": "海能达",
+     "reason": "量子科技+应急通信+AI专网+机器人",
+     "days": "3天3板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:25"
+    },
+    {
+     "code": "605186",
+     "name": "健麾信息",
+     "reason": "AI应用+智慧药房+机器人概念",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:05"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603039",
+     "name": "泛微网络",
+     "reason": "AI应用+协同办公+减持未实施",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:55"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "002432",
+     "name": "九安医疗",
+     "reason": "大模型投资+DeepSeek拟IPO+AI医疗",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "11:18"
+    },
+    {
+     "code": "605289",
+     "name": "罗曼股份",
+     "reason": "AI算力+算力服务+液冷",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "10:04"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "reason": "国产操作系统+麒麟软件+数据安全+央企",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    },
+    {
+     "code": "603712",
+     "name": "七一二",
+     "reason": "军工通信+卫星互联网+商业航天",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:18"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    },
+    {
+     "code": "002139",
+     "name": "拓邦股份",
+     "reason": "人形机器人+空心杯电机+回购",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "11:18"
+    },
+    {
+     "code": "603108",
+     "name": "润达医疗",
+     "reason": "AI医疗+体外诊断+华为昇腾+国企改革",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:47"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    },
+    {
+     "code": "600996",
+     "name": "贵广网络",
+     "reason": "算力+广电5G+有线网络+贵州国资",
+     "days": "首板",
+     "pct": 9.96,
+     "is_leader": false,
+     "first_time": "11:21"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "公司是否持有DeepSeek股权？新华传媒回应",
+     "url": "https://news.10jqka.com.cn/20261221/c683091952.shtml",
+     "time": "12-21 16:00",
+     "ctime": 1797840018,
+     "digest": "有投资者向新华传媒提问，贵公司持有DeepSeek股权吗？介绍一下情况。12月21日，公司回答表示，公司未持有DeepSeek股权。",
+     "weight": 3,
+     "match": [
+      "DeepSeek"
+     ]
+    },
+    {
+     "title": "DeepSeek包揽全球AI大模型周调用榜前三，新版本上线首周调用量达110万亿Token",
+     "url": "https://news.10jqka.com.cn/20261221/c683080589.shtml",
+     "time": "12-21 10:46",
+     "ctime": 1797821186,
+     "digest": "OpenRouter最新测算显示，上周（12月14日至12月20日）全球AI大模型总调用量308万亿Token，环比增23.20%。中国模型周调用量192.63万亿Token，环比增47.21%，居全球首位，体量为美国的7倍以上（美国26.88万亿Token，环比降22.09%）。前五名中国占四席。12月14日发布的D",
+     "weight": 3,
+     "match": [
+      "DeepSeek"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [
+    {
+     "date": "2025-02-04",
+     "name": "DeepSeek概念",
+     "event": "成立三个月估值7000万美元：DeepSeek投了一位29岁博士",
+     "event_url": "http://news.10jqka.com.cn/20261219/c683061678.shtml"
+    }
+   ],
+   "up_count": 0,
+   "score": 97.4,
+   "code": "886100",
+   "index_code": "886100",
+   "intro": "DeepSeek是杭州深度求索人工智能基础技术研究有限公司旗下的大模型， 在其 V3、R1 版本发布后，迅速跻身行业前列，并受到国内外广泛认可，这体现了国内人工智能领域的显著进步。",
+   "top_stocks": [
+    {
+     "code": "920953",
+     "name": "国子软件",
+     "price": 26.18,
+     "pct": 22.91,
+     "amount": "2.69亿"
+    },
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "price": 16.06,
+     "pct": 20.03,
+     "amount": "6.03亿"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "price": 17.86,
+     "pct": 20.03,
+     "amount": "3.77亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "price": 14.64,
+     "pct": 20.0,
+     "amount": "11.91亿"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "price": 55.8,
+     "pct": 20.0,
+     "amount": "4.70亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    }
+   ],
+   "rank": 1,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +3.72%，主力资金流入 998.50 亿元、流出 756.20 亿元，净流入 +242.31 亿元；板块内 771 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 34 只涨停股给出直接催化 — 高伟达（首板）：金融科技+AI应用+软件开发+数据安全；南凌科技（首板）：网络安全+AI安全+算力设备供应；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《公司是否持有DeepSeek股权？新华传媒回应》：有投资者向新华传媒提问，贵公司持有DeepSeek股权吗？介绍一下情况。12月21日，公司回答表示，公司未持有DeepSeek股权。…；《DeepSeek包揽全球AI大模型周调用榜前三，新版本上线首周调用量达110万亿Token》：OpenRouter最新测算显示，上周（12月14日至12月20日）全球AI大模型总调用量308万亿Token，环比增23.20%。中国模型…"
+    },
+    {
+     "type": "事件",
+     "text": "2025-02-04 同花顺概念事件：成立三个月估值7000万美元：DeepSeek投了一位29岁博士。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：公司是否持有DeepSeek股权？新华传媒回应，叠加板块内 34 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "DeepSeek概念涨 3.72%，主力资金流入 998.50 亿 / 流出 756.20 亿，净流入 242.31 亿元，领涨股国子软件（+22.91%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、南凌科技（网络安全+AI安全+算力设备供应）、亚信集团（AI安全+Token运营+回购注销） 消息面：公司是否持有DeepSeek股权？新华传媒回应 事件：成立三个月估值7000万美元：DeepSeek投了一位29岁博士。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "309264",
+   "name": "AI应用",
+   "index_value": 797.539,
+   "pct": 4.31,
+   "inflow": 746.24,
+   "outflow": 544.78,
+   "net_inflow": 201.47,
+   "members": 555,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "type": "概念",
+   "keywords": [
+    "AI应用",
+    "AI Agent",
+    "智能体"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": false,
+     "first_time": "14:44"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "603956",
+     "name": "威派格",
+     "reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "11:19"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "605186",
+     "name": "健麾信息",
+     "reason": "AI应用+智慧药房+机器人概念",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:05"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603039",
+     "name": "泛微网络",
+     "reason": "AI应用+协同办公+减持未实施",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:55"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "002432",
+     "name": "九安医疗",
+     "reason": "大模型投资+DeepSeek拟IPO+AI医疗",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "11:18"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "605398",
+     "name": "新炬网络",
+     "reason": "数据中心运维+短剧营销+AI应用",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    },
+    {
+     "code": "002139",
+     "name": "拓邦股份",
+     "reason": "人形机器人+空心杯电机+回购",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "11:18"
+    },
+    {
+     "code": "603108",
+     "name": "润达医疗",
+     "reason": "AI医疗+体外诊断+华为昇腾+国企改革",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:47"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "汇正财经杨首骏：AI应用正走向云端与终端协同分工",
+     "url": "https://news.10jqka.com.cn/20261221/c683081275.shtml",
+     "time": "12-21 10:59",
+     "ctime": 1797821984,
+     "digest": "汇正财经2027年度策略会日前在上海举办。汇正财经首席策略师、中国首席经济学家论坛研究院高级研究员杨首骏在会上发表主题演讲。杨首骏认为，随着端侧芯片性能提升、模型轻量化和本地推理能力成熟，AI应用正从以云端调用为主，走向云端与终端协同分工，产业关注点也进一步向终端和应用环节延伸。他表示，模型厂商入局正重塑终端产业分工，",
+     "weight": 3,
+     "match": [
+      "AI应用"
+     ]
+    },
+    {
+     "title": "中国银联启动智能体支付开放合作计划",
+     "url": "https://news.10jqka.com.cn/20261221/c683093045.shtml",
+     "time": "12-21 16:03",
+     "ctime": 1797840239,
+     "digest": "12月21日，中国银联宣布，银联开放平台上线“智能体支付业务专区”。即日起，产业伙伴可登录专区了解方案、接入能力，并推进合作。这标志着中国银联智能体支付开放协议框架（APOP）在完成标准制定和单点项目技术验证的基础上，进入商业落地与产业协作共建的新阶段，面向产业各方正式开放智能体支付业务合作。（界面新闻）",
+     "weight": 2,
+     "match": [
+      "智能体"
+     ]
+    },
+    {
+     "title": "创业板指涨1%",
+     "url": "https://news.10jqka.com.cn/20261221/c683077486.shtml",
+     "time": "12-21 09:47",
+     "ctime": 1797817669,
+     "digest": "创业板指涨幅扩大至1%，上证指数涨0.33%，深证成指涨0.8%。全市场超4100家个股上涨。AI应用、软件开发、数据安全板块涨幅居前。",
+     "weight": 1,
+     "match": [
+      "AI应用"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [
+    {
+     "date": "2026-01-12",
+     "name": "AI应用",
+     "event": "山东文化“两创”如何撬动年轻人的“味蕾”？",
+     "event_url": "http://news.10jqka.com.cn/20261221/c683102675.shtml"
+    },
+    {
+     "date": "2025-01-24",
+     "name": "AI智能体",
+     "event": "Agent驶入生产深水区，火山引擎建成“新码头”",
+     "event_url": "http://field.10jqka.com.cn/20261221/c683102538.shtml"
+    }
+   ],
+   "up_count": 0,
+   "score": 97.0,
+   "code": "886108",
+   "index_code": "886108",
+   "intro": "指将AI技术与具体场景结合，通过AI算法模型对数据进行分析、推理、决策或生成，以实现特定功能、解决实际问题的技术落地形式。（本概念纳入范围包括主营业务为软件AI应用相关的公司，不包括算力、硬件产品相关的公司）",
+   "top_stocks": [
+    {
+     "code": "920953",
+     "name": "国子软件",
+     "price": 26.18,
+     "pct": 22.91,
+     "amount": "2.69亿"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "price": 17.86,
+     "pct": 20.03,
+     "amount": "3.77亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "price": 14.64,
+     "pct": 20.0,
+     "amount": "11.91亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    },
+    {
+     "code": "301218",
+     "name": "华是科技",
+     "price": 66.55,
+     "pct": 16.45,
+     "amount": "11.27亿"
+    },
+    {
+     "code": "688030",
+     "name": "山石网科",
+     "price": 23.08,
+     "pct": 15.98,
+     "amount": "5.28亿"
+    },
+    {
+     "code": "688222",
+     "name": "成都先导",
+     "price": 35.13,
+     "pct": 13.32,
+     "amount": "9.04亿"
+    }
+   ],
+   "rank": 2,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.31%，主力资金流入 746.24 亿元、流出 544.78 亿元，净流入 +201.47 亿元；板块内 555 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 24 只涨停股给出直接催化 — 高伟达（首板）：金融科技+AI应用+软件开发+数据安全；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务；拓尔思（首板）：数据安全+AI应用+网络安全。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《汇正财经杨首骏：AI应用正走向云端与终端协同分工》：汇正财经2027年度策略会日前在上海举办。汇正财经首席策略师、中国首席经济学家论坛研究院高级研究员杨首骏在会上发表主题演讲。杨首骏认为，随着…"
+    },
+    {
+     "type": "事件",
+     "text": "2026-01-12 同花顺概念事件：山东文化“两创”如何撬动年轻人的“味蕾”？。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：汇正财经杨首骏：AI应用正走向云端与终端协同分工，叠加板块内 24 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "AI应用涨 4.31%，主力资金流入 746.24 亿 / 流出 544.78 亿，净流入 201.47 亿元，领涨股国子软件（+22.91%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、亚信集团（AI安全+Token运营+回购注销）、安恒信息（AI安全+数据安全+托管安全服务） 消息面：汇正财经杨首骏：AI应用正走向云端与终端协同分工 事件：山东文化“两创”如何撬动年轻人的“味蕾”？。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "308801",
+   "name": "数据安全",
+   "index_value": 1104.07,
+   "pct": 6.56,
+   "inflow": 393.11,
+   "outflow": 305.7,
+   "net_inflow": 87.42,
+   "members": 176,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "type": "概念",
+   "keywords": [
+    "数据安全"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": false,
+     "first_time": "14:44"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "reason": "量子科技+数字货币+数据安全+量子SIM",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "14:17"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "002491",
+     "name": "通鼎互联",
+     "reason": "光纤光缆+数据安全+网络安全",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:59"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "reason": "国产操作系统+麒麟软件+数据安全+央企",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    },
+    {
+     "code": "002076",
+     "name": "星光股份",
+     "reason": "量子科技+数据安全+股权激励",
+     "days": "首板",
+     "pct": 9.8,
+     "is_leader": false,
+     "first_time": "09:53"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "数据安全板块表现强势",
+     "url": "https://news.10jqka.com.cn/20261221/c683076631.shtml",
+     "time": "12-21 09:33",
+     "ctime": 1797816800,
+     "digest": "数据安全板块表现强势，太极股份、三六零、三未信安、吉大正元涨停，安恒信息涨超15%，安博通、永信至诚、盛邦安全涨超10%，山石网科、国民技术、国芯科技、亚信集团、格尔软件跟涨。相关ETF方面，大数据ETF富国（515400）涨2.18%，成交额349.66万元，云计算ETF广发（159527）涨1.69%，成交额67.",
+     "weight": 3,
+     "match": [
+      "数据安全"
+     ]
+    },
+    {
+     "title": "市场监管总局修订发布两项电子商务信用国家标准",
+     "url": "https://news.10jqka.com.cn/20261221/c683079696.shtml",
+     "time": "12-21 10:30",
+     "ctime": 1797820227,
+     "digest": "记者今天了解到，市场监管总局修订发布《电子商务企业信用信息数据分类分级通则》《电子商务信用卖方交易信用信息披露要求》两项国家标准，为强化电子商务信用数据安全管理、规范卖方交易信用信息披露提供指导。《电子商务企业信用信息数据分类分级通则》给出了电子商务信用数据分类分级的原则和方法，指导电商平台或自营网站根据数据属性、来源",
+     "weight": 1,
+     "match": [
+      "数据安全"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "up_count": 0,
+   "score": 95.0,
+   "code": "885942",
+   "index_code": "885942",
+   "intro": "数据安全指的是保护数据,防止遭受未经授权的访问以及避免在整个生命周期中数据损坏的流程。方案包含终端数据安全、网络数据安全、存储数据安全、应用数据安全、移动数据安全云数据安全。要保证数据处理的全过程安全，数据处理，包括数据的收集、存储、使用、加工、传输、提供、公开等。",
+   "top_stocks": [
+    {
+     "code": "920953",
+     "name": "国子软件",
+     "price": 26.18,
+     "pct": 22.91,
+     "amount": "2.69亿"
+    },
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "price": 16.06,
+     "pct": 20.03,
+     "amount": "6.03亿"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "price": 17.86,
+     "pct": 20.03,
+     "amount": "3.77亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "price": 14.64,
+     "pct": 20.0,
+     "amount": "11.91亿"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "price": 55.8,
+     "pct": 20.0,
+     "amount": "4.70亿"
+    },
+    {
+     "code": "301218",
+     "name": "华是科技",
+     "price": 66.55,
+     "pct": 16.45,
+     "amount": "11.27亿"
+    }
+   ],
+   "rank": 3,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +6.56%，主力资金流入 393.11 亿元、流出 305.70 亿元，净流入 +87.42 亿元；板块内 176 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 23 只涨停股给出直接催化 — 高伟达（首板）：金融科技+AI应用+软件开发+数据安全；南凌科技（首板）：网络安全+AI安全+算力设备供应；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《数据安全板块表现强势》：数据安全板块表现强势，太极股份、三六零、三未信安、吉大正元涨停，安恒信息涨超15%，安博通、永信至诚、盛邦安全涨超10%，山石网科、国民技术…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：数据安全板块表现强势，叠加板块内 23 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "数据安全涨 6.56%，主力资金流入 393.11 亿 / 流出 305.70 亿，净流入 87.42 亿元，领涨股国子软件（+22.91%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、南凌科技（网络安全+AI安全+算力设备供应）、亚信集团（AI安全+Token运营+回购注销） 消息面：数据安全板块表现强势。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "300756",
+   "name": "网络安全",
+   "index_value": 5266.19,
+   "pct": 5.86,
+   "inflow": 421.39,
+   "outflow": 339.69,
+   "net_inflow": 81.7,
+   "members": 195,
+   "leader": "南凌科技",
+   "leader_pct": 20.03,
+   "leader_price": 16.06,
+   "leader_code": "300921",
+   "type": "概念",
+   "keywords": [
+    "网络安全"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": true,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "reason": "量子科技+数字货币+数据安全+量子SIM",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "14:17"
+    },
+    {
+     "code": "002491",
+     "name": "通鼎互联",
+     "reason": "光纤光缆+数据安全+网络安全",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:59"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "003004",
+     "name": "声迅股份",
+     "reason": "量子科技+光器件模块+实控人变更",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "10:08"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "reason": "国产操作系统+麒麟软件+数据安全+央企",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002238",
+     "name": "天威视讯",
+     "reason": "网络安全+数据中心+短剧+深圳国资",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:40"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "002076",
+     "name": "星光股份",
+     "reason": "量子科技+数据安全+股权激励",
+     "days": "首板",
+     "pct": 9.8,
+     "is_leader": false,
+     "first_time": "09:53"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "德银调查：网络安全威胁成2027年全球市场首要风险",
+     "url": "https://news.10jqka.com.cn/20261221/c683095456.shtml",
+     "time": "12-21 16:13",
+     "ctime": 1797840809,
+     "digest": "德意志银行12月发布的2027年全球金融市场调查显示，网络安全威胁已超越科技股估值暴跌或AI热潮消退，成为受访者眼中明年全球金融市场面临的最大风险。调查显示，55.2%的受访者将重大网络攻击或威胁数字安全的技术突破列为主要风险之一，远高于去年同期的7%。科技股估值暴跌或AI热潮消退以55.0%的比例紧随其后，债券收益率",
+     "weight": 3,
+     "match": [
+      "网络安全"
+     ]
+    },
+    {
+     "title": "机构论市：看好网安、国产GPU和率先释放业绩的SaaS企业",
+     "url": "https://news.10jqka.com.cn/20261221/c683098024.shtml",
+     "time": "12-21 16:32",
+     "ctime": 1797841944,
+     "digest": "机构论市：中信建投指出，实时音视频交互缩短桌面操作耗时，多智能体并行执行使模型能够承接更长、更复杂的任务。高价模型调用份额提升，带动闭源模型Token均价回升。网络安全事件增加及应急响应人力供给趋紧，推动企业增加自动化检测、调查及托管服务投入。智能体跨系统执行任务，也为身份治理、数据防泄漏和运行防护带来新增采购需求。继",
+     "weight": 1,
+     "match": [
+      "网络安全"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "up_count": 0,
+   "score": 95.0,
+   "code": "885459",
+   "index_code": "885459",
+   "intro": "强大的网络安全产业实力是保障我国网络空间安全的根本和基石。近年来，基于政策扶持、需求扩张、应用升级等多方面的驱动，我国网络安全产业发展进入“快车道”。",
+   "top_stocks": [],
+   "rank": 4,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +5.86%，主力资金流入 421.39 亿元、流出 339.69 亿元，净流入 +81.70 亿元；板块内 195 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 21 只涨停股给出直接催化 — 南凌科技（首板，领涨股）：网络安全+AI安全+算力设备供应；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务；拓尔思（首板）：数据安全+AI应用+网络安全。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《德银调查：网络安全威胁成2027年全球市场首要风险》：德意志银行12月发布的2027年全球金融市场调查显示，网络安全威胁已超越科技股估值暴跌或AI热潮消退，成为受访者眼中明年全球金融市场面临的最…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：德银调查：网络安全威胁成2027年全球市场首要风险，叠加板块内 21 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "网络安全涨 5.86%，主力资金流入 421.39 亿 / 流出 339.69 亿，净流入 81.70 亿元，领涨股南凌科技（+20.03%）。涨停催化：南凌科技（网络安全+AI安全+算力设备供应）、亚信集团（AI安全+Token运营+回购注销）、安恒信息（AI安全+数据安全+托管安全服务） 消息面：德银调查：网络安全威胁成2027年全球市场首要风险。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "309046",
+   "name": "ChatGPT概念",
+   "index_value": 1670.91,
+   "pct": 5.37,
+   "inflow": 327.19,
+   "outflow": 237.24,
+   "net_inflow": 89.95,
+   "members": 139,
+   "leader": "高伟达",
+   "leader_pct": 20.04,
+   "leader_price": 11.8,
+   "leader_code": "300465",
+   "type": "概念",
+   "keywords": [
+    "ChatGPT概念",
+    "ChatGPT"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": true,
+     "first_time": "14:44"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002878",
+     "name": "元隆雅图",
+     "reason": "IP文创+体育IP+共同投资",
+     "days": "首板",
+     "pct": 10.04,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002045",
+     "name": "国光电器",
+     "reason": "AI智能硬件+端侧AI+股权激励",
+     "days": "10天6板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "OpenAI总裁转发贴文：ChatGPT广告主数量八个月增长300倍",
+     "url": "https://news.10jqka.com.cn/20261221/c683085750.shtml",
+     "time": "12-21 12:16",
+     "ctime": 1797826615,
+     "digest": "OpenAI总裁转发贴文：ChatGPT上的广告主数量在短短八个月内增长了300倍。3月底，我们开始追踪ChatGPT上的广告时，仅发现了602家广告主。到11月30日，这一数字已超过181,000家。",
+     "weight": 3,
+     "match": [
+      "ChatGPT"
+     ]
+    },
+    {
+     "title": "OpenAI高管否认GPT6.3Astra降智",
+     "url": "https://news.10jqka.com.cn/20261221/c683100402.shtml",
+     "time": "12-21 16:47",
+     "ctime": 1797842873,
+     "digest": "12月21日，OpenAI核心产品与平台负责人Thibault Sottiaux发文感慨，GPT-6.3 Astra的需求增长速度前所未见。面对激增的用户需求，OpenAI基础设施团队正全力保障系统稳定运行。Thibault Sottiaux透露，短短一周内，OpenAI新增的每分钟Token处理能力（TPM），就已相",
+     "weight": 1,
+     "match": [
+      "ChatGPT"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "up_count": 0,
+   "score": 95.0,
+   "code": "886031",
+   "index_code": "886031",
+   "intro": "ChatGPT是人工智能研究实验室OpenAI在2022年11月30日推出的聊天机器人模型，它使用Transformer神经网络架构，训练数据来自包括维基 百科，以及真实对话在内的庞大语料库。2023年1月30日消息称，中国搜索巨头百度正计划推出一款类似于 OpenAI 的 ChatGPT 的人工智能聊天机器人服务。",
+   "top_stocks": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "price": 14.64,
+     "pct": 20.0,
+     "amount": "11.91亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    },
+    {
+     "code": "300624",
+     "name": "万兴科技",
+     "price": 46.56,
+     "pct": 12.96,
+     "amount": "9.83亿"
+    },
+    {
+     "code": "301230",
+     "name": "泓博医药",
+     "price": 30.82,
+     "pct": 12.24,
+     "amount": "6.49亿"
+    },
+    {
+     "code": "300253",
+     "name": "卫宁健康",
+     "price": 6.4,
+     "pct": 11.69,
+     "amount": "8.80亿"
+    },
+    {
+     "code": "688058",
+     "name": "宝兰德",
+     "price": 22.32,
+     "pct": 10.71,
+     "amount": "0.61亿"
+    }
+   ],
+   "rank": 5,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +5.37%，主力资金流入 327.19 亿元、流出 237.24 亿元，净流入 +89.95 亿元；板块内 139 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 13 只涨停股给出直接催化 — 高伟达（首板，领涨股）：金融科技+AI应用+软件开发+数据安全；安恒信息（首板）：AI安全+数据安全+托管安全服务；拓尔思（首板）：数据安全+AI应用+网络安全；宇信科技（首板）：后量子密码+银行IT+量子科技。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《OpenAI总裁转发贴文：ChatGPT广告主数量八个月增长300倍》：OpenAI总裁转发贴文：ChatGPT上的广告主数量在短短八个月内增长了300倍。3月底，我们开始追踪ChatGPT上的广告时，仅发现了6…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：OpenAI总裁转发贴文：ChatGPT广告主数量八个月增长300倍，叠加板块内 13 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "ChatGPT概念涨 5.37%，主力资金流入 327.19 亿 / 流出 237.24 亿，净流入 89.95 亿元，领涨股高伟达（+20.04%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、安恒信息（AI安全+数据安全+托管安全服务）、拓尔思（数据安全+AI应用+网络安全） 消息面：OpenAI总裁转发贴文：ChatGPT广告主数量八个月增长300倍。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "300830",
+   "name": "量子科技",
+   "index_value": 2267.39,
+   "pct": 5.33,
+   "inflow": 293.58,
+   "outflow": 246.74,
+   "net_inflow": 46.84,
+   "members": 119,
+   "leader": "高伟达",
+   "leader_pct": 20.04,
+   "leader_price": 11.8,
+   "leader_code": "300465",
+   "type": "概念",
+   "keywords": [
+    "量子科技"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": true,
+     "first_time": "14:44"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "002583",
+     "name": "海能达",
+     "reason": "量子科技+应急通信+AI专网+机器人",
+     "days": "3天3板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:25"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "reason": "量子科技+数字货币+数据安全+量子SIM",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "14:17"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "003004",
+     "name": "声迅股份",
+     "reason": "量子科技+光器件模块+实控人变更",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "10:08"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    },
+    {
+     "code": "002076",
+     "name": "星光股份",
+     "reason": "量子科技+数据安全+股权激励",
+     "days": "首板",
+     "pct": 9.8,
+     "is_leader": false,
+     "first_time": "09:53"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "量子科技板块盘初走高 海能达3连板",
+     "url": "https://news.10jqka.com.cn/20261221/c683076520.shtml",
+     "time": "12-21 09:32",
+     "ctime": 1797816735,
+     "digest": "量子科技板块盘初走高，海能达3连板，三未信安、吉大正元涨停，山石网科、安恒信息、盛邦安全涨超10%，飞天诚信、宇信科技、格尔软件、国芯科技、国民技术跟涨。相关ETF方面，云计算ETF广发（159527）涨1.53%，成交额13.6万元，云计算ETF易方达（516510）涨1.66%，成交额346.44万元。",
+     "weight": 3,
+     "match": [
+      "量子科技"
+     ]
+    },
+    {
+     "title": "A股收评：深成指、创业板指双双涨超1% AI安全、量子科技方向掀起涨停潮",
+     "url": "https://news.10jqka.com.cn/20261221/c683090106.shtml",
+     "time": "12-21 15:03",
+     "ctime": 1797836635,
+     "digest": "截至收盘，上证指数涨0.12%报3624.26点，深成指涨1.03%报10833.03点，创业板指涨1.15%报2365.32点。三市成交额13685亿元，较上一日放量121亿元。全市场超4700家个股上涨。 板块题材上，软件开发、量子科技、医疗服务板块涨幅居前；贵金属板块跌幅居前。 盘面上，软件开发板块掀起涨停潮，天",
+     "weight": 2,
+     "match": [
+      "量子科技"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "up_count": 0,
+   "score": 95.0,
+   "code": "885730",
+   "index_code": "885730",
+   "intro": "量子科技，是新一轮科技革命和产业变革的前沿领域，主要分为量子计算、量子通信、量子精密测量三大领域。量子科技发展具有重大科学意义和战略价值，是一项对传统技术体系产生冲击、进行重构的重大颠覆性技术创新。",
+   "top_stocks": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "price": 55.8,
+     "pct": 20.0,
+     "amount": "4.70亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    },
+    {
+     "code": "688030",
+     "name": "山石网科",
+     "price": 23.08,
+     "pct": 15.98,
+     "amount": "5.28亿"
+    },
+    {
+     "code": "688651",
+     "name": "盛邦安全",
+     "price": 34.03,
+     "pct": 14.31,
+     "amount": "7.00亿"
+    },
+    {
+     "code": "300579",
+     "name": "数字认证",
+     "price": 29.56,
+     "pct": 13.61,
+     "amount": "8.25亿"
+    },
+    {
+     "code": "688561",
+     "name": "奇安信",
+     "price": 32.85,
+     "pct": 13.04,
+     "amount": "11.21亿"
+    }
+   ],
+   "rank": 6,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +5.33%，主力资金流入 293.58 亿元、流出 246.74 亿元，净流入 +46.84 亿元；板块内 119 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 15 只涨停股给出直接催化 — 高伟达（首板，领涨股）：金融科技+AI应用+软件开发+数据安全；安恒信息（首板）：AI安全+数据安全+托管安全服务；三未信安（首板）：抗量子密码+网络安全+人形机器人+股权激励；宇信科技（首板）：后量子密码+银行IT+量子科技。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《量子科技板块盘初走高 海能达3连板》：量子科技板块盘初走高，海能达3连板，三未信安、吉大正元涨停，山石网科、安恒信息、盛邦安全涨超10%，飞天诚信、宇信科技、格尔软件、国芯科技、…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：量子科技板块盘初走高 海能达3连板，叠加板块内 15 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "量子科技涨 5.33%，主力资金流入 293.58 亿 / 流出 246.74 亿，净流入 46.84 亿元，领涨股高伟达（+20.04%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、安恒信息（AI安全+数据安全+托管安全服务）、三未信安（抗量子密码+网络安全+人形机器人+股权激励） 消息面：量子科技板块盘初走高 海能达3连板。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "309183",
+   "name": "AI智能体",
+   "index_value": 1239.5,
+   "pct": 4.56,
+   "inflow": 692.14,
+   "outflow": 494.96,
+   "net_inflow": 197.18,
+   "members": 477,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "type": "概念",
+   "keywords": [
+    "AI智能体",
+    "智能体",
+    "Agent"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": false,
+     "first_time": "14:44"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "603956",
+     "name": "威派格",
+     "reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "11:19"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "605186",
+     "name": "健麾信息",
+     "reason": "AI应用+智慧药房+机器人概念",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:05"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603039",
+     "name": "泛微网络",
+     "reason": "AI应用+协同办公+减持未实施",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:55"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "002238",
+     "name": "天威视讯",
+     "reason": "网络安全+数据中心+短剧+深圳国资",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:40"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "605398",
+     "name": "新炬网络",
+     "reason": "数据中心运维+短剧营销+AI应用",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    },
+    {
+     "code": "002139",
+     "name": "拓邦股份",
+     "reason": "人形机器人+空心杯电机+回购",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "11:18"
+    },
+    {
+     "code": "603108",
+     "name": "润达医疗",
+     "reason": "AI医疗+体外诊断+华为昇腾+国企改革",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:47"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    },
+    {
+     "code": "603135",
+     "name": "中重科技",
+     "reason": "人形机器人+冶金装备+海外拓展",
+     "days": "首板",
+     "pct": 9.95,
+     "is_leader": false,
+     "first_time": "14:48"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "中国银联启动智能体支付开放合作计划",
+     "url": "https://news.10jqka.com.cn/20261221/c683093045.shtml",
+     "time": "12-21 16:03",
+     "ctime": 1797840239,
+     "digest": "12月21日，中国银联宣布，银联开放平台上线“智能体支付业务专区”。即日起，产业伙伴可登录专区了解方案、接入能力，并推进合作。这标志着中国银联智能体支付开放协议框架（APOP）在完成标准制定和单点项目技术验证的基础上，进入商业落地与产业协作共建的新阶段，面向产业各方正式开放智能体支付业务合作。（界面新闻）",
+     "weight": 2,
+     "match": [
+      "智能体"
+     ]
+    },
+    {
+     "title": "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务 不蹭AI概念",
+     "url": "https://news.10jqka.com.cn/20261221/c683087410.shtml",
+     "time": "12-21 12:53",
+     "ctime": 1797828806,
+     "digest": "针对Anthropic研究论文出现使用公司旗下MCE所产试剂一事，皓元医药证券部工作人员对以投资者身份致电的财联社记者表示，希望投资者理性看待相关消息，此次涉及的试剂采购与公司其他客户的正常采购业务没有区别，公司内部也不允许员工借此炒作AI概念；对于该事件后续的信息披露，公司将按照交易所相关要求处理。注：Anthrop",
+     "weight": 1,
+     "match": [
+      "AI智能体"
+     ]
+    }
+   ],
+   "news_weight": 2,
+   "events": [
+    {
+     "date": "2025-01-24",
+     "name": "AI智能体",
+     "event": "Agent驶入生产深水区，火山引擎建成“新码头”",
+     "event_url": "http://field.10jqka.com.cn/20261221/c683102538.shtml"
+    }
+   ],
+   "up_count": 0,
+   "score": 95.0,
+   "code": "886099",
+   "index_code": "886099",
+   "intro": "智能体（Agent）是指能够感知环境并采取行动以实现特定目标的代理体。它可以是软件、硬件或一个系统，具备自主性、适应性和交互能力。智能体通过感知环境中的变化（如通过传感器或数据输入），根据自身学习到的知识和算法进行判断和决策，进而执行动作以影响环境或达到预定的目标。智能体在人工智能领域广泛应用，常见于自动化系统、机器人、虚拟助手和游戏角色等，其核心在于能够自主学习和持续进化，以更好地完成任务和适应复杂环境。",
+   "top_stocks": [
+    {
+     "code": "920953",
+     "name": "国子软件",
+     "price": 26.18,
+     "pct": 22.91,
+     "amount": "2.69亿"
+    },
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "price": 16.06,
+     "pct": 20.03,
+     "amount": "6.03亿"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "price": 17.86,
+     "pct": 20.03,
+     "amount": "3.77亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "price": 14.64,
+     "pct": 20.0,
+     "amount": "11.91亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    },
+    {
+     "code": "301218",
+     "name": "华是科技",
+     "price": 66.55,
+     "pct": 16.45,
+     "amount": "11.27亿"
+    }
+   ],
+   "rank": 7,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.56%，主力资金流入 692.14 亿元、流出 494.96 亿元，净流入 +197.18 亿元；板块内 477 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 28 只涨停股给出直接催化 — 高伟达（首板）：金融科技+AI应用+软件开发+数据安全；南凌科技（首板）：网络安全+AI安全+算力设备供应；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务。"
+    },
+    {
+     "type": "消息",
+     "text": "产业链相关快讯（间接）—《中国银联启动智能体支付开放合作计划》。"
+    },
+    {
+     "type": "事件",
+     "text": "2025-01-24 同花顺概念事件：Agent驶入生产深水区，火山引擎建成“新码头”。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：高伟达（首板）带动题材扩散，催化为“金融科技+AI应用+软件开发+数据安全”；板块内共 28 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "AI智能体涨 4.56%，主力资金流入 692.14 亿 / 流出 494.96 亿，净流入 197.18 亿元，领涨股国子软件（+22.91%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、南凌科技（网络安全+AI安全+算力设备供应）、亚信集团（AI安全+Token运营+回购注销） 产业链相关：中国银联启动智能体支付开放合作计划 事件：Agent驶入生产深水区，火山引擎建成“新码头”。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "302035",
+   "name": "人工智能",
+   "index_value": 1173.57,
+   "pct": 3.5,
+   "inflow": 1332.82,
+   "outflow": 1058.23,
+   "net_inflow": 274.59,
+   "members": 1088,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "type": "概念",
+   "keywords": [
+    "人工智能"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": false,
+     "first_time": "14:44"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688225",
+     "name": "亚信集团",
+     "reason": "AI安全+Token运营+回购注销",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "688131",
+     "name": "皓元医药",
+     "reason": "Anthropic使用试剂+AI制药+ADC CDMO",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:36"
+    },
+    {
+     "code": "300229",
+     "name": "拓尔思",
+     "reason": "数据安全+AI应用+网络安全",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "10:52"
+    },
+    {
+     "code": "301047",
+     "name": "义翘神州",
+     "reason": "AI靶点蛋白+CRO+生物试剂",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "09:56"
+    },
+    {
+     "code": "301080",
+     "name": "百普赛斯",
+     "reason": "AI制药+重组蛋白+创新药",
+     "days": "首板",
+     "pct": 19.99,
+     "is_leader": false,
+     "first_time": "11:20"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "300307",
+     "name": "慈星股份",
+     "reason": "机器人+电子皮肤+电脑横机+回购完成",
+     "days": "首板",
+     "pct": 19.95,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "603956",
+     "name": "威派格",
+     "reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "11:19"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002583",
+     "name": "海能达",
+     "reason": "量子科技+应急通信+AI专网+机器人",
+     "days": "3天3板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:25"
+    },
+    {
+     "code": "002878",
+     "name": "元隆雅图",
+     "reason": "IP文创+体育IP+共同投资",
+     "days": "首板",
+     "pct": 10.04,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002045",
+     "name": "国光电器",
+     "reason": "AI智能硬件+端侧AI+股权激励",
+     "days": "10天6板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "reason": "量子科技+数字货币+数据安全+量子SIM",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "14:17"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "603039",
+     "name": "泛微网络",
+     "reason": "AI应用+协同办公+减持未实施",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:55"
+    },
+    {
+     "code": "603777",
+     "name": "来伊份",
+     "reason": "新鲜生活店+休闲食品+IP运营",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "10:43"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "605289",
+     "name": "罗曼股份",
+     "reason": "AI算力+算力服务+液冷",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "10:04"
+    },
+    {
+     "code": "003004",
+     "name": "声迅股份",
+     "reason": "量子科技+光器件模块+实控人变更",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "10:08"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "reason": "国产操作系统+麒麟软件+数据安全+央企",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "605118",
+     "name": "力鼎光电",
+     "reason": "机器人视觉+无人机光学+股份回购",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "605398",
+     "name": "新炬网络",
+     "reason": "数据中心运维+短剧营销+AI应用",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "09:45"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    },
+    {
+     "code": "002139",
+     "name": "拓邦股份",
+     "reason": "人形机器人+空心杯电机+回购",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "11:18"
+    },
+    {
+     "code": "603108",
+     "name": "润达医疗",
+     "reason": "AI医疗+体外诊断+华为昇腾+国企改革",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:47"
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "reason": "后量子密码+AI金融+智能体",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "09:36"
+    },
+    {
+     "code": "600996",
+     "name": "贵广网络",
+     "reason": "算力+广电5G+有线网络+贵州国资",
+     "days": "首板",
+     "pct": 9.96,
+     "is_leader": false,
+     "first_time": "11:21"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长",
+     "url": "https://news.10jqka.com.cn/20261221/c683090758.shtml",
+     "time": "12-21 15:27",
+     "ctime": 1797838071,
+     "digest": "外交部发言人郭嘉昆介绍，根据协定，秘书处是世界人工智能合作组织常设行政机构，实行秘书长负责制，秘书长由理事会任命。陈杰秘书长是中国工程院院士，曾先后担任同济大学校长、教育部副部长、中国工程院副院长等职务，长期从事人工智能领域的科学研究，熟悉人工智能发展与治理事务。中方提名陈杰先生担任世界人工智能合作组织首任秘书长，得到",
+     "weight": 3,
+     "match": [
+      "人工智能"
+     ]
+    },
+    {
+     "title": "青云科技等成立人工智能科技公司",
+     "url": "https://news.10jqka.com.cn/20261221/c683081970.shtml",
+     "time": "12-21 11:11",
+     "ctime": 1797822701,
+     "digest": "企查查APP显示，近日，苏州青云智数人工智能科技有限公司成立，经营范围包含：数据处理和存储支持服务；软件开发；计算机系统服务；半导体器件专用设备销售；集成电路芯片及产品销售等。企查查股权穿透显示，该公司由青云科技等共同持股。",
+     "weight": 3,
+     "match": [
+      "人工智能"
+     ]
+    },
+    {
+     "title": "志晟信息等成立云擎信息科技公司 含多项AI业务",
+     "url": "https://news.10jqka.com.cn/20261221/c683102387.shtml",
+     "time": "12-21 17:07",
+     "ctime": 1797844041,
+     "digest": "企查查APP显示，近日，上海志晟云擎信息科技有限公司成立，经营范围包含人工智能应用软件开发；人工智能基础资源与技术平台；人工智能理论与算法软件开发；人工智能通用应用系统等。企查查股权穿透显示，该公司由志晟信息等共同持股。",
+     "weight": 1,
+     "match": [
+      "人工智能"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "up_count": 0,
+   "score": 88.8,
+   "code": "885728",
+   "index_code": "885728",
+   "intro": "人工智能英文缩写为AI。 是新一轮科技革命和产业变革的重要驱动力量， 是研究、开发用于模拟、延伸和扩展人的智能的理论、方法、技术及应用系统的一门新的技术科学。ChatGPT是人工智能技术驱动的自然语言处理工具，它能够基于在预训练阶段所见的模式和统计规律，来生成回答，还能根据聊天的上下文进行互动，真正像人类一样来聊天交流。",
+   "top_stocks": [],
+   "rank": 8,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +3.50%，主力资金流入 1332.82 亿元、流出 1058.23 亿元，净流入 +274.59 亿元；板块内 1088 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 39 只涨停股给出直接催化 — 高伟达（首板）：金融科技+AI应用+软件开发+数据安全；南凌科技（首板）：网络安全+AI安全+算力设备供应；亚信集团（首板）：AI安全+Token运营+回购注销；安恒信息（首板）：AI安全+数据安全+托管安全服务。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长》：外交部发言人郭嘉昆介绍，根据协定，秘书处是世界人工智能合作组织常设行政机构，实行秘书长负责制，秘书长由理事会任命。陈杰秘书长是中国工程院院士…；《青云科技等成立人工智能科技公司》：企查查APP显示，近日，苏州青云智数人工智能科技有限公司成立，经营范围包含：数据处理和存储支持服务；软件开发；计算机系统服务；半导体器件专用…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长，叠加板块内 39 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "人工智能涨 3.50%，主力资金流入 1332.82 亿 / 流出 1058.23 亿，净流入 274.59 亿元，领涨股国子软件（+22.91%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、南凌科技（网络安全+AI安全+算力设备供应）、亚信集团（AI安全+Token运营+回购注销） 消息面：外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "300419",
+   "name": "云计算",
+   "index_value": 3434.34,
+   "pct": 4.99,
+   "inflow": 409.14,
+   "outflow": 318.81,
+   "net_inflow": 90.33,
+   "members": 225,
+   "leader": "国子软件",
+   "leader_pct": 22.91,
+   "leader_price": 26.18,
+   "leader_code": "920953",
+   "type": "概念",
+   "keywords": [
+    "云计算"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002912",
+     "name": "中新赛克",
+     "reason": "AI安全+数据安全+网络安全+深圳国资",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "002439",
+     "name": "启明星辰",
+     "reason": "AI安全+数据安全+前三季度扭亏",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:51"
+    },
+    {
+     "code": "600536",
+     "name": "中国软件",
+     "reason": "国产操作系统+麒麟软件+数据安全+央企",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603171",
+     "name": "税友股份",
+     "reason": "AI智能体+财税数字化+阿里云",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:39"
+    },
+    {
+     "code": "600611",
+     "name": "大众交通",
+     "reason": "上海出租车新政+网约车+数智交通",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002368",
+     "name": "太极股份",
+     "reason": "算力网+数据安全+国资云+数据要素",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "600996",
+     "name": "贵广网络",
+     "reason": "算力+广电5G+有线网络+贵州国资",
+     "days": "首板",
+     "pct": 9.96,
+     "is_leader": false,
+     "first_time": "11:21"
+    },
+    {
+     "code": "002076",
+     "name": "星光股份",
+     "reason": "量子科技+数据安全+股权激励",
+     "days": "首板",
+     "pct": 9.8,
+     "is_leader": false,
+     "first_time": "09:53"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "数据安全板块表现强势",
+     "url": "https://news.10jqka.com.cn/20261221/c683076631.shtml",
+     "time": "12-21 09:33",
+     "ctime": 1797816800,
+     "digest": "数据安全板块表现强势，太极股份、三六零、三未信安、吉大正元涨停，安恒信息涨超15%，安博通、永信至诚、盛邦安全涨超10%，山石网科、国民技术、国芯科技、亚信集团、格尔软件跟涨。相关ETF方面，大数据ETF富国（515400）涨2.18%，成交额349.66万元，云计算ETF广发（159527）涨1.69%，成交额67.",
+     "weight": 1,
+     "match": [
+      "云计算"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "up_count": 0,
+   "score": 88.0,
+   "code": "885362",
+   "index_code": "885362",
+   "intro": "云计算是一种基于互联网的计算模式，它通过互联网上的服务器、存储设备和软件等资源，为用户提供按需使用的计算服务。(本概念不维护硬件产业链）",
+   "top_stocks": [],
+   "rank": 9,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.99%，主力资金流入 409.14 亿元、流出 318.81 亿元，净流入 +90.33 亿元；板块内 225 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 15 只涨停股给出直接催化 — 南凌科技（首板）：网络安全+AI安全+算力设备供应；安恒信息（首板）：AI安全+数据安全+托管安全服务；宇信科技（首板）：后量子密码+银行IT+量子科技；天融信（4天2板）：AI安全+智算云+千万级中标+华为昇腾。"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《数据安全板块表现强势》。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：南凌科技（首板）带动题材扩散，催化为“网络安全+AI安全+算力设备供应”；板块内共 15 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "云计算涨 4.99%，主力资金流入 409.14 亿 / 流出 318.81 亿，净流入 90.33 亿元，领涨股国子软件（+22.91%）。涨停催化：南凌科技（网络安全+AI安全+算力设备供应）、安恒信息（AI安全+数据安全+托管安全服务）、宇信科技（后量子密码+银行IT+量子科技）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "cid": "302045",
+   "name": "区块链",
+   "index_value": 1376.07,
+   "pct": 4.59,
+   "inflow": 492.98,
+   "outflow": 380.09,
+   "net_inflow": 112.89,
+   "members": 261,
+   "leader": "高伟达",
+   "leader_pct": 20.04,
+   "leader_price": 11.8,
+   "leader_code": "300465",
+   "type": "概念",
+   "keywords": [
+    "区块链"
+   ],
+   "limit_up_hits": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "reason": "金融科技+AI应用+软件开发+数据安全",
+     "days": "首板",
+     "pct": 20.04,
+     "is_leader": true,
+     "first_time": "14:44"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "reason": "网络安全+AI安全+算力设备供应",
+     "days": "首板",
+     "pct": 20.03,
+     "is_leader": false,
+     "first_time": "14:46"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "reason": "AI安全+数据安全+托管安全服务",
+     "days": "首板",
+     "pct": 20.01,
+     "is_leader": false,
+     "first_time": "09:32"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "reason": "抗量子密码+网络安全+人形机器人+股权激励",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "reason": "后量子密码+银行IT+量子科技",
+     "days": "首板",
+     "pct": 19.98,
+     "is_leader": false,
+     "first_time": "09:37"
+    },
+    {
+     "code": "002506",
+     "name": "协鑫集成",
+     "reason": "BC电池+GPC电池+回购注销+立案调查回应",
+     "days": "首板",
+     "pct": 10.2,
+     "is_leader": false,
+     "first_time": "10:29"
+    },
+    {
+     "code": "002131",
+     "name": "利欧股份",
+     "reason": "AI营销+液冷泵+回购注销",
+     "days": "首板",
+     "pct": 10.13,
+     "is_leader": false,
+     "first_time": "11:16"
+    },
+    {
+     "code": "603956",
+     "name": "威派格",
+     "reason": "PCB钻针+华为昇腾+拟收购臻璟新材",
+     "days": "首板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "11:19"
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
+     "reason": "AI安全+智算云+千万级中标+华为昇腾",
+     "days": "4天2板",
+     "pct": 10.06,
+     "is_leader": false,
+     "first_time": "10:16"
+    },
+    {
+     "code": "601360",
+     "name": "三六零",
+     "reason": "AI安全+网络安全+纳米AI",
+     "days": "首板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:31"
+    },
+    {
+     "code": "002583",
+     "name": "海能达",
+     "reason": "量子科技+应急通信+AI专网+机器人",
+     "days": "3天3板",
+     "pct": 10.05,
+     "is_leader": false,
+     "first_time": "09:25"
+    },
+    {
+     "code": "002878",
+     "name": "元隆雅图",
+     "reason": "IP文创+体育IP+共同投资",
+     "days": "首板",
+     "pct": 10.04,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "reason": "量子科技+数字货币+数据安全+量子SIM",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false,
+     "first_time": "14:17"
+    },
+    {
+     "code": "002987",
+     "name": "京北方",
+     "reason": "AI应用+金融科技+数字人民币",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false,
+     "first_time": "10:57"
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "reason": "智算云服务+华为昇腾+网络安全+DeepSeek概念",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false,
+     "first_time": "09:44"
+    },
+    {
+     "code": "603232",
+     "name": "格尔软件",
+     "reason": "抗量子密码+AI安全+量子科技",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:34"
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "reason": "抗量子密码+商用密码+数据安全",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false,
+     "first_time": "09:30"
+    },
+    {
+     "code": "000066",
+     "name": "中国长城",
+     "reason": "国产CPU+太空算力+自主智算+服务器电源",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "13:03"
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "reason": "量子科技+银行核心系统+AI应用+华为昇腾",
+     "days": "首板",
+     "pct": 9.98,
+     "is_leader": false,
+     "first_time": "10:13"
+    },
+    {
+     "code": "600446",
+     "name": "金证股份",
+     "reason": "金融科技+AI智能体+数据安全",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "14:37"
+    },
+    {
+     "code": "002530",
+     "name": "金财互联",
+     "reason": "人形机器人+热处理+机器人轴承",
+     "days": "首板",
+     "pct": 9.97,
+     "is_leader": false,
+     "first_time": "13:02"
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年",
+     "url": "https://news.10jqka.com.cn/20261221/c683097503.shtml",
+     "time": "12-21 16:28",
+     "ctime": 1797841712,
+     "digest": "Strategy执行董事长Saylor在社交平台X发表的长文《Satoshi's Armor and the Elliptic Horizon》中，Saylor给出了一组被称作“中本聪盔甲”的数字：这位创始人早期挖出的币分散在21954个公钥上，合计约110万枚比特币，价值约500亿美元，全部在区块链上可见，近18年无",
+     "weight": 1,
+     "match": [
+      "区块链"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "up_count": 0,
+   "score": 88.0,
+   "code": "885757",
+   "index_code": "885757",
+   "intro": "区块链是分布式数据存储、点对点传输、共识机制、加密算法等计算机技术的新型应用模式。所谓共识机制是区块链系统中实现不同节点之间建立信任、获取权益的数学算法。",
+   "top_stocks": [
+    {
+     "code": "300465",
+     "name": "高伟达",
+     "price": 11.8,
+     "pct": 20.04,
+     "amount": "5.74亿"
+    },
+    {
+     "code": "300921",
+     "name": "南凌科技",
+     "price": 16.06,
+     "pct": 20.03,
+     "amount": "6.03亿"
+    },
+    {
+     "code": "688023",
+     "name": "安恒信息",
+     "price": 55.66,
+     "pct": 20.01,
+     "amount": "4.01亿"
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "price": 55.8,
+     "pct": 20.0,
+     "amount": "4.70亿"
+    },
+    {
+     "code": "300674",
+     "name": "宇信科技",
+     "price": 19.52,
+     "pct": 19.98,
+     "amount": "12.88亿"
+    },
+    {
+     "code": "300579",
+     "name": "数字认证",
+     "price": 29.56,
+     "pct": 13.61,
+     "amount": "8.25亿"
+    },
+    {
+     "code": "688561",
+     "name": "奇安信",
+     "price": 32.85,
+     "pct": 13.04,
+     "amount": "11.21亿"
+    },
+    {
+     "code": "688201",
+     "name": "ST信安",
+     "price": 9.47,
+     "pct": 12.87,
+     "amount": "1.86亿"
+    }
+   ],
+   "rank": 10,
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.59%，主力资金流入 492.98 亿元、流出 380.09 亿元，净流入 +112.89 亿元；板块内 261 家公司。"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 21 只涨停股给出直接催化 — 高伟达（首板，领涨股）：金融科技+AI应用+软件开发+数据安全；南凌科技（首板）：网络安全+AI安全+算力设备供应；安恒信息（首板）：AI安全+数据安全+托管安全服务；三未信安（首板）：抗量子密码+网络安全+人形机器人+股权激励。"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《Strategy执行董事长发长文力挺比特币安全性：中本聪500亿美元休眠币“坐镇” 破解单把密钥需270年》。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：高伟达（首板）带动题材扩散，催化为“金融科技+AI应用+软件开发+数据安全”；板块内共 21 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "区块链涨 4.59%，主力资金流入 492.98 亿 / 流出 380.09 亿，净流入 112.89 亿元，领涨股高伟达（+20.04%）。涨停催化：高伟达（金融科技+AI应用+软件开发+数据安全）、南凌科技（网络安全+AI安全+算力设备供应）、安恒信息（AI安全+数据安全+托管安全服务）。",
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  }
+ ],
+ "rotation": {
+  "has_prev": true,
+  "prev_date": "2026-12-18",
+  "prev_mode": "full",
+  "new": [
+   {
+    "name": "软件开发",
+    "type": "行业",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 6.93
+   },
+   {
+    "name": "汽车零部件",
+    "type": "行业",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 2.85
+   },
+   {
+    "name": "IT服务",
+    "type": "行业",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 4.66
+   },
+   {
+    "name": "文化传媒",
+    "type": "行业",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 4.24
+   },
+   {
+    "name": "计算机设备",
+    "type": "行业",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 4.13
+   },
+   {
+    "name": "通信设备",
+    "type": "行业",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.7
+   },
+   {
+    "name": "通用设备",
+    "type": "行业",
+    "rank": 7,
+    "prev_rank": null,
+    "pct": 2.67
+   },
+   {
+    "name": "消费电子",
+    "type": "行业",
+    "rank": 8,
+    "prev_rank": null,
+    "pct": 2.5
+   },
+   {
+    "name": "DeepSeek概念",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 3.72
+   },
+   {
+    "name": "AI应用",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 4.31
+   },
+   {
+    "name": "数据安全",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 6.56
+   },
+   {
+    "name": "网络安全",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 5.86
+   },
+   {
+    "name": "ChatGPT概念",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 5.37
+   },
+   {
+    "name": "量子科技",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 5.33
+   },
+   {
+    "name": "AI智能体",
+    "type": "概念",
+    "rank": 7,
+    "prev_rank": null,
+    "pct": 4.56
+   },
+   {
+    "name": "人工智能",
+    "type": "概念",
+    "rank": 8,
+    "prev_rank": null,
+    "pct": 3.5
+   },
+   {
+    "name": "云计算",
+    "type": "概念",
+    "rank": 9,
+    "prev_rank": null,
+    "pct": 4.99
+   },
+   {
+    "name": "区块链",
+    "type": "概念",
+    "rank": 10,
+    "prev_rank": null,
+    "pct": 4.59
+   }
+  ],
+  "continued": [],
+  "dropped": [
+   {
+    "name": "电力",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "旅游及酒店",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "银行",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "物流",
+    "type": "行业",
+    "prev_rank": 4
+   },
+   {
+    "name": "港口航运",
+    "type": "行业",
+    "prev_rank": 5
+   },
+   {
+    "name": "化学制药",
+    "type": "行业",
+    "prev_rank": 6
+   },
+   {
+    "name": "燃气",
+    "type": "行业",
+    "prev_rank": 7
+   },
+   {
+    "name": "公路铁路运输",
+    "type": "行业",
+    "prev_rank": 8
+   },
+   {
+    "name": "海南自贸区",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "自由贸易港",
+    "type": "概念",
+    "prev_rank": 2
+   },
+   {
+    "name": "免税店",
+    "type": "概念",
+    "prev_rank": 3
+   },
+   {
+    "name": "网约车",
+    "type": "概念",
+    "prev_rank": 4
+   },
+   {
+    "name": "草甘膦",
+    "type": "概念",
+    "prev_rank": 5
+   },
+   {
+    "name": "消毒剂",
+    "type": "概念",
+    "prev_rank": 6
+   },
+   {
+    "name": "PVDF概念",
+    "type": "概念",
+    "prev_rank": 7
+   },
+   {
+    "name": "旅游概念",
+    "type": "概念",
+    "prev_rank": 8
+   },
+   {
+    "name": "横琴新区",
+    "type": "概念",
+    "prev_rank": 9
+   },
+   {
+    "name": "航运概念",
+    "type": "概念",
+    "prev_rank": 10
+   }
+  ],
+  "new_industry": [
+   {
+    "name": "软件开发",
+    "type": "行业",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 6.93
+   },
+   {
+    "name": "汽车零部件",
+    "type": "行业",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 2.85
+   },
+   {
+    "name": "IT服务",
+    "type": "行业",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 4.66
+   },
+   {
+    "name": "文化传媒",
+    "type": "行业",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 4.24
+   },
+   {
+    "name": "计算机设备",
+    "type": "行业",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 4.13
+   },
+   {
+    "name": "通信设备",
+    "type": "行业",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.7
+   },
+   {
+    "name": "通用设备",
+    "type": "行业",
+    "rank": 7,
+    "prev_rank": null,
+    "pct": 2.67
+   },
+   {
+    "name": "消费电子",
+    "type": "行业",
+    "rank": 8,
+    "prev_rank": null,
+    "pct": 2.5
+   }
+  ],
+  "new_concept": [
+   {
+    "name": "DeepSeek概念",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 3.72
+   },
+   {
+    "name": "AI应用",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 4.31
+   },
+   {
+    "name": "数据安全",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 6.56
+   },
+   {
+    "name": "网络安全",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 5.86
+   },
+   {
+    "name": "ChatGPT概念",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 5.37
+   },
+   {
+    "name": "量子科技",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 5.33
+   },
+   {
+    "name": "AI智能体",
+    "type": "概念",
+    "rank": 7,
+    "prev_rank": null,
+    "pct": 4.56
+   },
+   {
+    "name": "人工智能",
+    "type": "概念",
+    "rank": 8,
+    "prev_rank": null,
+    "pct": 3.5
+   },
+   {
+    "name": "云计算",
+    "type": "概念",
+    "rank": 9,
+    "prev_rank": null,
+    "pct": 4.99
+   },
+   {
+    "name": "区块链",
+    "type": "概念",
+    "rank": 10,
+    "prev_rank": null,
+    "pct": 4.59
+   }
+  ],
+  "dropped_industry": [
+   {
+    "name": "电力",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "旅游及酒店",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "银行",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "物流",
+    "type": "行业",
+    "prev_rank": 4
+   },
+   {
+    "name": "港口航运",
+    "type": "行业",
+    "prev_rank": 5
+   },
+   {
+    "name": "化学制药",
+    "type": "行业",
+    "prev_rank": 6
+   },
+   {
+    "name": "燃气",
+    "type": "行业",
+    "prev_rank": 7
+   },
+   {
+    "name": "公路铁路运输",
+    "type": "行业",
+    "prev_rank": 8
+   }
+  ],
+  "dropped_concept": [
+   {
+    "name": "海南自贸区",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "自由贸易港",
+    "type": "概念",
+    "prev_rank": 2
+   },
+   {
+    "name": "免税店",
+    "type": "概念",
+    "prev_rank": 3
+   },
+   {
+    "name": "网约车",
+    "type": "概念",
+    "prev_rank": 4
+   },
+   {
+    "name": "草甘膦",
+    "type": "概念",
+    "prev_rank": 5
+   },
+   {
+    "name": "消毒剂",
+    "type": "概念",
+    "prev_rank": 6
+   },
+   {
+    "name": "PVDF概念",
+    "type": "概念",
+    "prev_rank": 7
+   },
+   {
+    "name": "旅游概念",
+    "type": "概念",
+    "prev_rank": 8
+   },
+   {
+    "name": "横琴新区",
+    "type": "概念",
+    "prev_rank": 9
+   },
+   {
+    "name": "航运概念",
+    "type": "概念",
+    "prev_rank": 10
+   }
+  ]
+ },
+ "brief": {
+  "headline": "2026-12-21 软件开发领衔，涨停 86 家情绪明显回暖",
+  "highlights": [
+   "主线：软件开发 热度第 1（+6.93%，成交 584 亿，主力净流入 +65.93 亿，涨停 12 家）；紧跟其后的是汽车零部件（+2.85%）、IT服务（+4.66%）。",
+   "概念端：DeepSeek概念（+3.72%，涨停 34 家+消息催化）、AI应用（+4.31%，涨停 24 家+消息催化）、数据安全（+6.56%，涨停 23 家+消息催化）、网络安全（+5.86%，涨停 21 家+消息催化） 领跑，共 383/387 个概念收涨。",
+   "情绪：涨停 86 家（较前日 +36 家），炸板率约 26%，连板高度 10天6板，短线情绪明显回暖。",
+   "轮动：新晋 软件开发、汽车零部件、IT服务、文化传媒、计算机设备；退潮 电力、旅游及酒店、银行、物流、港口航运。"
+  ],
+  "text": "2026-12-21，上证指数 +0.12%，创业板指 +1.15%，科创50 -1.04%。主线：软件开发 热度第 1（+6.93%，成交 584 亿，主力净流入 +65.93 亿，涨停 12 家）；紧跟其后的是汽车零部件（+2.85%）、IT服务（+4.66%）。概念端：DeepSeek概念（+3.72%，涨停 34 家+消息催化）、AI应用（+4.31%，涨停 24 家+消息催化）、数据安全（+6.56%，涨停 23 家+消息催化）、网络安全（+5.86%，涨停 21 家+消息催化） 领跑，共 383/387 个概念收涨。情绪：涨停 86 家（较前日 +36 家），炸板率约 26%，连板高度 10天6板，短线情绪明显回暖。"
+ }
+}
