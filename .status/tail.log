@@ -1,17 +1,12 @@
 --- pipeline.log ---
-=== python scripts/catchup.py (2026-12-21 17:17:27) ===
+=== python scripts/catchup.py (2026-12-22 17:02:10) ===
 [catchup] no missing trading days
-=== python scripts/collect.py (2026-12-21 17:17:36) ===
+=== python scripts/collect.py (2026-12-22 17:02:14) ===
 [collect] trade date 2026-12-21 (收盘复盘), prev 2026-12-18
-index fail 深证成指 HTTP Error 502: Bad Gateway
 [concept] final rows 387
 [collect] concepts 387, industries 90, limit_up 86, prev_limit_up 50, news 300, events 10
-[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-21.json
-  hot_industry: 1.软件开发 +6.93% 92.5 (涨停12) | 2.汽车零部件 +2.85% 84.5 (涨停5) | 3.IT服务 +4.66% 81.0 (涨停8) | 4.文化传媒 +4.24% 75.1 (涨停4) | 5.计算机设备 +4.13% 64.0 (涨停5) | 6.通信设备 +2.70% 62.0 (涨停3) | 7.通用设备 +2.67% 59.5 (涨停3) | 8.消费电子 +2.50% 58.7 (涨停2)
-  hot_concept : 1.DeepSeek概念 +3.72% 97.4 (涨停34,新闻2) | 2.AI应用 +4.31% 97.0 (涨停24,新闻3) | 3.数据安全 +6.56% 95.0 (涨停23,新闻2) | 4.网络安全 +5.86% 95.0 (涨停21,新闻2) | 5.ChatGPT概念 +5.37% 95.0 (涨停13,新闻2) | 6.量子科技 +5.33% 95.0 (涨停15,新闻2) | 7.AI智能体 +4.56% 95.0 (涨停28,新闻2) | 8.人工智能 +3.50% 88.8 (涨停39,新闻3) | 9.云计算 +4.99% 88.0 (涨停15,新闻1) | 10.区块链 +4.59% 88.0 (涨停21,新闻1)
-  brief: 2026-12-21 软件开发领衔，涨停 86 家情绪明显回暖
-=== python scripts/build_site.py (2026-12-21 17:19:21) ===
-[build] site/index.html 796 KB | reports 6 | history 10 | dates 16
+[collect] 实时资金流快照与 2026-12-21 已存档报告不一致（最大涨跌幅偏差 9.83%），说明同花顺日K线尚未更新到最新交易日或当前仍为盘中数据，已终止且不覆盖历史报告，请稍后重试。
+[FAIL] collect
 --- mail.log ---
 === send_email 2026-12-16 11:38:47 filled=[] ===
 [mail] 最新报告为 2026-12-15，今天（2026-12-16）休市或数据尚未更新，跳过发信以免重复推送。
