@@ -1,0 +1,1181 @@
+{
+ "date": "2026-12-22",
+ "mode": "full",
+ "session": "盘后补录",
+ "caught_up": true,
+ "generated_at": "2026-12-23 17:07:50",
+ "source": "同花顺",
+ "indices": [
+  {
+   "code": "000001",
+   "name": "上证指数",
+   "price": 3603.06,
+   "pct": -0.58,
+   "amount": 6441.9
+  },
+  {
+   "code": "399006",
+   "name": "创业板指",
+   "price": 2284.84,
+   "pct": -3.4,
+   "amount": 3670.8
+  },
+  {
+   "code": "000688",
+   "name": "科创50",
+   "price": 1280.35,
+   "pct": -3.73,
+   "amount": 876.0
+  }
+ ],
+ "market": {
+  "limit_up": 31,
+  "limit_up_prev": 86,
+  "open_num": 28,
+  "max_board": "4天4板",
+  "lianban": 13,
+  "limit_up_stocks": [
+   {
+    "code": "605118",
+    "name": "力鼎光电",
+    "reason": "机器人视觉+无人机光学+AR/VR镜头+股份回购",
+    "days": "2天2板",
+    "pct": 9.9887,
+    "price": 29.29,
+    "open_num": 6,
+    "limit_type": "T字板",
+    "order_amount": 6736700.0,
+    "first_time": "09:25",
+    "last_time": "14:56",
+    "is_again": 1
+   },
+   {
+    "code": "003026",
+    "name": "中晶科技",
+    "reason": "半导体硅片+8英寸硅片+三季报增长",
+    "days": "首板",
+    "pct": 10.0076,
+    "price": 29.02,
+    "open_num": 4,
+    "limit_type": "换手板",
+    "order_amount": 4405236.0,
+    "first_time": "09:36",
+    "last_time": "14:53",
+    "is_again": 1
+   },
+   {
+    "code": "603755",
+    "name": "日辰股份",
+    "reason": "大消费+复合调味品+烘焙食品",
+    "days": "首板",
+    "pct": 9.9923,
+    "price": 28.4,
+    "open_num": 5,
+    "limit_type": "换手板",
+    "order_amount": 3694840.0,
+    "first_time": "13:52",
+    "last_time": "14:36",
+    "is_again": 1
+   },
+   {
+    "code": "603293",
+    "name": "埃泰克",
+    "reason": "汽车电子+车身域控制器+智能驾驶",
+    "days": "2天2板",
+    "pct": 10.0097,
+    "price": 33.96,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 64565261.0,
+    "first_time": "14:34",
+    "last_time": "14:35",
+    "is_again": 1
+   },
+   {
+    "code": "001325",
+    "name": "元创股份",
+    "reason": "橡胶履带+农业机械+工程机械",
+    "days": "2天2板",
+    "pct": 10.0112,
+    "price": 39.45,
+    "open_num": 7,
+    "limit_type": "换手板",
+    "order_amount": 90231697.0,
+    "first_time": "13:06",
+    "last_time": "14:33",
+    "is_again": 1
+   },
+   {
+    "code": "603196",
+    "name": "璞源材料",
+    "reason": "锂电池粘结剂+PAA粘结剂+产能扩张+服装",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 16.39,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 24044130.0,
+    "first_time": "14:14",
+    "last_time": "14:14",
+    "is_again": 0
+   },
+   {
+    "code": "603069",
+    "name": "海汽集团",
+    "reason": "海南自贸区+免税重组+道路客运",
+    "days": "3天2板",
+    "pct": 10.0412,
+    "price": 13.37,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 4465580.0,
+    "first_time": "10:39",
+    "last_time": "13:59",
+    "is_again": 1
+   },
+   {
+    "code": "002642",
+    "name": "荣联科技",
+    "reason": "华为昇腾+存储设备集采+算力服务+网络安全",
+    "days": "3天2板",
+    "pct": 10.0426,
+    "price": 12.93,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 46589583.0,
+    "first_time": "13:17",
+    "last_time": "13:42",
+    "is_again": 1
+   },
+   {
+    "code": "603777",
+    "name": "来伊份",
+    "reason": "新鲜生活店+休闲食品+IP运营",
+    "days": "2天2板",
+    "pct": 10.0076,
+    "price": 14.51,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 32782443.0,
+    "first_time": "10:03",
+    "last_time": "13:33",
+    "is_again": 1
+   },
+   {
+    "code": "002406",
+    "name": "远东传动",
+    "reason": "人形机器人+华为昇腾+传动轴",
+    "days": "首板",
+    "pct": 10.0619,
+    "price": 7.11,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 65199411.0,
+    "first_time": "13:30",
+    "last_time": "13:30",
+    "is_again": 0
+   },
+   {
+    "code": "002366",
+    "name": "融发核电",
+    "reason": "核电主管道+核电装备+青岛国资",
+    "days": "首板",
+    "pct": 10.0604,
+    "price": 5.47,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 21155225.0,
+    "first_time": "10:27",
+    "last_time": "13:20",
+    "is_again": 1
+   },
+   {
+    "code": "603080",
+    "name": "新疆火炬",
+    "reason": "人形机器人+滚珠丝杠+燃气主业聚焦",
+    "days": "2天2板",
+    "pct": 9.997,
+    "price": 36.42,
+    "open_num": 12,
+    "limit_type": "换手板",
+    "order_amount": 34158318.0,
+    "first_time": "11:18",
+    "last_time": "13:18",
+    "is_again": 1
+   },
+   {
+    "code": "000795",
+    "name": "英洛华",
+    "reason": "稀土永磁+磁材扩产+机器人",
+    "days": "首板",
+    "pct": 9.952,
+    "price": 9.17,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 46518493.0,
+    "first_time": "10:17",
+    "last_time": "13:02",
+    "is_again": 1
+   },
+   {
+    "code": "603712",
+    "name": "七一二",
+    "reason": "军工通信+卫星互联网+商业航天",
+    "days": "2天2板",
+    "pct": 10.0318,
+    "price": 13.82,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 28597823.0,
+    "first_time": "09:37",
+    "last_time": "13:02",
+    "is_again": 1
+   },
+   {
+    "code": "603395",
+    "name": "红四方",
+    "reason": "复合肥+新疆项目+国企改革",
+    "days": "首板",
+    "pct": 10.0053,
+    "price": 20.78,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 30206057.0,
+    "first_time": "13:00",
+    "last_time": "13:00",
+    "is_again": 0
+   },
+   {
+    "code": "000525",
+    "name": "红太阳",
+    "reason": "吡啶碱+百草枯+合成生物+“羊”字辈",
+    "days": "2天2板",
+    "pct": 9.9819,
+    "price": 6.06,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 31374614.0,
+    "first_time": "11:11",
+    "last_time": "11:11",
+    "is_again": 0
+   },
+   {
+    "code": "603696",
+    "name": "安记食品",
+    "reason": "复合调味品+沙县小吃+对台贸易",
+    "days": "首板",
+    "pct": 9.992,
+    "price": 13.76,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 35339079.0,
+    "first_time": "10:53",
+    "last_time": "10:53",
+    "is_again": 0
+   },
+   {
+    "code": "002918",
+    "name": "蒙娜丽莎",
+    "reason": "建筑陶瓷+珠海晶瓷+海外基地",
+    "days": "首板",
+    "pct": 10.0121,
+    "price": 9.12,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 53210640.0,
+    "first_time": "10:14",
+    "last_time": "10:16",
+    "is_again": 1
+   },
+   {
+    "code": "603719",
+    "name": "良品铺子",
+    "reason": "休闲食品+一品一链+业绩扭亏",
+    "days": "首板",
+    "pct": 9.9891,
+    "price": 10.13,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 39924356.0,
+    "first_time": "10:02",
+    "last_time": "10:02",
+    "is_again": 0
+   },
+   {
+    "code": "002662",
+    "name": "峰璟股份",
+    "reason": "钛酸锂电池+汽车零部件",
+    "days": "首板",
+    "pct": 9.9206,
+    "price": 2.77,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 11870962.4,
+    "first_time": "09:42",
+    "last_time": "09:54",
+    "is_again": 1
+   },
+   {
+    "code": "603352",
+    "name": "至信股份",
+    "reason": "新能源车型配套+汽车冲焊件+机器人工作站",
+    "days": "首板",
+    "pct": 10.0048,
+    "price": 22.87,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 21721652.0,
+    "first_time": "09:53",
+    "last_time": "09:53",
+    "is_again": 0
+   },
+   {
+    "code": "000985",
+    "name": "大庆华科",
+    "reason": "石油树脂+聚丙烯+央企背景",
+    "days": "首板",
+    "pct": 10.02,
+    "price": 16.47,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 90286893.0,
+    "first_time": "09:41",
+    "last_time": "09:48",
+    "is_again": 1
+   },
+   {
+    "code": "002101",
+    "name": "广东鸿图",
+    "reason": "机器人关节模组壳体+低空经济+国企改革",
+    "days": "首板",
+    "pct": 10.0275,
+    "price": 8.01,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 41047806.0,
+    "first_time": "09:41",
+    "last_time": "09:41",
+    "is_again": 0
+   },
+   {
+    "code": "603677",
+    "name": "奇精机械",
+    "reason": "机器人零部件+光模块+洗衣机离合器",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 15.4,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 46312420.0,
+    "first_time": "09:33",
+    "last_time": "09:34",
+    "is_again": 1
+   },
+   {
+    "code": "301268",
+    "name": "铭利达",
+    "reason": "人形机器人+液冷+精密结构件",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 11.04,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 28252022.0,
+    "first_time": "09:33",
+    "last_time": "09:33",
+    "is_again": 0
+   },
+   {
+    "code": "603178",
+    "name": "圣龙股份",
+    "reason": "机器人关节驱动+液冷油泵+人形机器人",
+    "days": "首板",
+    "pct": 9.9934,
+    "price": 16.62,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 61145279.0,
+    "first_time": "09:32",
+    "last_time": "09:32",
+    "is_again": 0
+   },
+   {
+    "code": "000796",
+    "name": "凯撒旅业",
+    "reason": "海南自贸港+海洋文旅+青岛国资+控股股东增持",
+    "days": "3天3板",
+    "pct": 9.9462,
+    "price": 4.09,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 90975989.0,
+    "first_time": "09:30",
+    "last_time": "09:32",
+    "is_again": 1
+   },
+   {
+    "code": "000908",
+    "name": "石药景峰",
+    "reason": "股份回购+中药创新药+石药入主",
+    "days": "首板",
+    "pct": 10.0223,
+    "price": 4.94,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 44478767.0,
+    "first_time": "09:31",
+    "last_time": "09:31",
+    "is_again": 0
+   },
+   {
+    "code": "000736",
+    "name": "中交发展",
+    "reason": "轻资产运营+物业服务+数据中心+中交集团协同",
+    "days": "2天2板",
+    "pct": 10.0503,
+    "price": 4.38,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 284123010.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "002482",
+    "name": "广田集团",
+    "reason": "深投控拟增持+控股股东增持+回购+建筑装饰",
+    "days": "2天2板",
+    "pct": 10.3093,
+    "price": 1.07,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 72227031.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "000573",
+    "name": "粤宏远A",
+    "reason": "人形机器人+精密传动+股权收购完成",
+    "days": "4天4板",
+    "pct": 10.0358,
+    "price": 6.14,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 205126600.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   }
+  ],
+  "concept_up": 12,
+  "concept_total": 363,
+  "industry_up": 0,
+  "industry_total": 0
+ },
+ "hot_industry": [],
+ "hot_concept": [
+  {
+   "code": "885894",
+   "name": "海南自贸区",
+   "pct": 1.66,
+   "amount": 0,
+   "score": 24.9,
+   "type": "概念",
+   "cid": "308428",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "中国(海南)自由贸易试验区，简称“海南自贸区”，又称“海南自贸港”。",
+   "limit_up_hits": [
+    {
+     "code": "603069",
+     "name": "海汽集团",
+     "reason": "海南自贸区+免税重组+道路客运",
+     "days": "3天2板",
+     "pct": 10.04,
+     "is_leader": false
+    },
+    {
+     "code": "000796",
+     "name": "凯撒旅业",
+     "reason": "海南自贸港+海洋文旅+青岛国资+控股股东增持",
+     "days": "3天3板",
+     "pct": 9.95,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "海南自贸区板块逆势走高，海汽集团涨停",
+     "url": "https://news.10jqka.com.cn/20261222/c683127983.shtml",
+     "time": "12-22 10:40",
+     "ctime": 1797907240,
+     "digest": "海南自贸区板块逆势走高，海汽集团涨停，海南海药、海南发展、康芝药业、海峡股份、百迈科跟涨。",
+     "weight": 3,
+     "match": [
+      "海南自贸区"
+     ]
+    },
+    {
+     "title": "A股收评：创业板指、科创50指数双双跌超3%，CPO、PCB等算力硬件股跌幅居前",
+     "url": "https://news.10jqka.com.cn/20261222/c683138082.shtml",
+     "time": "12-22 15:01",
+     "ctime": 1797922918,
+     "digest": "A股三大指数今日集体下跌，截至收盘，上证指数跌0.58%，深证成指跌1.95%，创业板指跌3.4%，北证50跌3%，科创50指数跌3.73%。全市场成交额14432亿元，较上日放量747亿元，全市场超4400只个股下跌。板块题材上，白酒、海南自贸区、食品加工制造、银行、港口航运、减速器、保险板块涨幅居前；元件、通信设备",
+     "weight": 1,
+     "match": [
+      "海南自贸区"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "海南自贸区"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +1.66%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 2 只涨停股给出直接催化 — 海汽集团（3天2板）：海南自贸区+免税重组+道路客运；凯撒旅业（3天3板）：海南自贸港+海洋文旅+青岛国资+控股股东增持。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《海南自贸区板块逆势走高，海汽集团涨停》：海南自贸区板块逆势走高，海汽集团涨停，海南海药、海南发展、康芝药业、海峡股份、百迈科跟涨。…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：海南自贸区板块逆势走高，海汽集团涨停，叠加板块内 2 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "海南自贸区涨 1.66%，成交额 0.00 亿元。涨停催化：海汽集团（海南自贸区+免税重组+道路客运）、凯撒旅业（海南自贸港+海洋文旅+青岛国资+控股股东增持） 消息面：海南自贸区板块逆势走高，海汽集团涨停。",
+   "rank": 1,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885462",
+   "name": "乳业",
+   "pct": 0.88,
+   "amount": 0,
+   "score": 13.2,
+   "type": "概念",
+   "cid": "300983",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "乳业是一个涵盖奶牛养殖、乳制品加工、销售等多个环节的综合性行业。?乳业在全球范围内都具有重要的经济地位，不仅为消费者提供日常所需的乳制品，还对农业和食品加工产业有着深远的影响。",
+   "limit_up_hits": [
+    {
+     "code": "603719",
+     "name": "良品铺子",
+     "reason": "休闲食品+一品一链+业绩扭亏",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "乳业"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +0.88%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 1 只涨停股给出直接催化 — 良品铺子（首板）：休闲食品+一品一链+业绩扭亏。"
+    },
+    {
+     "type": "解读",
+     "text": "局部涨停带动型：仅 良品铺子（首板，休闲食品+一品一链+业绩扭亏）涨停，扩散力度有限；同时无强快讯催化，更偏向资金推动的权重/龙头行情。"
+    }
+   ],
+   "summary": "乳业涨 0.88%，成交额 0.00 亿元。涨停催化：良品铺子（休闲食品+一品一链+业绩扭亏）。",
+   "rank": 2,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885839",
+   "name": "人造肉",
+   "pct": 0.59,
+   "amount": 0,
+   "score": 8.8,
+   "type": "概念",
+   "cid": "308517",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "人造肉分为两种，其中一种人造肉又称大豆蛋白肉，人造肉主要靠大豆蛋白制成，因为其富含大量的蛋白质和少量的脂肪，所以人造肉是一种健康的食品。另一种是利用动物干细胞制造出的人造肉。",
+   "limit_up_hits": [],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "人造肉"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +0.59%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "解读",
+     "text": "资金/权重驱动型：当日无直接涨停股或强快讯催化，板块主要靠大市值权重与龙头带动，短线爆发力弱于涨停驱动型，跟踪资金能否连续流入。"
+    }
+   ],
+   "summary": "人造肉涨 0.59%，成交额 0.00 亿元。无直接涨停/快讯催化，属资金与权重带动的联动上涨。",
+   "rank": 3,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "886000",
+   "name": "一体化压铸",
+   "pct": 0.44,
+   "amount": 0,
+   "score": 6.6,
+   "type": "概念",
+   "cid": "308984",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "一体化压铸技术是压铸技术的新变革，通过将原本设计中需要组装的多个独立的零件经重新设计，并使用超大型压铸机一次压铸成型，直接获得完整的零部件，实现原有功能。汽车的传统制造工艺，主要包括冲压、焊装、涂装、总装等4个环节。一体化压铸技术是对传统汽车制造工艺的革新，可以让车身轻量化，节省成本，提高效率，缩短供应链，整车的制造时间和运输时间缩短，减少人工和机器人，提升制造规模。 政策推动+”里程焦虑”推动轻量化快速发展，铝合金市场空间广阔。面对节能减排政策推动和新能源车里程焦虑的现实，轻量化成为重要的技术方向，铝合金材料以其",
+   "limit_up_hits": [
+    {
+     "code": "301268",
+     "name": "铭利达",
+     "reason": "人形机器人+液冷+精密结构件",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "reason": "机器人关节模组壳体+低空经济+国企改革",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "一体化压铸",
+    "压铸"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +0.44%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 2 只涨停股给出直接催化 — 铭利达（首板）：人形机器人+液冷+精密结构件；广东鸿图（首板）：机器人关节模组壳体+低空经济+国企改革。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：铭利达（首板）带动题材扩散，催化为“人形机器人+液冷+精密结构件”；板块内共 2 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "一体化压铸涨 0.44%，成交额 0.00 亿元。涨停催化：铭利达（人形机器人+液冷+精密结构件）、广东鸿图（机器人关节模组壳体+低空经济+国企改革）。",
+   "rank": 4,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885640",
+   "name": "草甘膦",
+   "pct": 0.4,
+   "amount": 0,
+   "score": 6.0,
+   "type": "概念",
+   "cid": "300157",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "草甘膦，化学名称为N-(磷酸甲基)甘氨酸，化学式为C3H8NO5P，一种内吸传导型广谱灭生性除草剂，是一种有机磷化合物，具体为膦酸酯。它用来杀死杂草，尤其是与作物竞争的一年生阔叶杂草。由孟山都公司的化学家约翰·弗朗茨在1970年发现。",
+   "limit_up_hits": [
+    {
+     "code": "000525",
+     "name": "红太阳",
+     "reason": "吡啶碱+百草枯+合成生物+“羊”字辈",
+     "days": "2天2板",
+     "pct": 9.98,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "A股午评：创业板指半日跌1.88%，网络安全、量子科技概念股集体调整",
+     "url": "https://news.10jqka.com.cn/20261222/c683130790.shtml",
+     "time": "12-22 11:31",
+     "ctime": 1797910267,
+     "digest": "A股三大指数早盘集体下跌，截至午间收盘，上证指数跌0.47%，深证成指跌1.2%，创业板指跌1.88%，北证50跌2.06%。三市成交额8741亿元，较上日缩量315亿元。全市场超4200家个股下跌。板块题材上，海南自贸区、食品加工制造、减速器、草甘膦、白酒、港口航运板块涨幅居前；华为昇腾、网络安全、量子科技、通信设备",
+     "weight": 1,
+     "match": [
+      "草甘膦"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "keywords": [
+    "草甘膦"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +0.40%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 1 只涨停股给出直接催化 — 红太阳（2天2板）：吡啶碱+百草枯+合成生物+“羊”字辈。"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《A股午评：创业板指半日跌1.88%，网络安全、量子科技概念股集体调整》。"
+    },
+    {
+     "type": "解读",
+     "text": "局部涨停带动型：仅 红太阳（2天2板，吡啶碱+百草枯+合成生物+“羊”字辈）涨停，扩散力度有限；同时无强快讯催化，更偏向资金推动的权重/龙头行情。"
+    }
+   ],
+   "summary": "草甘膦涨 0.40%，成交额 0.00 亿元。涨停催化：红太阳（吡啶碱+百草枯+合成生物+“羊”字辈）。",
+   "rank": 5,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "886008",
+   "name": "减速器",
+   "pct": 0.32,
+   "amount": 0,
+   "score": 4.8,
+   "type": "概念",
+   "cid": "309000",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "特斯拉Bot引领人形机器人时代，减速器用量有望大幅提升。特斯拉Optimus将搭载约40个电机，实现对颈部、手臂、手指、躯干、腿部等部位的控制，电机数量较传统工业机械人和服务机器人有大幅提升。类比工业机器人，“电机+减速器”的集成有望成为人形机器人大关节的主要动力组合，减速器需求空间将被打开。",
+   "limit_up_hits": [
+    {
+     "code": "000573",
+     "name": "粤宏远A",
+     "reason": "人形机器人+精密传动+股权收购完成",
+     "days": "4天4板",
+     "pct": 10.04,
+     "is_leader": false
+    },
+    {
+     "code": "603178",
+     "name": "圣龙股份",
+     "reason": "机器人关节驱动+液冷油泵+人形机器人",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false
+    },
+    {
+     "code": "000795",
+     "name": "英洛华",
+     "reason": "稀土永磁+磁材扩产+机器人",
+     "days": "首板",
+     "pct": 9.95,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "减速器板块高开，粤宏远A涨停",
+     "url": "https://news.10jqka.com.cn/20261222/c683124269.shtml",
+     "time": "12-22 09:26",
+     "ctime": 1797902797,
+     "digest": "减速器板块高开，粤宏远A涨停，丰立智能、长盈精密、英搏尔、纽泰格、高测股份跟涨。",
+     "weight": 3,
+     "match": [
+      "减速器"
+     ]
+    },
+    {
+     "title": "A股收评：创业板指、科创50指数双双跌超3%，CPO、PCB等算力硬件股跌幅居前",
+     "url": "https://news.10jqka.com.cn/20261222/c683138082.shtml",
+     "time": "12-22 15:01",
+     "ctime": 1797922918,
+     "digest": "A股三大指数今日集体下跌，截至收盘，上证指数跌0.58%，深证成指跌1.95%，创业板指跌3.4%，北证50跌3%，科创50指数跌3.73%。全市场成交额14432亿元，较上日放量747亿元，全市场超4400只个股下跌。板块题材上，白酒、海南自贸区、食品加工制造、银行、港口航运、减速器、保险板块涨幅居前；元件、通信设备",
+     "weight": 1,
+     "match": [
+      "减速器"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "减速器",
+    "谐波减速器",
+    "RV减速器"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +0.32%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 3 只涨停股给出直接催化 — 粤宏远A（4天4板）：人形机器人+精密传动+股权收购完成；圣龙股份（首板）：机器人关节驱动+液冷油泵+人形机器人；英洛华（首板）：稀土永磁+磁材扩产+机器人。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《减速器板块高开，粤宏远A涨停》：减速器板块高开，粤宏远A涨停，丰立智能、长盈精密、英搏尔、纽泰格、高测股份跟涨。…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：减速器板块高开，粤宏远A涨停，叠加板块内 3 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "减速器涨 0.32%，成交额 0.00 亿元。涨停催化：粤宏远A（人形机器人+精密传动+股权收购完成）、圣龙股份（机器人关节驱动+液冷油泵+人形机器人）、英洛华（稀土永磁+磁材扩产+机器人） 消息面：减速器板块高开，粤宏远A涨停。",
+   "rank": 6,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  }
+ ],
+ "rotation": {
+  "has_prev": true,
+  "prev_date": "2026-12-21",
+  "prev_mode": "full",
+  "new": [
+   {
+    "name": "海南自贸区",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 1.66
+   },
+   {
+    "name": "乳业",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 0.88
+   },
+   {
+    "name": "人造肉",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 0.59
+   },
+   {
+    "name": "一体化压铸",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 0.44
+   },
+   {
+    "name": "草甘膦",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 0.4
+   },
+   {
+    "name": "减速器",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 0.32
+   }
+  ],
+  "continued": [],
+  "dropped": [
+   {
+    "name": "软件开发",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "汽车零部件",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "IT服务",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "文化传媒",
+    "type": "行业",
+    "prev_rank": 4
+   },
+   {
+    "name": "计算机设备",
+    "type": "行业",
+    "prev_rank": 5
+   },
+   {
+    "name": "通信设备",
+    "type": "行业",
+    "prev_rank": 6
+   },
+   {
+    "name": "通用设备",
+    "type": "行业",
+    "prev_rank": 7
+   },
+   {
+    "name": "消费电子",
+    "type": "行业",
+    "prev_rank": 8
+   },
+   {
+    "name": "DeepSeek概念",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "AI应用",
+    "type": "概念",
+    "prev_rank": 2
+   },
+   {
+    "name": "数据安全",
+    "type": "概念",
+    "prev_rank": 3
+   },
+   {
+    "name": "网络安全",
+    "type": "概念",
+    "prev_rank": 4
+   },
+   {
+    "name": "ChatGPT概念",
+    "type": "概念",
+    "prev_rank": 5
+   },
+   {
+    "name": "量子科技",
+    "type": "概念",
+    "prev_rank": 6
+   },
+   {
+    "name": "AI智能体",
+    "type": "概念",
+    "prev_rank": 7
+   },
+   {
+    "name": "人工智能",
+    "type": "概念",
+    "prev_rank": 8
+   },
+   {
+    "name": "云计算",
+    "type": "概念",
+    "prev_rank": 9
+   },
+   {
+    "name": "区块链",
+    "type": "概念",
+    "prev_rank": 10
+   }
+  ],
+  "new_industry": [],
+  "new_concept": [
+   {
+    "name": "海南自贸区",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 1.66
+   },
+   {
+    "name": "乳业",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 0.88
+   },
+   {
+    "name": "人造肉",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 0.59
+   },
+   {
+    "name": "一体化压铸",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 0.44
+   },
+   {
+    "name": "草甘膦",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 0.4
+   },
+   {
+    "name": "减速器",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 0.32
+   }
+  ],
+  "dropped_industry": [
+   {
+    "name": "软件开发",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "汽车零部件",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "IT服务",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "文化传媒",
+    "type": "行业",
+    "prev_rank": 4
+   },
+   {
+    "name": "计算机设备",
+    "type": "行业",
+    "prev_rank": 5
+   },
+   {
+    "name": "通信设备",
+    "type": "行业",
+    "prev_rank": 6
+   },
+   {
+    "name": "通用设备",
+    "type": "行业",
+    "prev_rank": 7
+   },
+   {
+    "name": "消费电子",
+    "type": "行业",
+    "prev_rank": 8
+   }
+  ],
+  "dropped_concept": [
+   {
+    "name": "DeepSeek概念",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "AI应用",
+    "type": "概念",
+    "prev_rank": 2
+   },
+   {
+    "name": "数据安全",
+    "type": "概念",
+    "prev_rank": 3
+   },
+   {
+    "name": "网络安全",
+    "type": "概念",
+    "prev_rank": 4
+   },
+   {
+    "name": "ChatGPT概念",
+    "type": "概念",
+    "prev_rank": 5
+   },
+   {
+    "name": "量子科技",
+    "type": "概念",
+    "prev_rank": 6
+   },
+   {
+    "name": "AI智能体",
+    "type": "概念",
+    "prev_rank": 7
+   },
+   {
+    "name": "人工智能",
+    "type": "概念",
+    "prev_rank": 8
+   },
+   {
+    "name": "云计算",
+    "type": "概念",
+    "prev_rank": 9
+   },
+   {
+    "name": "区块链",
+    "type": "概念",
+    "prev_rank": 10
+   }
+  ]
+ },
+ "note": "盘后补录：该交易日 16:00 任务未执行，事后补抓同花顺数据重建。板块涨跌幅与成交额来自同花顺板块/概念指数日K线，涨停池（含涨停原因、连板高度、炸板数）按历史日期回溯，7×24 快讯按时间回放；当日主力资金流（流入/流出/净流入）与概念事件未保留、无法回溯，故本日不含资金流指标，涨停归因与轮动结论仅供参考；个股概念归属取当前 F10 快照，历史口径略有偏差。",
+ "brief": {
+  "headline": "盘后补录：涨停 31 家",
+  "highlights": [
+   "概念热度：海南自贸区（+1.66%）、乳业（+0.88%）、人造肉（+0.59%）、一体化压铸（+0.44%） 居前。",
+   "指数：上证指数 -0.58%，创业板指 -3.40%，科创50 -3.73%。",
+   "本日为盘后补录：板块涨幅与成交额为板块指数日K线口径，涨停与快讯为历史回溯，不含当日主力资金流。"
+  ]
+ }
+}
