@@ -1,0 +1,1611 @@
+{
+ "date": "2026-12-24",
+ "mode": "full",
+ "session": "盘后补录",
+ "caught_up": true,
+ "generated_at": "2026-12-25 17:31:54",
+ "source": "同花顺",
+ "indices": [
+  {
+   "code": "000001",
+   "name": "上证指数",
+   "price": 3583.72,
+   "pct": 0.14,
+   "amount": 5403.7
+  },
+  {
+   "code": "399001",
+   "name": "深证成指",
+   "price": 10478.06,
+   "pct": 0.39,
+   "amount": 6579.0
+  },
+  {
+   "code": "399006",
+   "name": "创业板指",
+   "price": 2238.04,
+   "pct": 0.48,
+   "amount": 3001.2
+  },
+  {
+   "code": "000688",
+   "name": "科创50",
+   "price": 1263.06,
+   "pct": 1.35,
+   "amount": 730.7
+  }
+ ],
+ "market": {
+  "limit_up": 62,
+  "limit_up_prev": 32,
+  "open_num": 22,
+  "max_board": "8天4板",
+  "lianban": 17,
+  "limit_up_stocks": [
+   {
+    "code": "002872",
+    "name": "天圣制药",
+    "reason": "流感用药+仿制药一致性评价+撤销风险警示",
+    "days": "首板",
+    "pct": 9.9859,
+    "price": 7.82,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 5738550.6,
+    "first_time": "14:42",
+    "last_time": "14:56",
+    "is_again": 1
+   },
+   {
+    "code": "002086",
+    "name": "东方海洋",
+    "reason": "海洋养殖+水产加工+大健康",
+    "days": "2天2板",
+    "pct": 9.9711,
+    "price": 7.61,
+    "open_num": 5,
+    "limit_type": "换手板",
+    "order_amount": 114153805.0,
+    "first_time": "14:02",
+    "last_time": "14:46",
+    "is_again": 1
+   },
+   {
+    "code": "002724",
+    "name": "海洋王",
+    "reason": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
+    "days": "6天4板",
+    "pct": 10.0,
+    "price": 13.86,
+    "open_num": 4,
+    "limit_type": "换手板",
+    "order_amount": 45210599.0,
+    "first_time": "13:24",
+    "last_time": "14:42",
+    "is_again": 1
+   },
+   {
+    "code": "600293",
+    "name": "三峡新材",
+    "reason": "重组方案调整+锂电电解液+浮法玻璃",
+    "days": "首板",
+    "pct": 10.1818,
+    "price": 3.03,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 17667073.0,
+    "first_time": "09:30",
+    "last_time": "14:35",
+    "is_again": 1
+   },
+   {
+    "code": "603106",
+    "name": "恒银科技",
+    "reason": "AI金融应用+金融信创+智能终端",
+    "days": "首板",
+    "pct": 9.9702,
+    "price": 7.39,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 37097386.0,
+    "first_time": "09:31",
+    "last_time": "14:24",
+    "is_again": 1
+   },
+   {
+    "code": "600571",
+    "name": "信雅达",
+    "reason": "后量子密码+AI金融+智能体",
+    "days": "4天2板",
+    "pct": 9.9653,
+    "price": 12.69,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 13673475.0,
+    "first_time": "14:22",
+    "last_time": "14:22",
+    "is_again": 0
+   },
+   {
+    "code": "603755",
+    "name": "日辰股份",
+    "reason": "大消费+复合调味品+烘焙食品",
+    "days": "3天2板",
+    "pct": 10.0,
+    "price": 32.12,
+    "open_num": 27,
+    "limit_type": "换手板",
+    "order_amount": 2482876.0,
+    "first_time": "10:00",
+    "last_time": "14:17",
+    "is_again": 1
+   },
+   {
+    "code": "603135",
+    "name": "中重科技",
+    "reason": "人形机器人+冶金装备+海外拓展",
+    "days": "4天2板",
+    "pct": 9.9576,
+    "price": 10.38,
+    "open_num": 4,
+    "limit_type": "换手板",
+    "order_amount": 34083353.0,
+    "first_time": "10:45",
+    "last_time": "14:03",
+    "is_again": 1
+   },
+   {
+    "code": "000628",
+    "name": "高新发展",
+    "reason": "曾筹划收购华鲲振宇+功率半导体+成都国资",
+    "days": "首板",
+    "pct": 10.0048,
+    "price": 45.41,
+    "open_num": 9,
+    "limit_type": "换手板",
+    "order_amount": 71443553.0,
+    "first_time": "13:24",
+    "last_time": "13:45",
+    "is_again": 1
+   },
+   {
+    "code": "688265",
+    "name": "南模生物",
+    "reason": "基因修饰模型+CRO服务+AI制药",
+    "days": "首板",
+    "pct": 20.0101,
+    "price": 47.56,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 36938045.0,
+    "first_time": "13:43",
+    "last_time": "13:43",
+    "is_again": 0
+   },
+   {
+    "code": "600579",
+    "name": "中化装备",
+    "reason": "熔盐储能+机器人概念+并购重组+央企",
+    "days": "首板",
+    "pct": 9.9502,
+    "price": 6.63,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 3486717.0,
+    "first_time": "11:13",
+    "last_time": "13:36",
+    "is_again": 1
+   },
+   {
+    "code": "603662",
+    "name": "柯力传感",
+    "reason": "机器人传感器+人形机器人+拟投资普渡科技",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 67.98,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 71569344.0,
+    "first_time": "13:30",
+    "last_time": "13:30",
+    "is_again": 0
+   },
+   {
+    "code": "002172",
+    "name": "澳洋健康",
+    "reason": "脑机接口+医疗服务+国资控股+“羊”字辈",
+    "days": "首板",
+    "pct": 10.1031,
+    "price": 5.34,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 12272388.0,
+    "first_time": "13:21",
+    "last_time": "13:21",
+    "is_again": 0
+   },
+   {
+    "code": "603337",
+    "name": "杰克科技",
+    "reason": "人形机器人+机器人产线+缝制机械",
+    "days": "首板",
+    "pct": 9.9952,
+    "price": 46.22,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 64036377.0,
+    "first_time": "09:56",
+    "last_time": "13:21",
+    "is_again": 1
+   },
+   {
+    "code": "600114",
+    "name": "东睦股份",
+    "reason": "人形机器人+粉末冶金+折叠屏铰链",
+    "days": "首板",
+    "pct": 10.0048,
+    "price": 23.09,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 60227956.0,
+    "first_time": "10:08",
+    "last_time": "13:20",
+    "is_again": 1
+   },
+   {
+    "code": "002126",
+    "name": "银轮股份",
+    "reason": "人形机器人+机器人热管理+数据中心液冷",
+    "days": "首板",
+    "pct": 9.996,
+    "price": 27.73,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 57254131.0,
+    "first_time": "09:54",
+    "last_time": "13:20",
+    "is_again": 1
+   },
+   {
+    "code": "002979",
+    "name": "雷赛智能",
+    "reason": "人形机器人+伺服系统+定增",
+    "days": "首板",
+    "pct": 10.0018,
+    "price": 62.47,
+    "open_num": 9,
+    "limit_type": "换手板",
+    "order_amount": 63313345.0,
+    "first_time": "10:12",
+    "last_time": "13:19",
+    "is_again": 1
+   },
+   {
+    "code": "002472",
+    "name": "双环传动",
+    "reason": "机器人减速器+RV减速机+新能源齿轮",
+    "days": "首板",
+    "pct": 9.9942,
+    "price": 56.9,
+    "open_num": 23,
+    "limit_type": "换手板",
+    "order_amount": 104092632.0,
+    "first_time": "09:48",
+    "last_time": "13:19",
+    "is_again": 1
+   },
+   {
+    "code": "603113",
+    "name": "金能科技",
+    "reason": "焦炭+烯烃+循环化工",
+    "days": "首板",
+    "pct": 10.0775,
+    "price": 4.26,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 17935452.0,
+    "first_time": "10:59",
+    "last_time": "13:08",
+    "is_again": 1
+   },
+   {
+    "code": "600721",
+    "name": "百花医药",
+    "reason": "CRO+复杂制剂+金华国资",
+    "days": "首板",
+    "pct": 10.0122,
+    "price": 9.01,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 63294349.0,
+    "first_time": "10:09",
+    "last_time": "13:02",
+    "is_again": 1
+   },
+   {
+    "code": "301160",
+    "name": "翔楼新材",
+    "reason": "人形机器人+机器人材料+精密冲压材料",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 36.42,
+    "open_num": 5,
+    "limit_type": "换手板",
+    "order_amount": 9706075.7,
+    "first_time": "10:26",
+    "last_time": "13:01",
+    "is_again": 1
+   },
+   {
+    "code": "603626",
+    "name": "科森科技",
+    "reason": "机器人结构件+消费电子+苹果供应链",
+    "days": "首板",
+    "pct": 10.0035,
+    "price": 31.34,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 65745052.0,
+    "first_time": "09:41",
+    "last_time": "13:00",
+    "is_again": 1
+   },
+   {
+    "code": "002232",
+    "name": "启明信息",
+    "reason": "数据中心+车路云+具身智能+网络安全",
+    "days": "首板",
+    "pct": 10.0299,
+    "price": 14.7,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 50281350.0,
+    "first_time": "11:28",
+    "last_time": "11:28",
+    "is_again": 0
+   },
+   {
+    "code": "000700",
+    "name": "模塑科技",
+    "reason": "人形机器人+机器人外覆盖件+汽车外饰件",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 21.45,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 68658147.0,
+    "first_time": "10:25",
+    "last_time": "11:14",
+    "is_again": 1
+   },
+   {
+    "code": "603580",
+    "name": "艾艾精工",
+    "reason": "精密金属结构件+轻型输送带+消费电子",
+    "days": "首板",
+    "pct": 10.0073,
+    "price": 45.07,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 57265942.0,
+    "first_time": "11:07",
+    "last_time": "11:07",
+    "is_again": 0
+   },
+   {
+    "code": "003033",
+    "name": "征和工业",
+    "reason": "收购酷尔芯+人形机器人+灵巧手",
+    "days": "首板",
+    "pct": 10.0024,
+    "price": 90.07,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 123422921.0,
+    "first_time": "10:52",
+    "last_time": "10:52",
+    "is_again": 0
+   },
+   {
+    "code": "003040",
+    "name": "楚天龙",
+    "reason": "量子加密+数字人民币+eSIM",
+    "days": "首板",
+    "pct": 10.0083,
+    "price": 13.3,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 32537652.0,
+    "first_time": "09:36",
+    "last_time": "10:52",
+    "is_again": 1
+   },
+   {
+    "code": "002017",
+    "name": "东信和平",
+    "reason": "后量子密码+数字身份安全+央企",
+    "days": "5天3板",
+    "pct": 10.0105,
+    "price": 20.88,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 72818353.0,
+    "first_time": "09:58",
+    "last_time": "10:50",
+    "is_again": 1
+   },
+   {
+    "code": "605288",
+    "name": "凯迪股份",
+    "reason": "具身机器人+线性驱动+汽车零部件",
+    "days": "首板",
+    "pct": 9.9983,
+    "price": 66.45,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 48032984.0,
+    "first_time": "10:46",
+    "last_time": "10:46",
+    "is_again": 0
+   },
+   {
+    "code": "002681",
+    "name": "奋达科技",
+    "reason": "人形机器人+机器人交付+智能戒指",
+    "days": "首板",
+    "pct": 9.9593,
+    "price": 5.41,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 90016747.0,
+    "first_time": "10:46",
+    "last_time": "10:46",
+    "is_again": 0
+   },
+   {
+    "code": "603009",
+    "name": "北特科技",
+    "reason": "人形机器人丝杠+昆山基地投产+汽车零部件",
+    "days": "首板",
+    "pct": 9.9986,
+    "price": 79.21,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 72303839.0,
+    "first_time": "10:23",
+    "last_time": "10:38",
+    "is_again": 1
+   },
+   {
+    "code": "603284",
+    "name": "林平发展",
+    "reason": "造纸+产能扩张+绿色制造+次新股",
+    "days": "首板",
+    "pct": 10.0089,
+    "price": 37.26,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 9733206.2,
+    "first_time": "09:30",
+    "last_time": "10:37",
+    "is_again": 1
+   },
+   {
+    "code": "000985",
+    "name": "大庆华科",
+    "reason": "石油树脂+聚丙烯+央企背景",
+    "days": "3天2板",
+    "pct": 9.9804,
+    "price": 16.86,
+    "open_num": 5,
+    "limit_type": "换手板",
+    "order_amount": 58699776.0,
+    "first_time": "10:30",
+    "last_time": "10:32",
+    "is_again": 1
+   },
+   {
+    "code": "600376",
+    "name": "首开股份",
+    "reason": "宇树机器人+间接持股宇树+公司债融资+北京国资",
+    "days": "首板",
+    "pct": 9.8976,
+    "price": 3.22,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 52121644.0,
+    "first_time": "10:30",
+    "last_time": "10:30",
+    "is_again": 0
+   },
+   {
+    "code": "603112",
+    "name": "华翔股份",
+    "reason": "人形机器人+机器人零部件+液冷并购",
+    "days": "首板",
+    "pct": 9.9872,
+    "price": 25.77,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 64229148.0,
+    "first_time": "10:26",
+    "last_time": "10:27",
+    "is_again": 1
+   },
+   {
+    "code": "603915",
+    "name": "国茂股份",
+    "reason": "人形机器人+谐波减速器+精密行星减速器",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 18.81,
+    "open_num": 4,
+    "limit_type": "换手板",
+    "order_amount": 16354543.0,
+    "first_time": "10:21",
+    "last_time": "10:22",
+    "is_again": 1
+   },
+   {
+    "code": "301550",
+    "name": "斯菱智驱",
+    "reason": "机器人零部件+拟收购银球科技+汽车轴承",
+    "days": "首板",
+    "pct": 19.9965,
+    "price": 138.92,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 99838470.0,
+    "first_time": "10:12",
+    "last_time": "10:21",
+    "is_again": 1
+   },
+   {
+    "code": "603976",
+    "name": "正川股份",
+    "reason": "药用玻璃+股份回购+预灌封注射器",
+    "days": "首板",
+    "pct": 10.0156,
+    "price": 21.2,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 56314408.0,
+    "first_time": "10:20",
+    "last_time": "10:20",
+    "is_again": 0
+   },
+   {
+    "code": "002164",
+    "name": "宁波东力",
+    "reason": "精密减速器+人形机器人+尼得科合作",
+    "days": "首板",
+    "pct": 9.9957,
+    "price": 25.53,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 115773444.0,
+    "first_time": "10:00",
+    "last_time": "10:14",
+    "is_again": 1
+   },
+   {
+    "code": "002870",
+    "name": "香山股份",
+    "reason": "机器人电子皮肤+算力参股+拟转让子公司",
+    "days": "首板",
+    "pct": 9.9883,
+    "price": 37.66,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 24671066.0,
+    "first_time": "10:13",
+    "last_time": "10:13",
+    "is_again": 0
+   },
+   {
+    "code": "301261",
+    "name": "恒工精密",
+    "reason": "人形机器人+整机产线投产+减速器",
+    "days": "首板",
+    "pct": 20.0,
+    "price": 88.2,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 55626770.0,
+    "first_time": "10:07",
+    "last_time": "10:08",
+    "is_again": 1
+   },
+   {
+    "code": "002005",
+    "name": "德豪润达",
+    "reason": "跨界算力+拟收购+小家电+LED封装",
+    "days": "5天3板",
+    "pct": 10.0917,
+    "price": 2.4,
+    "open_num": 4,
+    "limit_type": "T字板",
+    "order_amount": 31407221.0,
+    "first_time": "09:25",
+    "last_time": "09:53",
+    "is_again": 1
+   },
+   {
+    "code": "603270",
+    "name": "金帝股份",
+    "reason": "人形机器人+柔轮初坯+轴承保持架",
+    "days": "首板",
+    "pct": 9.9934,
+    "price": 33.24,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 66797143.0,
+    "first_time": "09:50",
+    "last_time": "09:52",
+    "is_again": 1
+   },
+   {
+    "code": "301119",
+    "name": "正强股份",
+    "reason": "人形机器人+谐波减速器凸轮+关节模组",
+    "days": "首板",
+    "pct": 19.9852,
+    "price": 32.36,
+    "open_num": 3,
+    "limit_type": "换手板",
+    "order_amount": 30078782.0,
+    "first_time": "09:44",
+    "last_time": "09:49",
+    "is_again": 1
+   },
+   {
+    "code": "001339",
+    "name": "智微智能",
+    "reason": "定增过会+算力租赁+具身智能控制器",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 60.83,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 124221065.0,
+    "first_time": "09:44",
+    "last_time": "09:44",
+    "is_again": 0
+   },
+   {
+    "code": "603028",
+    "name": "赛福天",
+    "reason": "人形机器人+钢丝绳+工程机械",
+    "days": "首板",
+    "pct": 9.9834,
+    "price": 6.61,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 33878233.0,
+    "first_time": "09:38",
+    "last_time": "09:38",
+    "is_again": 0
+   },
+   {
+    "code": "002708",
+    "name": "光洋股份",
+    "reason": "人形机器人+机器人轴承+关节模组",
+    "days": "首板",
+    "pct": 9.9851,
+    "price": 29.52,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 104450616.0,
+    "first_time": "09:37",
+    "last_time": "09:37",
+    "is_again": 0
+   },
+   {
+    "code": "000026",
+    "name": "飞亚达",
+    "reason": "人形机器人+精密减速器+液冷",
+    "days": "首板",
+    "pct": 10.0071,
+    "price": 31.0,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 156301940.0,
+    "first_time": "09:37",
+    "last_time": "09:37",
+    "is_again": 0
+   },
+   {
+    "code": "603926",
+    "name": "铁流股份",
+    "reason": "机器人零部件+电机轴+三季报净利增长",
+    "days": "8天4板",
+    "pct": 10.0035,
+    "price": 31.12,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 61782536.0,
+    "first_time": "09:36",
+    "last_time": "09:36",
+    "is_again": 0
+   },
+   {
+    "code": "001326",
+    "name": "联域股份",
+    "reason": "机器人零部件+薄膜铌酸锂+硅光+植物照明",
+    "days": "4天2板",
+    "pct": 10.0052,
+    "price": 63.88,
+    "open_num": 2,
+    "limit_type": "换手板",
+    "order_amount": 52624344.0,
+    "first_time": "09:31",
+    "last_time": "09:35",
+    "is_again": 1
+   },
+   {
+    "code": "002347",
+    "name": "泰尔股份",
+    "reason": "工业机器人+商业航天+冶金装备",
+    "days": "首板",
+    "pct": 9.9825,
+    "price": 6.28,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 43056936.0,
+    "first_time": "09:34",
+    "last_time": "09:34",
+    "is_again": 0
+   },
+   {
+    "code": "000837",
+    "name": "秦川机床",
+    "reason": "机器人概念+RV减速器+机床",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 12.43,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 161396020.0,
+    "first_time": "09:34",
+    "last_time": "09:34",
+    "is_again": 0
+   },
+   {
+    "code": "603122",
+    "name": "合富中国",
+    "reason": "两岸医疗+AI医疗+医药流通",
+    "days": "2天2板",
+    "pct": 10.0365,
+    "price": 12.06,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 59287527.0,
+    "first_time": "09:34",
+    "last_time": "09:34",
+    "is_again": 0
+   },
+   {
+    "code": "002292",
+    "name": "奥飞娱乐",
+    "reason": "喜羊羊大电影+羊年IP+潮玩品牌",
+    "days": "首板",
+    "pct": 10.0645,
+    "price": 8.53,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 68686972.0,
+    "first_time": "09:33",
+    "last_time": "09:33",
+    "is_again": 0
+   },
+   {
+    "code": "603348",
+    "name": "文灿股份",
+    "reason": "机器人铸件+镁合金压铸+汽车铝合金铸件",
+    "days": "首板",
+    "pct": 10.0219,
+    "price": 15.04,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 39531798.0,
+    "first_time": "09:33",
+    "last_time": "09:33",
+    "is_again": 0
+   },
+   {
+    "code": "002903",
+    "name": "宇环数控",
+    "reason": "机器人加工+碳化硅磨抛+数控磨床",
+    "days": "4天2板",
+    "pct": 9.9897,
+    "price": 21.36,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 33368592.0,
+    "first_time": "09:33",
+    "last_time": "09:33",
+    "is_again": 0
+   },
+   {
+    "code": "002101",
+    "name": "广东鸿图",
+    "reason": "机器人关节模组壳体+低空经济+创新基金",
+    "days": "3天3板",
+    "pct": 9.9886,
+    "price": 9.69,
+    "open_num": 1,
+    "limit_type": "换手板",
+    "order_amount": 169189730.0,
+    "first_time": "09:31",
+    "last_time": "09:31",
+    "is_again": 1
+   },
+   {
+    "code": "601777",
+    "name": "千里科技",
+    "reason": "JEPA+智能驾驶+摩托车+政府补助",
+    "days": "首板",
+    "pct": 10.0,
+    "price": 6.82,
+    "open_num": 0,
+    "limit_type": "换手板",
+    "order_amount": 98010629.0,
+    "first_time": "09:30",
+    "last_time": "09:30",
+    "is_again": 0
+   },
+   {
+    "code": "603221",
+    "name": "爱丽家居",
+    "reason": "拟收购欧康诺+存储测试+PVC地板",
+    "days": "4天3板",
+    "pct": 9.9936,
+    "price": 17.06,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 103952824.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "002969",
+    "name": "嘉美包装",
+    "reason": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
+    "days": "2天2板",
+    "pct": 9.9581,
+    "price": 10.49,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 321132890.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "002212",
+    "name": "天融信",
+    "reason": "AI安全+后量子密码+智算云",
+    "days": "7天3板",
+    "pct": 10.0,
+    "price": 7.7,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 214427980.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   },
+   {
+    "code": "002104",
+    "name": "恒宝股份",
+    "reason": "量子安全+eSIM+数字货币",
+    "days": "4天3板",
+    "pct": 10.0,
+    "price": 12.21,
+    "open_num": 0,
+    "limit_type": "一字板",
+    "order_amount": 311035100.0,
+    "first_time": "09:25",
+    "last_time": "09:25",
+    "is_again": 0
+   }
+  ],
+  "concept_up": 85,
+  "concept_total": 118,
+  "industry_up": 0,
+  "industry_total": 0
+ },
+ "hot_industry": [],
+ "hot_concept": [
+  {
+   "code": "886008",
+   "name": "减速器",
+   "pct": 4.91,
+   "amount": 0,
+   "score": 60.0,
+   "type": "概念",
+   "cid": "309000",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "特斯拉Bot引领人形机器人时代，减速器用量有望大幅提升。特斯拉Optimus将搭载约40个电机，实现对颈部、手臂、手指、躯干、腿部等部位的控制，电机数量较传统工业机械人和服务机器人有大幅提升。类比工业机器人，“电机+减速器”的集成有望成为人形机器人大关节的主要动力组合，减速器需求空间将被打开。",
+   "limit_up_hits": [
+    {
+     "code": "301550",
+     "name": "斯菱智驱",
+     "reason": "机器人零部件+拟收购银球科技+汽车轴承",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "301261",
+     "name": "恒工精密",
+     "reason": "人形机器人+整机产线投产+减速器",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "301119",
+     "name": "正强股份",
+     "reason": "人形机器人+谐波减速器凸轮+关节模组",
+     "days": "首板",
+     "pct": 19.99,
+     "is_leader": false
+    },
+    {
+     "code": "000026",
+     "name": "飞亚达",
+     "reason": "人形机器人+精密减速器+液冷",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false
+    },
+    {
+     "code": "600114",
+     "name": "东睦股份",
+     "reason": "人形机器人+粉末冶金+折叠屏铰链",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    },
+    {
+     "code": "603915",
+     "name": "国茂股份",
+     "reason": "人形机器人+谐波减速器+精密行星减速器",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "恒锋工具：2026年以来人形机器人零部件加工用精密刀具中小批量订单明显增多",
+     "url": "https://news.10jqka.com.cn/20261224/c683247604.shtml",
+     "time": "12-24 19:35",
+     "ctime": 1798112108,
+     "digest": "恒锋工具在投资者关系活动记录表中表示，2026年以来，随着国内人形机器人整机厂商产能爬坡，关键传动部件行星滚柱丝杠、精密减速器、灵巧手等进入中小批量投产，下游客户需求提升，公司人形机器人行业零部件加工用精密刀具打样测试客户及中小批量订单明显增多。公司已将相关精密刀具产品纳入未来核心发展战略，并在研发团队建设、厂房空间布",
+     "weight": 1,
+     "match": [
+      "减速器"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "keywords": [
+    "减速器",
+    "谐波减速器",
+    "RV减速器"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +4.91%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 6 只涨停股给出直接催化 — 斯菱智驱（首板）：机器人零部件+拟收购银球科技+汽车轴承；恒工精密（首板）：人形机器人+整机产线投产+减速器；正强股份（首板）：人形机器人+谐波减速器凸轮+关节模组；飞亚达（首板）：人形机器人+精密减速器+液冷。"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《恒锋工具：2026年以来人形机器人零部件加工用精密刀具中小批量订单明显增多》。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：斯菱智驱（首板）带动题材扩散，催化为“机器人零部件+拟收购银球科技+汽车轴承”；板块内共 6 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "减速器涨 4.91%，成交额 0.00 亿元。涨停催化：斯菱智驱（机器人零部件+拟收购银球科技+汽车轴承）、恒工精密（人形机器人+整机产线投产+减速器）、正强股份（人形机器人+谐波减速器凸轮+关节模组）。",
+   "rank": 1,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "886069",
+   "name": "人形机器人",
+   "pct": 3.3,
+   "amount": 0,
+   "score": 49.5,
+   "type": "概念",
+   "cid": "309119",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "人形机器人又称仿生人，是一种旨在模仿人类外观和行为的机器人尤其特指具有和人类相似肌体的种类。人形机器人提供了各种基于人类行为的学习和反馈系统，为实现更复杂行为语义提供了迭代的基础和试验场。",
+   "limit_up_hits": [
+    {
+     "code": "301160",
+     "name": "翔楼新材",
+     "reason": "人形机器人+机器人材料+精密冲压材料",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "301550",
+     "name": "斯菱智驱",
+     "reason": "机器人零部件+拟收购银球科技+汽车轴承",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "301261",
+     "name": "恒工精密",
+     "reason": "人形机器人+整机产线投产+减速器",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "301119",
+     "name": "正强股份",
+     "reason": "人形机器人+谐波减速器凸轮+关节模组",
+     "days": "首板",
+     "pct": 19.99,
+     "is_leader": false
+    },
+    {
+     "code": "002232",
+     "name": "启明信息",
+     "reason": "数据中心+车路云+具身智能+网络安全",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false
+    },
+    {
+     "code": "000026",
+     "name": "飞亚达",
+     "reason": "人形机器人+精密减速器+液冷",
+     "days": "首板",
+     "pct": 10.01,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "恒锋工具：2026年以来人形机器人零部件加工用精密刀具中小批量订单明显增多",
+     "url": "https://news.10jqka.com.cn/20261224/c683247604.shtml",
+     "time": "12-24 19:35",
+     "ctime": 1798112108,
+     "digest": "恒锋工具在投资者关系活动记录表中表示，2026年以来，随着国内人形机器人整机厂商产能爬坡，关键传动部件行星滚柱丝杠、精密减速器、灵巧手等进入中小批量投产，下游客户需求提升，公司人形机器人行业零部件加工用精密刀具打样测试客户及中小批量订单明显增多。公司已将相关精密刀具产品纳入未来核心发展战略，并在研发团队建设、厂房空间布",
+     "weight": 3,
+     "match": [
+      "人形机器人"
+     ]
+    },
+    {
+     "title": "人形机器人有了全国标准化技术组织",
+     "url": "https://news.10jqka.com.cn/20261224/c683231878.shtml",
+     "time": "12-24 15:30",
+     "ctime": 1798097420,
+     "digest": "记者从工业和信息化部装备工业一司获悉，近日，全国机器人标准化技术委员会人形机器人分技术委员会成立仪式举行。分技术委员会将坚持急用先行，加快重点标准供给，以标准引领技术创新、规范产品研制、支撑规模化应用；深度参与国际标准制定，促进技术成果转化为国际标准，推动中外标准衔接互认，支撑人形机器人产业国际化发展。（新华社）",
+     "weight": 3,
+     "match": [
+      "人形机器人"
+     ]
+    },
+    {
+     "title": "万向钱潮：泰国工厂已具备部分核心产品生产能力，后续将加大机器人厂房建设与产线投资",
+     "url": "https://news.10jqka.com.cn/20261224/c683247393.shtml",
+     "time": "12-24 19:23",
+     "ctime": 1798111418,
+     "digest": "万向钱潮在投资者关系活动记录表中表示，泰国工厂已具备部分核心产品的生产能力，后续将加大对泰国工厂机器人厂房建设与产线投资。公司同时表示，目前机器人相关零部件已有多型号专用轴承在配套，产能已匹配客户订单计划，公司正在按客户要求积极布置产能，产品正在交付，产能稳步爬坡。公司预计2026年机器人业务营业收入占整体营业收入比重",
+     "weight": 2,
+     "match": [
+      "机器人"
+     ]
+    }
+   ],
+   "news_weight": 3,
+   "events": [],
+   "keywords": [
+    "人形机器人",
+    "机器人",
+    "具身智能",
+    "灵巧手"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +3.30%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 6 只涨停股给出直接催化 — 翔楼新材（首板）：人形机器人+机器人材料+精密冲压材料；斯菱智驱（首板）：机器人零部件+拟收购银球科技+汽车轴承；恒工精密（首板）：人形机器人+整机产线投产+减速器；正强股份（首板）：人形机器人+谐波减速器凸轮+关节模组。"
+    },
+    {
+     "type": "消息",
+     "text": "直接催化 — 《恒锋工具：2026年以来人形机器人零部件加工用精密刀具中小批量订单明显增多》：恒锋工具在投资者关系活动记录表中表示，2026年以来，随着国内人形机器人整机厂商产能爬坡，关键传动部件行星滚柱丝杠、精密减速器、灵巧手等进入…；《人形机器人有了全国标准化技术组织》：记者从工业和信息化部装备工业一司获悉，近日，全国机器人标准化技术委员会人形机器人分技术委员会成立仪式举行。分技术委员会将坚持急用先行，加快重…"
+    },
+    {
+     "type": "解读",
+     "text": "涨停梯队与消息面共振：恒锋工具：2026年以来人形机器人零部件加工用精密刀具中小批量订单明显增多，叠加板块内 6 只涨停股，属于消息+资金共振的主线方向，重点看次日高标能否继续晋级。"
+    }
+   ],
+   "summary": "人形机器人涨 3.30%，成交额 0.00 亿元。涨停催化：翔楼新材（人形机器人+机器人材料+精密冲压材料）、斯菱智驱（机器人零部件+拟收购银球科技+汽车轴承）、恒工精密（人形机器人+整机产线投产+减速器） 消息面：恒锋工具：2026年以来人形机器人零部件加工用精密刀具中小批量订单明显增多。",
+   "rank": 2,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885930",
+   "name": "工业母机",
+   "pct": 3.04,
+   "amount": 0,
+   "score": 45.6,
+   "type": "概念",
+   "cid": "300941",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "数控机床是高端制造的“工业母机”， 是智能制造发展的基础，目前智能装备制造已经迎来制造业转型升级发展的新阶段。高端工业母机具有高精度、高复杂性、高效高动态的特点，处于制造业价值链和产业链的核心环节。",
+   "limit_up_hits": [
+    {
+     "code": "301261",
+     "name": "恒工精密",
+     "reason": "人形机器人+整机产线投产+减速器",
+     "days": "首板",
+     "pct": 20.0,
+     "is_leader": false
+    },
+    {
+     "code": "000837",
+     "name": "秦川机床",
+     "reason": "机器人概念+RV减速器+机床",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    },
+    {
+     "code": "002903",
+     "name": "宇环数控",
+     "reason": "机器人加工+碳化硅磨抛+数控磨床",
+     "days": "4天2板",
+     "pct": 9.99,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [
+    {
+     "title": "A股午评：创业板指半日涨0.1%，机器人产业链全线爆发",
+     "url": "https://news.10jqka.com.cn/20261224/c683224450.shtml",
+     "time": "12-24 11:31",
+     "ctime": 1798083072,
+     "digest": "A股三大指数早间涨跌不一，截至午盘，上证指数跌0.1%，深证成指涨0.21%，创业板指涨0.1%，北证50涨1.36%。三市成交额7857亿元，较上日放量429亿元。全市场超2600只个股上涨。板块题材上，人形机器人、减速器、工业母机、数据安全、医疗服务、消费电子板块涨幅居前；海南自贸区、油气开采及服务、乳业、旅游及酒",
+     "weight": 1,
+     "match": [
+      "工业母机"
+     ]
+    }
+   ],
+   "news_weight": 1,
+   "events": [],
+   "keywords": [
+    "工业母机",
+    "机床",
+    "数控机床"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +3.04%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 3 只涨停股给出直接催化 — 恒工精密（首板）：人形机器人+整机产线投产+减速器；秦川机床（首板）：机器人概念+RV减速器+机床；宇环数控（4天2板）：机器人加工+碳化硅磨抛+数控磨床。"
+    },
+    {
+     "type": "消息",
+     "text": "相关研报/快讯提及 —《A股午评：创业板指半日涨0.1%，机器人产业链全线爆发》。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：恒工精密（首板）带动题材扩散，催化为“人形机器人+整机产线投产+减速器”；板块内共 3 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "工业母机涨 3.04%，成交额 0.00 亿元。涨停催化：恒工精密（人形机器人+整机产线投产+减速器）、秦川机床（机器人概念+RV减速器+机床）、宇环数控（机器人加工+碳化硅磨抛+数控磨床）。",
+   "rank": 3,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "886000",
+   "name": "一体化压铸",
+   "pct": 2.41,
+   "amount": 0,
+   "score": 36.2,
+   "type": "概念",
+   "cid": "308984",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "一体化压铸技术是压铸技术的新变革，通过将原本设计中需要组装的多个独立的零件经重新设计，并使用超大型压铸机一次压铸成型，直接获得完整的零部件，实现原有功能。汽车的传统制造工艺，主要包括冲压、焊装、涂装、总装等4个环节。一体化压铸技术是对传统汽车制造工艺的革新，可以让车身轻量化，节省成本，提高效率，缩短供应链，整车的制造时间和运输时间缩短，减少人工和机器人，提升制造规模。 政策推动+”里程焦虑”推动轻量化快速发展，铝合金市场空间广阔。面对节能减排政策推动和新能源车里程焦虑的现实，轻量化成为重要的技术方向，铝合金材料以其",
+   "limit_up_hits": [
+    {
+     "code": "603348",
+     "name": "文灿股份",
+     "reason": "机器人铸件+镁合金压铸+汽车铝合金铸件",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "002101",
+     "name": "广东鸿图",
+     "reason": "机器人关节模组壳体+低空经济+创新基金",
+     "days": "3天3板",
+     "pct": 9.99,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "一体化压铸",
+    "压铸"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.41%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 2 只涨停股给出直接催化 — 文灿股份（首板）：机器人铸件+镁合金压铸+汽车铝合金铸件；广东鸿图（3天3板）：机器人关节模组壳体+低空经济+创新基金。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：文灿股份（首板）带动题材扩散，催化为“机器人铸件+镁合金压铸+汽车铝合金铸件”；板块内共 2 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "一体化压铸涨 2.41%，成交额 0.00 亿元。涨停催化：文灿股份（机器人铸件+镁合金压铸+汽车铝合金铸件）、广东鸿图（机器人关节模组壳体+低空经济+创新基金）。",
+   "rank": 4,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "885834",
+   "name": "华为汽车",
+   "pct": 2.41,
+   "amount": 0,
+   "score": 36.2,
+   "type": "概念",
+   "cid": "308507",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "华为汽车，即使用华为自动驾驶解决方案的汽车。使用了华为自动驾驶解决方案的车，经华为授权使用HI标识，代表Huawei Inside。2021年12月2日，由华为与赛力斯合作推出的高端智慧汽车品牌AITO发布。 除了赛力斯以外，华为还选择了北汽、长安和广汽三家车企作为战略合作伙伴。",
+   "limit_up_hits": [
+    {
+     "code": "002005",
+     "name": "德豪润达",
+     "reason": "跨界算力+拟收购+小家电+LED封装",
+     "days": "5天3板",
+     "pct": 10.09,
+     "is_leader": false
+    },
+    {
+     "code": "002232",
+     "name": "启明信息",
+     "reason": "数据中心+车路云+具身智能+网络安全",
+     "days": "首板",
+     "pct": 10.03,
+     "is_leader": false
+    },
+    {
+     "code": "603348",
+     "name": "文灿股份",
+     "reason": "机器人铸件+镁合金压铸+汽车铝合金铸件",
+     "days": "首板",
+     "pct": 10.02,
+     "is_leader": false
+    },
+    {
+     "code": "002126",
+     "name": "银轮股份",
+     "reason": "人形机器人+机器人热管理+数据中心液冷",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    },
+    {
+     "code": "000700",
+     "name": "模塑科技",
+     "reason": "人形机器人+机器人外覆盖件+汽车外饰件",
+     "days": "首板",
+     "pct": 10.0,
+     "is_leader": false
+    },
+    {
+     "code": "002870",
+     "name": "香山股份",
+     "reason": "机器人电子皮肤+算力参股+拟转让子公司",
+     "days": "首板",
+     "pct": 9.99,
+     "is_leader": false
+    }
+   ],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "华为汽车"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.41%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "涨停",
+     "text": "板块内 6 只涨停股给出直接催化 — 德豪润达（5天3板）：跨界算力+拟收购+小家电+LED封装；启明信息（首板）：数据中心+车路云+具身智能+网络安全；文灿股份（首板）：机器人铸件+镁合金压铸+汽车铝合金铸件；银轮股份（首板）：人形机器人+机器人热管理+数据中心液冷。"
+    },
+    {
+     "type": "解读",
+     "text": "涨停驱动型：德豪润达（5天3板）带动题材扩散，催化为“跨界算力+拟收购+小家电+LED封装”；板块内共 6 只涨停，但消息面暂无新增强催化，持续性取决于龙头连板高度与首板晋级率。"
+    }
+   ],
+   "summary": "华为汽车涨 2.41%，成交额 0.00 亿元。涨停催化：德豪润达（跨界算力+拟收购+小家电+LED封装）、启明信息（数据中心+车路云+具身智能+网络安全）、文灿股份（机器人铸件+镁合金压铸+汽车铝合金铸件）。",
+   "rank": 5,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  },
+  {
+   "code": "886063",
+   "name": "PEEK材料",
+   "pct": 2.4,
+   "amount": 0,
+   "score": 36.0,
+   "type": "概念",
+   "cid": "309105",
+   "net_inflow": null,
+   "inflow": null,
+   "outflow": null,
+   "members": null,
+   "leader": "",
+   "leader_pct": null,
+   "intro": "根据国金证券研报，Peek材料属于特种工程塑料，具备耐热、阻燃、耐磨、耐腐蚀、自润滑等优势。与工程塑料相比，PEEK材料兼具刚性和韧性:与金属材料相比，PEEK材料比强度大的同时，自身重量较轻，适合用于医疗、汽车和机器人等对轻量化要求较高的领域。经测算，随着汽车+3D打印+机器人等新下游崛起2027年国内PEEK材料需求将达到167亿元以上。（本概念只维护PEEK和其关键原材料DFBP相关公司）",
+   "limit_up_hits": [],
+   "news_hits": [],
+   "news_weight": 0,
+   "events": [],
+   "keywords": [
+    "PEEK材料",
+    "PEEK",
+    "聚醚醚酮"
+   ],
+   "top_stocks": [],
+   "top_stocks_note": "补录日不提供成分股涨幅（现价非当日）",
+   "reasons": [
+    {
+     "type": "资金",
+     "text": "板块涨 +2.40%，成交额 0.00 亿元。（事后补录：当日主力资金流与涨跌家数未保留，不可回溯）"
+    },
+    {
+     "type": "解读",
+     "text": "资金/权重驱动型：当日无直接涨停股或强快讯催化，板块主要靠大市值权重与龙头带动，短线爆发力弱于涨停驱动型，跟踪资金能否连续流入。"
+    }
+   ],
+   "summary": "PEEK材料涨 2.40%，成交额 0.00 亿元。无直接涨停/快讯催化，属资金与权重带动的联动上涨。",
+   "rank": 6,
+   "prev_rank": null,
+   "rank_change": null,
+   "status": "新晋"
+  }
+ ],
+ "rotation": {
+  "has_prev": true,
+  "prev_date": "2026-12-23",
+  "prev_mode": "full",
+  "new": [
+   {
+    "name": "减速器",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 4.91
+   },
+   {
+    "name": "人形机器人",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 3.3
+   },
+   {
+    "name": "工业母机",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 3.04
+   },
+   {
+    "name": "一体化压铸",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 2.41
+   },
+   {
+    "name": "华为汽车",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 2.41
+   },
+   {
+    "name": "PEEK材料",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.4
+   }
+  ],
+  "continued": [],
+  "dropped": [
+   {
+    "name": "银行",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "保险",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "港口航运",
+    "type": "行业",
+    "prev_rank": 3
+   },
+   {
+    "name": "中韩自贸区",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "可燃冰",
+    "type": "概念",
+    "prev_rank": 2
+   }
+  ],
+  "new_industry": [],
+  "new_concept": [
+   {
+    "name": "减速器",
+    "type": "概念",
+    "rank": 1,
+    "prev_rank": null,
+    "pct": 4.91
+   },
+   {
+    "name": "人形机器人",
+    "type": "概念",
+    "rank": 2,
+    "prev_rank": null,
+    "pct": 3.3
+   },
+   {
+    "name": "工业母机",
+    "type": "概念",
+    "rank": 3,
+    "prev_rank": null,
+    "pct": 3.04
+   },
+   {
+    "name": "一体化压铸",
+    "type": "概念",
+    "rank": 4,
+    "prev_rank": null,
+    "pct": 2.41
+   },
+   {
+    "name": "华为汽车",
+    "type": "概念",
+    "rank": 5,
+    "prev_rank": null,
+    "pct": 2.41
+   },
+   {
+    "name": "PEEK材料",
+    "type": "概念",
+    "rank": 6,
+    "prev_rank": null,
+    "pct": 2.4
+   }
+  ],
+  "dropped_industry": [
+   {
+    "name": "银行",
+    "type": "行业",
+    "prev_rank": 1
+   },
+   {
+    "name": "保险",
+    "type": "行业",
+    "prev_rank": 2
+   },
+   {
+    "name": "港口航运",
+    "type": "行业",
+    "prev_rank": 3
+   }
+  ],
+  "dropped_concept": [
+   {
+    "name": "中韩自贸区",
+    "type": "概念",
+    "prev_rank": 1
+   },
+   {
+    "name": "可燃冰",
+    "type": "概念",
+    "prev_rank": 2
+   }
+  ]
+ },
+ "note": "盘后补录：该交易日 16:00 任务未执行，事后补抓同花顺数据重建。板块涨跌幅与成交额来自同花顺板块/概念指数日K线，涨停池（含涨停原因、连板高度、炸板数）按历史日期回溯，7×24 快讯按时间回放；当日主力资金流（流入/流出/净流入）与概念事件未保留、无法回溯，故本日不含资金流指标，涨停归因与轮动结论仅供参考；个股概念归属取当前 F10 快照，历史口径略有偏差。",
+ "brief": {
+  "headline": "盘后补录：涨停 62 家",
+  "highlights": [
+   "概念热度：减速器（+4.91%）、人形机器人（+3.30%）、工业母机（+3.04%）、一体化压铸（+2.41%） 居前。",
+   "指数：上证指数 +0.14%，深证成指 +0.39%，创业板指 +0.48%，科创50 +1.35%。",
+   "本日为盘后补录：板块涨幅与成交额为板块指数日K线口径，涨停与快讯为历史回溯，不含当日主力资金流。"
+  ]
+ }
+}

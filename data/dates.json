@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-25",
+  "mode": "full",
+  "label": "收盘复盘",
+  "top_industry": "电池",
+  "top_concept": "稀土永磁",
+  "limit_up": 24
+ },
+ {
+  "date": "2026-12-24",
+  "mode": "full",
+  "label": "盘后补录",
+  "top_industry": "",
+  "top_concept": "减速器",
+  "limit_up": 62
+ },
+ {
   "date": "2026-12-23",
   "mode": "full",
   "label": "收盘复盘",
