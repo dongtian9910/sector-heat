@@ -1,12 +1,58 @@
 --- pipeline.log ---
-=== python scripts/catchup.py (2026-12-24 17:03:43) ===
-[catchup] no missing trading days
-=== python scripts/collect.py (2026-12-24 17:03:45) ===
-[collect] trade date 2026-12-23 (收盘复盘), prev 2026-12-22
+=== python scripts/catchup.py (2026-12-25 17:00:04) ===
+[catchup] missing trading days: 2026-12-24
+[kline] cache 90, need fetch 0
+[kline] cache 387, need fetch 387
+  kline batch 1: cache 387/387
+  kline batch 2: cache 387/387
+  kline batch 3: cache 387/387
+  kline batch 4: cache 387/387
+  kline batch 5: cache 387/387
+  kline batch 6: cache 387/387
+  kline batch 7: cache 387/387
+  kline batch 8: cache 387/387
+  kline batch 9: cache 387/387
+  kline batch 10: cache 387/387
+  kline batch 11: cache 387/387
+  kline batch 12: cache 387/387
+  kline batch 13: cache 387/387
+  kline batch 14: cache 387/387
+  kline batch 15: cache 387/387
+  kline batch 16: cache 387/387
+  kline batch 17: cache 387/387
+  kline batch 18: cache 387/387
+  kline batch 19: cache 387/387
+  kline batch 20: cache 387/387
+[catchup] kline pack refreshed: 0 dates, ind 0, con 387
+[catchup] news page 1: oldest 12-25 14:02, buckets [0]
+[catchup] news page 2: oldest 12-25 09:28, buckets [0]
+[catchup] news page 3: oldest 12-24 22:54, buckets [17]
+[catchup] news page 4: oldest 12-24 18:53, buckets [117]
+[catchup] news page 5: oldest 12-24 17:30, buckets [217]
+[catchup] news page 6: oldest 12-24 15:01, buckets [317]
+[catchup] news page 7: oldest 12-24 10:14, buckets [417]
+[catchup] news page 8: oldest 12-24 05:57, buckets [517]
+[catchup] news page 9: oldest 12-23 22:06, buckets [584]
+
+[catchup] === filling 2026-12-24 (news 584)
+  [con] 减速器 +4.91% amt 0 lu 13 news 1
+  [con] 人形机器人 +3.30% amt 0 lu 24 news 3
+  [con] 工业母机 +3.04% amt 0 lu 3 news 1
+  [con] 一体化压铸 +2.41% amt 0 lu 2 news 0
+  [con] 华为汽车 +2.41% amt 0 lu 7 news 0
+  [con] PEEK材料 +2.40% amt 0 lu 0 news 0
+[catchup] saved report 2026-12-24
+[catchup] filled: 2026-12-24
+=== python scripts/collect.py (2026-12-25 17:31:54) ===
+[collect] trade date 2026-12-25 (收盘复盘), prev 2026-12-24
 [concept] final rows 387
-[collect] concepts 387, industries 90, limit_up 32, prev_limit_up 31, news 298, events 10
-[collect] 实时资金流快照与 2026-12-23 已存档报告不一致（最大涨跌幅偏差 2.11%），说明同花顺日K线尚未更新到最新交易日或当前仍为盘中数据，已终止且不覆盖历史报告，请稍后重试。
-[FAIL] collect
+[collect] concepts 387, industries 90, limit_up 24, prev_limit_up 62, news 284, events 10
+[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-25.json
+  hot_industry: 1.电池 +0.17% 45.7 (涨停3) | 2.银行 +0.47% 36.7 (涨停0) | 3.保险 +1.93% 22.8 (涨停0) | 4.证券 +0.24% 22.3 (涨停0) | 5.港口航运 +0.37% 5.5 (涨停0)
+  hot_concept : 1.稀土永磁 +0.56% 39.6 (涨停3,新闻3) | 2.金属钴 +0.19% 17.8 (涨停1,新闻0)
+  brief: 2026-12-25 电池领衔，涨停 24 家情绪明显降温
+=== python scripts/build_site.py (2026-12-25 17:34:13) ===
+[build] site/index.html 762 KB | reports 10 | history 10 | dates 20
 --- mail.log ---
 === send_email 2026-12-16 11:38:47 filled=[] ===
 [mail] 最新报告为 2026-12-15，今天（2026-12-16）休市或数据尚未更新，跳过发信以免重复推送。
@@ -24,3 +70,5 @@
 [mail] sent 【板块温度】12月21日复盘：软件开发领衔，涨停 86 家情绪明显回暖 -> 309667244@qq.com
 === send_email 2026-12-23 17:09:15 filled=[2026-12-22] ===
 [mail] sent 【板块温度】12月23日复盘：银行领衔，涨停 32 家情绪小幅回暖 -> 309667244@qq.com
+=== send_email 2026-12-25 17:34:15 filled=[2026-12-24] ===
+[mail] sent 【板块温度】12月25日复盘：电池领衔，涨停 24 家情绪明显降温 -> 309667244@qq.com
