@@ -1,16 +1,16 @@
 --- pipeline.log ---
-=== python scripts/catchup.py (2026-12-28 17:18:41) ===
+=== python scripts/catchup.py (2026-12-29 17:10:22) ===
 [catchup] no missing trading days
-=== python scripts/collect.py (2026-12-28 17:18:47) ===
-[collect] trade date 2026-12-28 (收盘复盘), prev 2026-12-25
-[concept] final rows 386
-[collect] concepts 386, industries 90, limit_up 44, prev_limit_up 24, news 295, events 10
-[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-28.json
-  hot_industry: 1.通信设备 +0.97% 56.1 (涨停3) | 2.电池 +1.14% 47.6 (涨停3) | 3.元件 +1.14% 37.4 (涨停1) | 4.军工装备 +1.18% 32.5 (涨停1) | 5.电力 +0.82% 32.0 (涨停2) | 6.风电设备 +1.10% 22.8 (涨停1) | 7.电子化学品 +0.62% 17.3 (涨停2) | 8.港口航运 +1.24% 16.7 (涨停0)
-  hot_concept : 1.光纤概念 +1.52% 73.3 (涨停4,新闻3) | 2.PCB概念 +0.64% 57.2 (涨停3,新闻2) | 3.共封装光学(CPO) +0.46% 54.0 (涨停2,新闻2) | 4.风电 +0.42% 52.2 (涨停8,新闻1) | 5.2026三季报预增 +0.26% 49.1 (涨停1,新闻0) | 6.高端装备 +0.46% 46.0 (涨停9,新闻0) | 7.可控核聚变 +0.75% 44.5 (涨停5,新闻0) | 8.核电 +0.41% 42.6 (涨停7,新闻0) | 9.F5G概念 +1.49% 39.6 (涨停0,新闻0) | 10.转基因 +1.57% 38.7 (涨停1,新闻1)
-  brief: 2026-12-28 通信设备领衔，涨停 44 家情绪明显回暖
-=== python scripts/build_site.py (2026-12-28 17:21:34) ===
-[build] site/index.html 814 KB | reports 11 | history 10 | dates 21
+=== python scripts/collect.py (2026-12-29 17:10:33) ===
+[collect] trade date 2026-12-29 (收盘复盘), prev 2026-12-28
+[concept] final rows 387
+[collect] concepts 387, industries 90, limit_up 60, prev_limit_up 44, news 291, events 10
+[collect] done -> /home/runner/work/sector-heat/sector-heat/data/reports/2026-12-29.json
+  hot_industry: 1.通信设备 +2.62% 82.5 (涨停3) | 2.软件开发 +4.14% 71.3 (涨停7) | 3.IT服务 +2.87% 69.1 (涨停4) | 4.计算机设备 +3.47% 63.4 (涨停5) | 5.通用设备 +1.60% 50.0 (涨停4) | 6.汽车零部件 +1.23% 48.1 (涨停7) | 7.半导体 +1.03% 46.7 (涨停0) | 8.旅游及酒店 +3.26% 46.6 (涨停3)
+  hot_concept : 1.网络安全 +4.86% 95.0 (涨停19,新闻3) | 2.信创 +3.89% 95.0 (涨停21,新闻2) | 3.数据安全 +4.32% 90.0 (涨停13,新闻1) | 4.数字货币 +4.46% 89.3 (涨停9,新闻2) | 5.跨境支付(CIPS) +3.81% 86.0 (涨停5,新闻0) | 6.国产操作系统 +4.10% 85.9 (涨停7,新闻0) | 7.华为鲲鹏 +4.01% 85.6 (涨停12,新闻0) | 8.智慧政务 +3.45% 85.6 (涨停12,新闻0) | 9.云计算 +3.18% 83.2 (涨停10,新闻1) | 10.量子科技 +3.82% 82.6 (涨停10,新闻0)
+  brief: 2026-12-29 通信设备领衔，涨停 60 家情绪明显回暖
+=== python scripts/build_site.py (2026-12-29 17:12:52) ===
+[build] site/index.html 883 KB | reports 12 | history 10 | dates 22
 --- mail.log ---
 === send_email 2026-12-16 11:38:47 filled=[] ===
 [mail] 最新报告为 2026-12-15，今天（2026-12-16）休市或数据尚未更新，跳过发信以免重复推送。
@@ -32,3 +32,5 @@
 [mail] sent 【板块温度】12月25日复盘：电池领衔，涨停 24 家情绪明显降温 -> 309667244@qq.com
 === send_email 2026-12-28 17:21:36 filled=[] ===
 [mail] sent 【板块温度】12月28日复盘：通信设备领衔，涨停 44 家情绪明显回暖 -> 309667244@qq.com
+=== send_email 2026-12-29 17:12:54 filled=[] ===
+[mail] sent 【板块温度】12月29日复盘：通信设备领衔，涨停 60 家情绪明显回暖 -> 309667244@qq.com
