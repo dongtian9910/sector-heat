@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-29",
+  "mode": "full",
+  "label": "收盘复盘",
+  "top_industry": "通信设备",
+  "top_concept": "网络安全",
+  "limit_up": 60
+ },
+ {
   "date": "2026-12-28",
   "mode": "full",
   "label": "收盘复盘",
