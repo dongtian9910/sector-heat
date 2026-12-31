@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-31",
+  "mode": "full",
+  "label": "收盘复盘",
+  "top_industry": "软件开发",
+  "top_concept": "DeepSeek概念",
+  "limit_up": 76
+ },
+ {
   "date": "2026-12-30",
   "mode": "full",
   "label": "收盘复盘",
